@@ -1,5 +1,6 @@
 .wiki-home {
     --gutter: clamp(26px, 5vw, 120px);
+    --header-width: 2080px;
     --header: clamp(76px, 9.6svh, 104px);
     --tile: clamp(76px, min(7.4vw, 12.5svh), 128px);
     --gap: clamp(10px, 1.2vw, 24px);
@@ -73,11 +74,23 @@
     align-items: center;
     gap: clamp(28px, 3.5vw, 60px);
     height: var(--header);
-    max-width: 2080px;
+    max-width: var(--header-width);
     margin: auto;
     padding: 0 var(--gutter);
 }
-.home-header h1 img { display: block; height: calc(var(--header) - 5px); }
+/* 原稿是 2048 方图，标题在中间约 1773 × 805 的区域。只裁透明边距。 */
+.home-header h1 {
+    flex: none;
+    width: min(calc((var(--header) - 6px) * 2.1), 41vw);
+    aspect-ratio: 2.1;
+}
+.home-header h1 img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 52%;
+}
 .home-header h2 {
     position: relative;
     font-weight: 800;
@@ -394,8 +407,16 @@
     transform: skewX(8deg) translateX(-50%);
     pointer-events: none;
 }
-.face:has(img + img) img { left: 24%; height: 83%; top: 4%; }
-.face:has(img + img) img + img { left: 79%; top: 11%; }
+.face img[src$="/seia.webp"] { height: 114%; top: -10%; left: 61%; }
+.face img[src$="/hina.webp"] { top: -8%; left: 54%; }
+/* 用完整立绘保留双子的帽顶，两人的眼睛都落在头像高度约 55% 处。 */
+.face:has(img + img) img {
+    transform-origin: 50% 20%;
+    height: 328%;
+    left: 14%;
+    top: -11%;
+}
+.face:has(img + img) img + img { height: 320%; left: 81%; top: -11%; }
 .face span {
     display: block;
     position: absolute;
@@ -409,7 +430,15 @@
     background: linear-gradient(transparent, #203956de 41%, #203956f2);
     text-shadow: 0 1px 3px #203956;
 }
-.student:has(.locked):not([aria-pressed="true"]) .face img { filter: saturate(.64); }
+.student:has(.locked) .face img { filter: saturate(.42); }
+.student:has(.locked) .face::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgb(20 37 57 / 48%);
+    pointer-events: none;
+}
+.student:has(.locked) .face span { z-index: 1; }
 .student .locked {
     position: absolute;
     width: 24px;
@@ -420,6 +449,12 @@
     color: white;
     background: #38536de8;
     border-radius: 0 8px 0 6px;
+}
+.student:has(.face img + img) .locked {
+    width: 19%;
+    height: auto;
+    aspect-ratio: 1;
+    padding: 2px;
 }
 .wiki-home .student[aria-pressed="true"] {
     translate: 0 -7px;
@@ -483,14 +518,23 @@
     font-size: 30px;
 }
 .community-dialog img { display: block; width: calc(100% - 32px); margin: 16px; }
-@media (hover: hover) {
+@media (hover: hover) and (pointer: fine) and (min-width: 761px) and (min-height: 550px) {
+    /* 悬停预览和点击打开共用页头内栏的右边线，包括超宽屏的居中留白。 */
+    .community-dialog {
+        position: fixed;
+        inset: calc(var(--header) + 8px) calc(var(--gutter) + max(0px, (100% - var(--header-width)) / 2)) auto auto;
+        margin: 0;
+        width: min(430px, (100svh - var(--header) - 66px) * .62);
+    }
+    .community-dialog header { padding-block: 10px; }
+    .community-dialog img {
+        aspect-ratio: 1284 / 2000;
+        object-fit: cover;
+        object-position: bottom;
+    }
     .home-header:has(.community-button:hover) ~ .community-dialog:not([open]) {
         display: block;
-        position: absolute;
-        inset: calc(var(--header) + 10px) var(--gutter) auto auto;
-        margin: 0;
         z-index: 5;
-        width: min(265px, 40vh);
         pointer-events: none;
     }
     .community-dialog:not([open]) form { display: none; }
@@ -507,7 +551,6 @@
 @media (max-width: 760px), (max-aspect-ratio: 9/10) {
     .wiki-home { --header: 64px; --gutter: 5vw; --tile: clamp(68px, 18vw, 94px); }
     .home-header-inner { gap: 18px; }
-    .home-header h1 img { max-width: 41vw; height: auto; max-height: 60px; }
     .home-header h2 { font-size: 16px; }
     .home-header h2::before { display: none; }
     .wiki-home .community-button { font-size: 14px; padding: 0 12px; min-height: 40px; }
@@ -540,7 +583,7 @@
 }
 @media (max-width: 490px) {
     .home-header h2 { display: none; }
-    .home-header h1 img { max-width: 51vw; }
+    .home-header h1 { max-width: 51vw; }
 }
 @media (max-width: 365px) {
     .profile-meta { font-size: 12px; gap: 6px; }
@@ -550,7 +593,6 @@
 }
 @media (max-width: 760px) and (max-height: 690px) {
     .wiki-home { --header: 56px; --tile: 61px; }
-    .home-header h1 img { max-height: 52px; }
     .profile { margin-bottom: 12px; }
     .profile-sheet { padding-block: 10px; }
     #character-name { margin-top: 4px; font-size: 28px; }
@@ -562,7 +604,6 @@
 }
 @media (min-width: 580px) and (max-height: 600px) {
     .wiki-home { --header: 50px; --gutter: 4vw; --tile: clamp(54px, 13svh, 72px); }
-    .home-header h1 img { max-height: 48px; }
     .home-header h2 { font-size: 16px; }
     .wiki-home .community-button, .wiki-home #art-switch { min-height: 36px; padding-inline: 14px; font-size: 13px; }
     .stage { display: grid; grid-template-columns: 43% 57%; min-height: 228px; }
@@ -584,7 +625,7 @@
     .student[aria-pressed="true"]::before { top: -14px; border-width: 7px; }
     .student .locked { width: 17px; height: 17px; padding: 2px; }
     .wiki-home .directory-arrow { width: 38px; font-size: 16px; }
-    .community-dialog { width: min(300px, 78vw); }
+    .community-dialog { max-width: min(300px, 78vw); }
     .community-dialog header { position: sticky; top: 0; }
 }
 @media (prefers-reduced-motion: reduce) {

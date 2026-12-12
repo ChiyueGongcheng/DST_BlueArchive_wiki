@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>天童爱丽丝-光之剑</title>
+    <link rel="icon" type="image/png" href="../image/main_logo.png">
+    <link rel="stylesheet" href="../css/wiki-icons.css">
+    <link rel="stylesheet" href="../css/item.css">
+    <link rel="stylesheet" href="../css/utils.css">
+    <link rel="stylesheet" href="../css/ba-theme.css">
+    <link rel="stylesheet" href="../css/alice.css">
+    <script type="module" src="../css/ba/ba-effects-upstream.js"></script>
+</head>
+<body class="ba-theme wiki-article" data-ba-effects="3">
+    <aside class="sidebar">
+        <div class="sidebar-header"><i class="fas fa-book-open"></i><h2>知识库导航</h2></div>
+        <nav class="menu" aria-label="知识库导航">
+            <div class="menu-category">
+                <a href="./alice.html" class="menu-item"><i class="fas fa-user"></i><span>人物详情</span></a>
+            </div>
+            <div class="menu-category active-category">
+                <a href="./alice_item.html" class="menu-item"><i class="fas fa-briefcase"></i><span>物品详情</span></a>
+            </div>
+            <div class="menu-category">
+                <a href="./alice_mob_robot.html" class="menu-item"><i class="fas fa-bug"></i><span>生物图鉴</span></a>
+            </div>
+            <div class="menu-category">
+                <a href="./black_suit.html?role=alice#list" class="menu-item"><i class="fas fa-mask"></i><span>黑服</span></a>
+            </div>
+            <div class="menu-category">
+                <a href="./alice_developer.html" class="menu-item"><i class="fas fa-coffee"></i><span>关于作者</span></a>
+            </div>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+        <div class="content-container">
+            <header class="content-header">
+                <h1>物品详情</h1>
+                <a class="guide-owner" href="./alice.html"><img src="../image/ba/faces/aris.webp" alt="">天童爱丽丝</a>
+                <a href="../index.html" id="icon-btn" aria-label="返回首页"><i class="fas fa-home"></i></a>
+            </header>
+            <div class="wiki-content">
+                <div class="charitem">
+                    <div class="item_text">
+                        <div class="item_content">
+                            <div class="u-glass">
+                                <p>光之剑<b>只能放在人物物品栏或装备在手上</b>，无法放入背包和箱子中</p>
+                                <p>每名玩家<b>只能携带 1 把光之剑</b>，拾取第 2 把时，原来的光之剑会掉落在地上</p>
+                                <p>装备时，自身<b class="u-c-red">移动速度降低50%</b>（爱丽丝不受此效果影响）</p>
+                                <p>光之剑的基础攻击力为 <b>68</b>，拥有 <b>1000 点</b>电量</p>
+                                <p>电量耗尽后光之剑<b>不会消失</b>，可以使用 <a href="./alice_item_battery.html"><b><u>电池</u></b></a> 为其充能，每次恢复 <b>25%</b> 的电量</p>
+                            </div>
+                            <div class="u-glass-top">
+                                <h3>信息面板</h3>
+                                <p>携带光之剑时，按下 <b><abbr title="可以在MOD设置中修改信息面板按键"><u>R 键</u></abbr></b> 打开信息面板。爱丽丝也可以点击屏幕上的光之剑图标打开面板</p>
+                                <p>光之剑拥有以下 <b>4 种攻击方式</b>，初始为 <b>连射模式</b> ，点击面板中对应的图标即可切换</p>
+                                <table class="wiki-table equipment-table mode-table">
+                                    <thead><tr><th scope="col">攻击方式</th><th scope="col">初始效果</th><th scope="col">电量消耗</th></tr></thead>
+                                    <tbody>
+                                        <tr><td><img src="../image/AL1S/items/alice_mode1.png" width="32" alt=""> <a href="./alice_item_mode1.html"><b><u>连射模式</u></b></a></td><td>命中 1 名目标，造成 <b>68 点</b>物理伤害</td><td data-label="电量消耗">10 点/次</td></tr>
+                                        <tr><td><img src="../image/AL1S/items/alice_mode2.png" width="32" alt=""> <a href="./alice_item_mode2.html"><b><u>能量炮弹</u></b></a></td><td>对沿途目标造成 <b>68 点</b>物理伤害，落地时对半径 <b>3 单位距离</b>内的目标造成 <b>68 点</b>群体物理伤害</td><td data-label="电量消耗">25 点/次</td></tr>
+                                        <tr><td><img src="../image/AL1S/items/alice_mode3.png" width="32" alt=""> <a href="./alice_item_mode3.html"><b><u>EX技能</u></b></a></td><td>对直线范围内的目标造成<b>攻击力100%的物理伤害</b></td><td data-label="电量消耗">100 点/次</td></tr>
+                                        <tr><td><img src="../image/AL1S/items/alice_mode4.png" width="32" alt=""> <a href="./alice_item_mode4.html"><b><u>高能激光刀刃</u></b></a></td><td>对接触到激光的目标每秒造成 <b>5 次</b>伤害，每次造成 <b>13.6 点</b>物理伤害</td><td data-label="电量消耗">1 点/帧</td></tr>
+                                    </tbody>
+                                </table>
+                                <p>其中 <b>连射模式、EX技能</b> 可以触发爱丽丝的暴击效果，<b class="u-c-red">能量炮弹、高能激光刀刃无法触发</b></p>
+                            </div>
+                            <div class="u-glass-top">
+                                <h3>升级</h3>
+                                <p>以上 4 种攻击方式<b>初始均为 0 级</b>，无需安装模块即可使用</p>
+                                <p>将对应的模块交给光之剑，或在信息面板中点击 <b>技能详情</b> 进行升级</p>
+                                <p>每次升级消耗 <b>1 个</b>对应的模块，<b>每种攻击方式单独升级</b>，最高 <b>3 级</b></p>
+                                <p>升级效果仅对<b>这把光之剑</b>生效</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="item_info">
+                        <div class="top-box"><div class="item_content u-drop"><h3>光之剑</h3></div></div>
+                        <div class="top-box"><div class="item_content u-tint"><img src="../image/AL1S/items/alice_lightsword.png" width="80" alt=""></div></div>
+                        <div class="bottom-box">
+                            <div class="item_content u-drop">
+                                <p class="u-mb10"><b>制作配方</b></p>
+                                <p><abbr title="废料"><b>4</b><img src="../image/AL1S/material/wagpunk_bits.png" class="u-ic32" alt="废料"></abbr> + <abbr title="电子元件"><b>4</b><img src="../image/yuzu/material/Electrical_Doodad.png" class="u-ic32" alt="电子元件"></abbr> + <abbr title="铥矿"><b>10</b><img src="../image/yuzu/trade/thulecite.png" class="u-ic32" alt="铥矿"></abbr></p>
+                            </div>
+                        </div>
+                        <div class="bottom-box">
+                            <div class="item_content u-blur">
+                                <p><b>解锁：无需科技</b></p>
+                                <p><b>装备栏：<img src="../image/24px-Equip_slot_hud.png" class="u-img24m" alt="">手部装备</b></p>
+                                <p><b>基础攻击力：68</b></p>
+                                <p><b>移动速度：−50%</b></p>
+                                <p><b>电量：1000</b></p>
+                                <p><b>堆叠上限：不可堆叠</b></p>
+                                <p><b>漂浮：否</b></p>
+                                <p><b>物品id：alice_lightsword</b></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="item">
+                    <div class="catalog" data-source="./alice_data/item.json">
+                        <div class="search-box">
+                            <input type="search" id="searchInput" aria-label="搜索物品" placeholder="搜索物品...">
+                            <button type="button" aria-label="搜索物品"><i class="fas fa-search"></i></button>
+                        </div>
+                        <div class="categories">
+                            <button type="button" class="category-btn active" data-category="all">全部</button>
+                            <button type="button" class="category-btn" data-category="creatable">可制作</button>
+                            <button type="button" class="category-btn" data-category="uncreatable">不可制作</button>
+                            <button type="button" class="category-btn" data-category="weapon">武器</button>
+                            <button type="button" class="category-btn" data-category="module">光之剑模块</button>
+                            <button type="button" class="category-btn" data-category="tools">工具</button>
+                            <button type="button" class="category-btn" data-category="hat">头部装备</button>
+                            <button type="button" class="category-btn" data-category="body">身体装备</button>
+                            <button type="button" class="category-btn" data-category="shield">防护板</button>
+                            <button type="button" class="category-btn" data-category="circuit">电路</button>
+                            <button type="button" class="category-btn" data-category="blueprint">蓝图</button>
+                            <button type="button" class="category-btn" data-category="other">杂项</button>
+                        </div>
+                        <div class="grid" id="iconGrid" aria-live="polite"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="./nav.js"></script>
+    <script src="./catalog.js"></script>
+</body>
+</html>

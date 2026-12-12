@@ -1,0 +1,179 @@
+{
+    "icons": [
+        {
+            "name": "冲锋外套",
+            "imageUrl": "../image/AL1S/items/alice_coat.png",
+            "category": "body",
+            "link": "./alice_item_battlecoat.html",
+            "tags": ["creatable", "alice_battlecoat", "外套", "出生", "护甲", "防水", "保暖", "防护板"]
+        },
+        {
+            "name": "女仆勇者外套",
+            "imageUrl": "../image/AL1S/items/alice_maidcoat.png",
+            "category": "body",
+            "link": "./alice_item_maidcoat.html",
+            "tags": ["creatable", "alice_maidcoat", "女仆装", "勇者", "护甲", "保暖", "防水", "防护板", "位面伤害", "Kei"]
+        },
+        {
+            "name": "墨镜",
+            "imageUrl": "../image/AL1S/items/alice_glasses.png",
+            "category": "hat",
+            "link": "./alice_item_glasses.html",
+            "tags": ["creatable", "alice_glasses", "眼镜", "暴击", "暴击伤害", "暴击率"]
+        },
+        {
+            "name": "女仆勇者扫帚",
+            "imageUrl": "../image/AL1S/items/alice_broom.png",
+            "category": "tools",
+            "link": "./alice_item_broom.html",
+            "tags": ["creatable", "alice_broom", "扫把", "手杖", "清洁扫把", "换肤", "移速", "采集", "快速制作"]
+        },
+        {
+            "name": "光之剑",
+            "imageUrl": "../image/AL1S/items/alice_lightsword.png",
+            "category": "weapon",
+            "link": "./alice_item_lightsword.html",
+            "tags": ["creatable", "alice_lightsword", "专武", "光之剑：超新星", "滋崩", "连射", "能量炮弹", "高能激光刀刃", "EX技能", "电池", "信息面板"]
+        },
+        {
+            "name": "电池",
+            "imageUrl": "../image/AL1S/items/alice_battery.png",
+            "category": "other",
+            "link": "./alice_item_battery.html",
+            "tags": ["creatable", "alice_battery", "充能", "电量", "充电", "手机", "光之剑", "螨地爬", "电子元件"]
+        },
+        {
+            "name": "爱丽丝的手机",
+            "imageUrl": "../image/AL1S/items/alice_remote_on.png",
+            "category": "tools",
+            "link": "./alice_item_remote.html",
+            "tags": ["creatable", "alice_remote", "手机", "照明", "音乐", "嘲讽", "全息图像", "扫地机器人", "地图卷轴", "龙蝇", "蓝图", "电池", "霸体", "工作效率", "移速", "Usagi Flap", "Operation Dotabata", "Unwelcome school", "Pixel Time"]
+        },
+        {
+            "name": "扫地机器人",
+            "imageUrl": "../image/AL1S/alice_robot.png",
+            "category": "other",
+            "link": "./alice_mob_robot.html",
+            "tags": ["uncreatable", "alice_robot", "生物", "随从", "冰箱", "保鲜", "手机", "嘲讽", "蓝宝石", "切斯特", "弹性空间制造器"]
+        },
+        {
+            "name": "连射模块",
+            "imageUrl": "../image/AL1S/items/alice_mode1.png",
+            "category": "module",
+            "link": "./alice_item_mode1.html",
+            "tags": ["creatable", "alice_mode1", "光之剑", "升级", "连射模式", "连发"]
+        },
+        {
+            "name": "能量炮弹模块",
+            "imageUrl": "../image/AL1S/items/alice_mode2.png",
+            "category": "module",
+            "link": "./alice_item_mode2.html",
+            "tags": ["creatable", "alice_mode2", "光之剑", "升级", "能量炮弹", "迷你火箭", "月亮码头女王", "猴子女王", "蓝图"]
+        },
+        {
+            "name": "超新星模块",
+            "imageUrl": "../image/AL1S/items/alice_mode3.png",
+            "category": "module",
+            "link": "./alice_item_mode3.html",
+            "tags": ["creatable", "alice_mode3", "光之剑", "升级", "EX技能", "蓄力", "EX"]
+        },
+        {
+            "name": "高能激光刀刃模块",
+            "imageUrl": "../image/AL1S/items/alice_mode4.png",
+            "category": "module",
+            "link": "./alice_item_mode4.html",
+            "tags": ["creatable", "alice_mode4", "光之剑", "升级", "高能激光刀刃", "激光剑"]
+        },
+        {
+            "name": "木制防护板",
+            "imageUrl": "../image/AL1S/items/wooden_shield.png",
+            "category": "shield",
+            "link": "./alice_item_wooden_shield.html",
+            "tags": ["creatable", "wooden_shield", "外套", "黑服", "护甲"]
+        },
+        {
+            "name": "金属防护板",
+            "imageUrl": "../image/AL1S/items/metal_shield.png",
+            "category": "shield",
+            "link": "./alice_item_metal_shield.html",
+            "tags": ["creatable", "metal_shield", "外套", "黑服", "护甲"]
+        },
+        {
+            "name": "复合型防护板",
+            "imageUrl": "../image/AL1S/items/dread_shield.png",
+            "category": "shield",
+            "link": "./alice_item_dread_shield.html",
+            "tags": ["creatable", "dread_shield", "外套", "黑服", "护甲", "位面防御", "自动恢复耐久"]
+        },
+        {
+            "name": "位面材料防护板",
+            "imageUrl": "../image/AL1S/items/composite_shield.png",
+            "category": "shield",
+            "link": "./alice_item_composite_shield.html",
+            "tags": ["creatable", "composite_shield", "外套", "黑服", "护甲", "位面防御"]
+        },
+        {
+            "name": "针刺防护板",
+            "imageUrl": "../image/AL1S/items/thorn_shield.png",
+            "category": "shield",
+            "link": "./alice_item_thorn_shield.html",
+            "tags": ["creatable", "thorn_shield", "外套", "黑服", "护甲", "位面防御", "受到攻击时释放尖刺", "蜂王"]
+        },
+        {
+            "name": "暗影防护板",
+            "imageUrl": "../image/AL1S/items/shadow_shield.png",
+            "category": "shield",
+            "link": "./alice_item_shadow_shield.html",
+            "tags": ["creatable", "shadow_shield", "外套", "黑服", "护甲", "暗影护盾", "远古织影者"]
+        },
+        {
+            "name": "光之勇者",
+            "imageUrl": "../image/AL1S/items/alc_battle.png",
+            "category": "circuit",
+            "link": "./alice_item_wx78module_alc_battle.html",
+            "tags": ["creatable", "wx78module_alc_battle", "夜视", "护目镜", "防沙", "沙尘暴", "远古伪科学站", "战斗电路", "黑服"]
+        },
+        {
+            "name": "充能电路",
+            "imageUrl": "../image/AL1S/items/alc_charge.png",
+            "category": "circuit",
+            "link": "./alice_item_wx78module_alc_battle.html#wx78module_alc_charge",
+            "tags": ["uncreatable", "wx78module_alc_charge", "无法制作", "电路"]
+        },
+        {
+            "name": "强化魔法",
+            "imageUrl": "../image/AL1S/items/alc_magic.png",
+            "category": "circuit",
+            "link": "./alice_item_wx78module_alc_battle.html#wx78module_alc_magic",
+            "tags": ["uncreatable", "wx78module_alc_magic", "无法制作", "电路"]
+        },
+        {
+            "name": "能量炮弹模块蓝图",
+            "imageUrl": "../image/AL1S/material/blueprint_rare.png",
+            "category": "blueprint",
+            "link": "./alice_item_blueprint.html#alice_mode2_blueprint",
+            "tags": ["uncreatable", "alice_mode2_blueprint", "月亮码头女王", "配方", "猴子女王", "香蕉"]
+        },
+        {
+            "name": "爱丽丝的手机蓝图",
+            "imageUrl": "../image/AL1S/material/blueprint_rare.png",
+            "category": "blueprint",
+            "link": "./alice_item_blueprint.html#alice_remote_blueprint",
+            "tags": ["uncreatable", "alice_remote_blueprint", "龙蝇", "配方"]
+        },
+        {
+            "name": "针刺防护板蓝图",
+            "imageUrl": "../image/AL1S/material/blueprint_rare.png",
+            "category": "blueprint",
+            "link": "./alice_item_blueprint.html#thorn_shield_blueprint",
+            "tags": ["uncreatable", "thorn_shield_blueprint", "蜂王", "配方"]
+        },
+        {
+            "name": "暗影防护板蓝图",
+            "imageUrl": "../image/AL1S/material/blueprint_rare.png",
+            "category": "blueprint",
+            "link": "./alice_item_blueprint.html#shadow_shield_blueprint",
+            "tags": ["uncreatable", "shadow_shield_blueprint", "远古织影者", "配方"]
+        }
+    ]
+}

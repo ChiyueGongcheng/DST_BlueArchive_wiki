@@ -69,8 +69,14 @@
         return [{label: '免费'}];
     }
 
-    function rewardIcon(reward) {
-        const node = image('yuzu/trade/' + reward.icon, 'reward-icon');
+    function isAliceShield(trade) {
+        return trade.role === 'alice' && trade.reward.prefab?.endsWith('_shield');
+    }
+
+    function rewardIcon(trade) {
+        const { reward } = trade;
+        const folder = isAliceShield(trade) ? 'AL1S/items/' : 'yuzu/trade/';
+        const node = image(folder + reward.icon, 'reward-icon');
         if (reward.icons?.length) node.dataset.icons = reward.icons.join('|');
         return node;
     }
@@ -100,14 +106,14 @@
             row.append(element('span', item.label));
             return row;
         }));
-        byId('modalReward').replaceChildren(rewardIcon(reward), element('b', quantity(reward)));
+        byId('modalReward').replaceChildren(rewardIcon(trade), element('b', quantity(reward)));
         byId('modalDesc').textContent = reward.desc;
         const local = note.includes('需要本局有' + roleName);
         const conditions = note.filter(text => text !== '代价不消耗' && text !== '需要本局有' + roleName);
         const who = trade.role === 'common' ? '所有角色均可兑换' : local ? '本局需要有' + roleName : roleName + '可兑换';
         byId('modalMeta').replaceChildren(avatar(trade.role), element('b', who), ...conditions.map(text => element('span', text)));
         const wiki = byId('modalWiki');
-        const related = {
+        const related = isAliceShield(trade) ? ['./alice_item_' + reward.prefab + '.html', '查看物品详情'] : {
             '方块入侵': ['./yuzu_mob_creeper.html#spawn', '查看苦力怕'],
             '神秘研究报告': ['#get', '查看召唤方式']
         }[reward.name];
@@ -131,7 +137,7 @@
         text.append(element('b', quantity(trade.reward)), element('span', price));
         const who = element('span', '', 'trade-role');
         who.append(avatar(trade.role), trade.roleName);
-        node.append(rewardIcon(trade.reward), text, who);
+        node.append(rewardIcon(trade), text, who);
         return node;
     }
 

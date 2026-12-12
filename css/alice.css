@@ -1,0 +1,74 @@
+/* 物品页左右分栏时，按正文实际宽度排列对照表。 */
+.wiki-article .item_text:has(.equipment-table) {
+    container-type: inline-size;
+}
+.wiki-article .item_content .equipment-table th,
+.equipment-table td:first-child,
+.equipment-table td:last-child {
+    white-space: nowrap;
+}
+.equipment-table td:first-child { text-align: left; }
+.wiki-article .equipment-table td img { width: 32px; margin-right: 4px; }
+.wiki-article .item_info abbr { white-space: nowrap; }
+.wiki-article .item_text figure img { max-height: 260px; }
+.wiki-article .item_text summary {
+    color: var(--ba-navy);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+@container (max-width: 600px) {
+    .wiki-article .equipment-table,
+    .equipment-table tbody { display: block; }
+    .equipment-table thead {
+        position: absolute;
+        clip-path: inset(50%);
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+    }
+    .equipment-table tr {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .wiki-article .item_content .equipment-table td {
+        border: 0;
+        padding: 6px 8px;
+        white-space: normal;
+    }
+    .equipment-table :is(td:first-child, td:last-child),
+    .mode-table td { grid-column: 1 / -1; }
+    .equipment-table td[data-label]::before {
+        content: attr(data-label);
+        display: block;
+        font-size: .86em;
+        font-weight: bold;
+        color: var(--ba-navy);
+    }
+    .wiki-article .item_content .equipment-table td:first-child {
+        border-top: 2px solid var(--ba-cyan);
+        background: var(--ba-pale);
+    }
+    .wiki-article .equipment-table td:last-child {
+        padding-bottom: 12px;
+        text-align: left;
+    }
+    .equipment-table td:last-child::before {
+        display: inline;
+        margin-right: .65em;
+    }
+}
+
+@media (hover: none) {
+    .dev-avatar + .u-mt10 abbr[title]::after {
+        content: attr(title);
+        display: block;
+        font-size: .85em;
+        font-weight: normal;
+    }
+}
+
+@media (max-width: 345px) {
+    .wiki-article .menu { padding-inline: 1px; gap: 0; }
+    .wiki-article .menu-item { padding-inline: 2px; }
+}

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>扫地机器人 · 生物图鉴 | 天童爱丽丝</title>
+    <link rel="icon" type="image/png" href="../image/main_logo.png">
+    <link rel="stylesheet" href="../css/wiki-icons.css">
+    <link rel="stylesheet" href="../css/character.css">
+    <link rel="stylesheet" href="../css/utils.css">
+    <link rel="stylesheet" href="../css/ba-theme.css">
+    <link rel="stylesheet" href="../css/alice.css">
+    <link rel="stylesheet" href="../css/creature.css">
+    <script type="module" src="../css/ba/ba-effects-upstream.js"></script>
+</head>
+<body class="ba-theme wiki-article field-guide" data-ba-effects="3">
+    <aside class="sidebar">
+        <div class="sidebar-header"><i class="fas fa-book-open"></i><h2>知识库导航</h2></div>
+        <nav class="menu" aria-label="知识库导航">
+            <div class="menu-category">
+                <a href="./alice.html" class="menu-item"><i class="fas fa-user"></i><span>人物详情</span></a>
+            </div>
+            <div class="menu-category">
+                <a href="./alice_item.html" class="menu-item"><i class="fas fa-briefcase"></i><span>物品详情</span></a>
+            </div>
+            <div class="menu-category active-category">
+                <button type="button" class="menu-item"><i class="fas fa-bug"></i><span>生物图鉴</span></button>
+                <div class="submenu">
+                    <a href="#data"><div class="submenu-item active-page">生物资料</div></a>
+                    <a href="#spawn"><div class="submenu-item">生成方式</div></a>
+                    <a href="#store"><div class="submenu-item">物品栏</div></a>
+                    <a href="#taunt"><div class="submenu-item">全息图像嘲讽</div></a>
+                    <a href="#death"><div class="submenu-item">死亡与重生</div></a>
+                </div>
+            </div>
+            <div class="menu-category">
+                <a href="./black_suit.html?role=alice#list" class="menu-item"><i class="fas fa-mask"></i><span>黑服</span></a>
+            </div>
+            <div class="menu-category">
+                <a href="./alice_developer.html" class="menu-item"><i class="fas fa-coffee"></i><span>关于作者</span></a>
+            </div>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+        <div class="content-container">
+            <header class="content-header">
+                <h1>生物图鉴</h1>
+                <a class="guide-owner" href="./alice.html"><img src="../image/ba/faces/aris.webp" alt="">天童爱丽丝</a>
+                <a href="../index.html" id="icon-btn" aria-label="返回首页"><i class="fas fa-home"></i></a>
+            </header>
+            <section id="data" class="dossier" aria-labelledby="entry-name">
+                <div class="specimen">
+                    <div class="display-art">
+                        <img src="../image/AL1S/alice_robot.png" alt="扫地机器人">
+                    </div>
+                    <div class="prefab"><span>生成代码</span><code>alice_robot</code></div>
+                </div>
+                <div class="overview">
+                    <div class="entry-title">
+                        <h2 id="entry-name">扫地机器人</h2>
+                        <b>随从</b>
+                    </div>
+                    <p>爱丽丝的小助手！<br>会跟随<b>爱丽丝的手机</b>，可以帮玩家携带物品、吸引仇恨。</p>
+                    <dl class="readings">
+                        <div><dt>生命值</dt><dd><img src="../image/40px-Health_Meter.png" alt="">2000</dd></div>
+                        <div><dt>生命恢复</dt><dd>3<small>/秒</small></dd></div>
+                        <div><dt>跑速</dt><dd>7</dd></div>
+                        <div><dt>物品栏</dt><dd>16<small> 格</small></dd></div>
+                    </dl>
+                    <blockquote><b>？？？</b>这是爱丽丝的小助手，负责维护战场整洁！</blockquote>
+                    <div class="entry-links">
+                        <span><img src="../image/AL1S/items/alice_remote_on.png" width="32" alt="">跟随物<b>爱丽丝的手机</b></span>
+                        <a href="./alice_item_remote.html">查看物品详情<i class="fas fa-chevron-right"></i></a>
+                    </div>
+                </div>
+            </section>
+            <section class="chapter" id="spawn">
+                <h2><span aria-hidden="true">01</span>生成方式</h2>
+                <p>将 <a href="./alice_item_remote.html">爱丽丝的手机</a> 放入物品栏后，手机周围 <b>30 单位距离</b>处会生成一只扫地机器人，向手机所在的位置跑来。</p>
+                <p>与切斯特和眼骨一样，<b>将手机放在地上</b>，扫地机器人就会在手机附近徘徊。其他玩家捡起手机时，扫地机器人会跟着该玩家离开。</p>
+            </section>
+            <section class="chapter" id="store">
+                <h2><span aria-hidden="true">02</span>物品栏</h2>
+                <p>扫地机器人拥有 <b>16 个物品栏</b>，可以像箱子一样存放物品。</p>
+                <h3><img src="../image/yuzu/trade/bluegem.png" alt="">保鲜</h3>
+                <p>在扫地机器人的<b>每个物品栏</b>中各放入 <b>1 颗蓝宝石</b>，关闭物品栏。约 <b>2 秒</b>后，扫地机器人会消耗这 <b>16 颗蓝宝石</b>，获得与冰箱相同的保鲜效果。</p>
+                <p class="tip"><b>不需要等到满月！</b>将蓝宝石全部堆叠在同一格中无法触发该效果。</p>
+                <h3><img src="../image/AL1S/material/chestupgrade_stacksize.png" alt="">弹性空间制造器</h3>
+                <p>可以使用 <b>1 个弹性空间制造器</b> 对扫地机器人进行升级。升级后，物品栏数量不变，<b>可堆叠物品的堆叠上限解除</b>。</p>
+            </section>
+            <section class="chapter" id="taunt">
+                <h2><span aria-hidden="true">03</span>全息图像嘲讽</h2>
+                <p>爱丽丝右键使用手机，选择 <b>全息图像嘲讽</b> 后，扫地机器人会立刻嘲讽一次，之后每 <b>2 秒</b>嘲讽一次自身周围 <b>12 单位距离</b>内的生物。</p>
+                <p>范围内可以被嘲讽的怪物、暗影生物，以及正在攻击玩家或其随从的生物会将攻击目标转为扫地机器人。<b>扫地机器人不会还击。</b></p>
+                <p>再次使用该功能，或手机的电量耗尽时，扫地机器人会停止嘲讽。</p>
+            </section>
+            <section class="chapter" id="death">
+                <h2><span aria-hidden="true">04</span>死亡与重生</h2>
+                <p>扫地机器人死亡时，<b>物品栏中的物品全部掉落</b>，不会返还弹性空间制造器和蓝宝石。</p>
+                <p><b>1 天</b>（约 8 分钟）后，手机附近会重新生成一只扫地机器人。新生成的扫地机器人<b>不保留原有的升级效果</b>。</p>
+            </section>
+        </div>
+    </main>
+    <script src="./nav.js"></script>
+    <script src="./guide.js"></script>
+</body>
+</html>

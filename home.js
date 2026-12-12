@@ -20,7 +20,11 @@ const students = [
         quote: '呼哇，随便做做吧~ 摸鱼可是很重要的~', stats: [225, 150, 150]
     },
     { id: 'fuuka', name: '爱清枫香', label: '枫香', academy: 'gehenna', club: '给食部' },
-    { id: 'aris', name: '天童爱丽丝', label: '爱丽丝', academy: 'millennium', club: '游戏开发部', mod: 'AL1S/alice.png' },
+    {
+        id: 'aris', name: '天童爱丽丝', label: '爱丽丝', academy: 'millennium', club: '游戏开发部',
+        mod: 'AL1S/alice.png', page: 'alice', items: 'alice_item',
+        quote: '勇者啊。愿光明与你同在。', stats: [100, 100, 100]
+    },
     { id: 'hikari', pair: 'nozomi', name: '铁道双子', label: '铁道双子', academy: 'highlander', club: '中央控制中心', mod: 'CCC_Tachibana/CCC_Tachibana.jpg' },
     { id: 'seia', name: '百合园圣娅', label: '圣娅', academy: 'trinity', club: '茶话会', mod: 'seia/seia_none.png' },
     { id: 'minori', name: '安守实梨', label: '实梨', academy: 'redwinter', club: '工务部', mod: 'minori/minori_none.png' },
@@ -53,8 +57,8 @@ const selectors = students.map((student, index) => {
     button.setAttribute('aria-label', button.title);
     button.innerHTML = `
         <span class="face">
-            <img src="image/ba/faces/${student.id}.webp" alt="" draggable="false">
-            ${student.pair ? '<img src="image/ba/faces/' + student.pair + '.webp" alt="" draggable="false">' : ''}
+            <img src="image/ba/${student.pair ? 'portraits' : 'faces'}/${student.id}.webp" alt="" draggable="false">
+            ${student.pair ? '<img src="image/ba/portraits/' + student.pair + '.webp" alt="" draggable="false">' : ''}
             <span>${student.label}</span>
         </span>
         ${student.page ? '' : '<svg class="locked" aria-hidden="true"><use href="#lock"/></svg>'}`;

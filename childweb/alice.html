@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>天童爱丽丝</title>
+    <link rel="icon" type="image/png" href="../image/main_logo.png">
+    <link rel="stylesheet" href="../css/wiki-icons.css">
+    <link rel="stylesheet" href="../css/character.css">
+    <link rel="stylesheet" href="../css/utils.css">
+    <link rel="stylesheet" href="../css/ba-theme.css">
+    <link rel="stylesheet" href="../css/alice.css">
+    <script type="module" src="../css/ba/ba-effects-upstream.js"></script>
+</head>
+<body class="ba-theme wiki-article" data-ba-effects="3">
+    <aside class="sidebar">
+        <div class="sidebar-header"><i class="fas fa-book-open"></i><h2>知识库导航</h2></div>
+        <nav class="menu" aria-label="知识库导航">
+            <div class="menu-category active-category">
+                <button type="button" class="menu-item"><i class="fas fa-user"></i><span>人物详情</span></button>
+                <div class="submenu">
+                    <a href="#data"><div class="submenu-item active-page">面板数据</div></a>
+                    <a href="#ability"><div class="submenu-item">角色被动</div></a>
+                    <a href="#info"><div class="submenu-item">信息</div></a>
+                    <a href="#circuit"><div class="submenu-item">电量与电路</div></a>
+                    <a href="#item"><div class="submenu-item">物品总览</div></a>
+                </div>
+            </div>
+            <div class="menu-category">
+                <a href="./alice_item.html" class="menu-item"><i class="fas fa-briefcase"></i><span>物品详情</span></a>
+            </div>
+            <div class="menu-category">
+                <a href="./alice_mob_robot.html" class="menu-item"><i class="fas fa-bug"></i><span>生物图鉴</span></a>
+            </div>
+            <div class="menu-category">
+                <a href="./black_suit.html?role=alice#list" class="menu-item"><i class="fas fa-mask"></i><span>黑服</span></a>
+            </div>
+            <div class="menu-category">
+                <a href="./alice_developer.html" class="menu-item"><i class="fas fa-coffee"></i><span>关于作者</span></a>
+            </div>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+        <div class="content-container">
+            <header class="content-header">
+                <h1>人物详情</h1>
+                <a href="../index.html" id="icon-btn" aria-label="返回首页"><i class="fas fa-home"></i></a>
+            </header>
+            <section class="profile-intro">
+                <div class="image-carousel-container">
+                    <div class="image-carousel">
+                        <div class="carousel-container">
+                            <div class="carousel-slide active">
+                                <img src="../image/AL1S/skins/alice.png" alt="天童爱丽丝（默认皮肤）">
+                                <div class="slide-caption">默认皮肤</div>
+                            </div>
+                            <div class="carousel-slide">
+                                <img src="../image/AL1S/skins/alice_battlecoat.png" alt="天童爱丽丝（冲锋外套）">
+                                <div class="slide-caption">冲锋外套</div>
+                            </div>
+                            <div class="carousel-slide">
+                                <img src="../image/AL1S/skins/alice_maid.png" alt="天童爱丽丝（女仆勇者）">
+                                <div class="slide-caption">女仆勇者</div>
+                            </div>
+                            <div class="carousel-slide">
+                                <img src="../image/AL1S/skins/alice_red.png" alt="天童爱丽丝（Kei）">
+                                <div class="slide-caption">Kei</div>
+                            </div>
+                            <div class="carousel-slide">
+                                <img src="../image/AL1S/skins/alice_maid_red.png" alt="天童爱丽丝（女仆装 Kei）">
+                                <div class="slide-caption">Kei（女仆）</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-nav">
+                        <button type="button" class="carousel-btn prev-btn" aria-label="上一款皮肤"><i class="fas fa-chevron-left"></i></button>
+                        <button type="button" class="carousel-btn next-btn" aria-label="下一款皮肤"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                    <div class="carousel-indicators">
+                        <button type="button" class="indicator active" data-index="0"></button>
+                        <button type="button" class="indicator" data-index="1"></button>
+                        <button type="button" class="indicator" data-index="2"></button>
+                        <button type="button" class="indicator" data-index="3"></button>
+                        <button type="button" class="indicator" data-index="4"></button>
+                    </div>
+                </div>
+
+                <div class="profile-summary">
+                    <h2>天童爱丽丝</h2>
+                    <div id="data" class="chardata">
+                        <div class="paneldata">
+                            <span><strong>100</strong></span><img src="../image/40px-Health_Meter.png" alt="生命" title="生命">
+                        </div>
+                        <div class="paneldata">
+                            <span><strong>100</strong></span><img src="../image/40px-Hunger_Meter.png" alt="饱食" title="饱食">
+                        </div>
+                        <div class="paneldata">
+                            <span><strong>100</strong></span><img src="../image/40px-Sanity_Meter.png" alt="理智" title="理智">
+                        </div>
+                    </div>
+                    <div>
+                        <span><b>角色TAG：</b></span>
+                        <span class="category-tag">机器人</span>
+                        <span class="category-tag">输出</span>
+                        <span class="category-tag">后勤</span>
+                        <span class="category-tag">生存</span>
+                        <span class="category-tag">光之勇者</span>
+                    </div>
+                    <div class="info-box">
+                        <p><strong>？？？：</strong>勇者啊。愿光明与你同在。</p>
+                    </div>
+                </div>
+            </section>
+            <div class="wiki-content">
+                <h2 id="ability">角色被动</h2>
+                <p>爱丽丝初始携带以下效果：</p>
+                <ul>
+                    <li id="ring"><strong>基沃托斯光环：</strong> 爱丽丝清醒时，<abbr title="爱丽丝的光环"><u>光环</u></abbr>会发出<b><abbr title="半径为2.5单位距离。"><u>微光</u></abbr></b>，当 <img src="../image/40px-Sanity_Meter.png" class="u-w20" alt="理智"> 降低至<b>25%及以下</b>时，光环熄灭，爱丽丝的皮肤会替换为 <b>Kei</b> 。</li>
+                    <li><strong>力大无穷：</strong> 爱丽丝搬运重物、手持<a href="./alice_item_lightsword.html"><b><u>光之剑</u></b></a>时，<b>不会受到移速惩罚</b>。</li>
+                    <li><strong>暴击：</strong> 爱丽丝攻击时，有<b>50%</b>的概率使本次伤害变为<b>200%</b>（不影响位面伤害）。骑乘时无法触发该效果。</li>
+                    <li><strong>越战越勇：</strong> 爱丽丝击中目标或受到攻击时进入战斗状态。战斗期间每 <b>10 秒</b>获得 <b>1 层</b>增益效果，每层增加<b>10%暴击率</b>，受到的物理伤害降低<b>10%</b>，最多叠加 <b>3 层</b>。连续 <b>10 秒</b>没有击中目标且未受到攻击时脱离战斗，此后每 <b>10 秒</b>失去 <b>1 层</b>。</li>
+                    <li><strong>不挑食：</strong> 爱丽丝食用不新鲜的食物时，<b>获得的收益与新鲜时相同</b>。爱丽丝可以食用 <b>齿轮</b> ，每个齿轮恢复 <b>60<img src="../image/40px-Health_Meter.png" class="u-w20" alt="生命">、75<img src="../image/40px-Hunger_Meter.png" class="u-w20" alt="饱食">、50<img src="../image/40px-Sanity_Meter.png" class="u-w20" alt="理智"></b>。爱丽丝死亡时会掉落<b>一部分吃下的齿轮</b>。</li>
+                    <li><strong>发条生物的朋友：</strong> 发条生物主动攻击爱丽丝的仇恨范围<b>减半</b>。</li>
+                    <li><strong>最喜欢的食物：</strong> 爱丽丝食用 <b>蝴蝶松饼</b> 时，额外恢复 <b>15<img src="../image/40px-Hunger_Meter.png" class="u-w20" alt="饱食"></b>。</li>
+                </ul>
+
+                <h2 id="info">信息</h2>
+                <p class="u-lh30"><i>-邦邦卡邦！勇者爱丽丝来到了永恒大陆！<br>-老师，爱丽丝的初始装备里是不是少了一把光之剑？</i></p>
+                <p>爱丽丝出生时携带 <a href="./alice_item_battlecoat.html"><b><u>冲锋外套</u></b></a> 。</p>
+                <div class="charitem">
+                    <div class="item_text">
+                        <h3>冲锋外套</h3>
+                        <p>耐久度：无限</p>
+                        <p>装备时占据护甲栏</p>
+                        <p>装备时提供<b>100%的防水，240的保暖</b></p>
+                        <p>冲锋外套<b>提供 1 个物品栏</b>，仅可放入 <a href="./alice_item_battlecoat.html#shields"><b><u>防护板</u></b></a></p>
+                        <p>外套本身<b class="u-c-red">不提供减伤</b>，减伤效果取决于放入的防护板</p>
+                        <p><b>防护板耐久耗尽后会消失</b>，外套保留</p>
+                    </div>
+                    <div class="item_img"><a href="./alice_item_battlecoat.html"><img src="../image/AL1S/items/alice_coat.png" alt="冲锋外套"></a></div>
+                </div>
+
+                <h2 id="circuit">电量与电路</h2>
+                <p>爱丽丝与 <b>WX-78</b> 一样可以安装电路。初始携带 <b>3 格</b>电量，电量上限为 <b>6 格</b>，每 <b>90 秒</b>恢复 <b>1 格</b>电量。</p>
+                <ul>
+                    <li>每一排电路都<b>按安装顺序依次供电</b>。电量不足时，排在后面的电路会<b>停止工作</b>，电量恢复后重新生效。</li>
+                    <li>拆下正在生效的电路时，会扣除<b>与该电路占用格数相同的电量</b>。爱丽丝死亡时，<b>电路全部弹出，电量清空</b>。</li>
+                    <li>食用 <b>带电的羊奶</b> 或 <b>伏特羊肉冻</b> 时，恢复 <b>1 格</b>电量。</li>
+                    <li>爱丽丝可以从带电的 <b>避雷针</b> 、<b>薇诺娜的发电机</b> 和 <b>薇诺娜的宝石发电机</b> 处充电。每次<b>恢复 3<img src="../image/40px-Health_Meter.png" class="u-w20" alt="生命">和 1 格电量</b>，同时<b class="u-c-red">损失 10<img src="../image/40px-Sanity_Meter.png" class="u-w20" alt="理智"></b>。</li>
+                    <li>自身没有绝缘效果时，被闪电击中会<b>恢复 100<img src="../image/40px-Health_Meter.png" class="u-w20" alt="生命">和 1 格电量</b>，同时<b class="u-c-red">损失 33<img src="../image/40px-Sanity_Meter.png" class="u-w20" alt="理智"></b>。</li>
+                    <li>雨露值大于 <b>15</b> 时，每 <b>5 秒</b>受到一次伤害，同时<b class="u-c-red">损失 1 格电量并清空护盾</b>。雨露值越高，受到的伤害越高。</li>
+                    <li>当 <b>制冷电路</b> 生效时，雨露值达到 <b>94</b> 会<b>清空雨露值</b>，并掉落 <b>2 个冰块</b>。</li>
+                    <li>被冻结时损失 <b>2 格</b>电量。处于饥饿状态时，每 <b>10 秒</b>损失 <b>1 格</b>电量。</li>
+                </ul>
+                <p>爱丽丝可以在 <b>远古伪科学站</b> 制作专属电路 <a href="./alice_item_wx78module_alc_battle.html"><b><u>光之勇者</u></b></a> 。</p>
+                <p><i>同时开启 <a href="./yuzu.html"><b><u>花冈柚子</u></b></a> MOD 时，爱丽丝还可以找<a href="./black_suit.html?role=alice#list"><b><u>黑服</u></b></a>修理电路、兑换防护板和迷你火箭。</i></p>
+
+                <h2>物品总览</h2>
+                <div id="item">
+                    <div class="catalog" data-source="./alice_data/item.json">
+                        <div class="search-box">
+                            <input type="search" id="searchInput" aria-label="搜索物品" placeholder="搜索物品...">
+                            <button type="button" aria-label="搜索物品"><i class="fas fa-search"></i></button>
+                        </div>
+                        <div class="categories">
+                            <button type="button" class="category-btn active" data-category="all">全部</button>
+                            <button type="button" class="category-btn" data-category="creatable">可制作</button>
+                            <button type="button" class="category-btn" data-category="uncreatable">不可制作</button>
+                            <button type="button" class="category-btn" data-category="weapon">武器</button>
+                            <button type="button" class="category-btn" data-category="module">光之剑模块</button>
+                            <button type="button" class="category-btn" data-category="tools">工具</button>
+                            <button type="button" class="category-btn" data-category="hat">头部装备</button>
+                            <button type="button" class="category-btn" data-category="body">身体装备</button>
+                            <button type="button" class="category-btn" data-category="shield">防护板</button>
+                            <button type="button" class="category-btn" data-category="circuit">电路</button>
+                            <button type="button" class="category-btn" data-category="blueprint">蓝图</button>
+                            <button type="button" class="category-btn" data-category="other">杂项</button>
+                        </div>
+                        <div class="grid" id="iconGrid" aria-live="polite"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="./nav.js"></script>
+    <script src="./skins.js"></script>
+    <script src="./catalog.js"></script>
+</body>
+</html>
