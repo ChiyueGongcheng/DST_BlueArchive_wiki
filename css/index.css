@@ -163,14 +163,15 @@
     margin-inline: auto;
     touch-action: pan-y pinch-zoom;
 }
-.art-area { position: relative; min-width: 0; }
-.art {
+.art-area { position: relative; min-width: 0; cursor: grab; }
+#art, .art {
     position: absolute;
     inset: 0;
     user-select: none;
     -webkit-touch-callout: none;
     pointer-events: none;
 }
+.art-area.is-dragging, .art-area.is-dragging #art { cursor: grabbing; }
 .art img {
     pointer-events: auto;
     position: absolute;
@@ -179,8 +180,8 @@
     left: 54%;
     transform: translateX(-50%);
     filter: drop-shadow(3px 6px 6px #1e476839);
-    animation: show-student 230ms ease-out;
 }
+.art.appear img { animation: show-student 230ms ease-out; }
 .art.hina img { left: 58%; height: 143%; max-height: 94vw; }
 .art.aris img { left: 59%; height: 161%; }
 .art.swimsuit img { left: 59%; height: 149%; }
@@ -556,7 +557,7 @@
     .wiki-home .community-button { font-size: 14px; padding: 0 12px; min-height: 40px; }
     .stage { display: flex; flex-direction: column; min-height: auto; }
     .art-area { flex: 1; min-height: clamp(164px, 29svh, 270px); }
-    .art { inset-block-end: -32px; overflow: hidden; mask-image: linear-gradient(black 85%, transparent); }
+    #art { inset-block-end: -32px; overflow: hidden; mask-image: linear-gradient(black 85%, transparent); }
     .art img { left: 49%; height: 183%; }
     .art.hina img { height: 158%; left: 60%; max-height: none; }
     .art.aris img { height: 180%; left: 56%; }
@@ -607,7 +608,7 @@
     .home-header h2 { font-size: 16px; }
     .wiki-home .community-button, .wiki-home #art-switch { min-height: 36px; padding-inline: 14px; font-size: 13px; }
     .stage { display: grid; grid-template-columns: 43% 57%; min-height: 228px; }
-    .art { inset: 0; overflow: visible; mask-image: none; }
+    #art { inset: 0; overflow: visible; mask-image: none; }
     .art img { height: 178%; }
     .profile { margin-block: 10px; width: 92%; --inset: 16px; }
     .profile-sheet { padding-block: 10px; }
@@ -629,5 +630,5 @@
     .community-dialog header { position: sticky; top: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
-    .art img, .wiki-home .bevel, .wiki-home .student { animation: none; transition: none; }
+    .art.appear img, .wiki-home .bevel, .wiki-home .student { animation: none; transition: none; }
 }

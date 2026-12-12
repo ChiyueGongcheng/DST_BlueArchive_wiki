@@ -7,6 +7,8 @@
     <link rel="icon" type="image/png" href="./image/main_logo.png">
     <link rel="stylesheet" href="css/ba-theme.css">
     <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="./css/settings.css">
+    <script src="./wiki-settings.js"></script>
     <script type="module" src="./css/ba/ba-effects-upstream.js"></script>
     <script src="./home.js" defer></script>
 </head>
@@ -23,7 +25,10 @@
 
     <header class="home-header">
         <div class="home-header-inner">
-            <h1><img src="./image/ba/wiki-title.png" alt="饥沃托斯 Wiki"></h1>
+            <h1>
+                <img class="title-day" src="./image/ba/wiki-title.png" alt="饥沃托斯 Wiki">
+                <img class="title-night" src="./image/ba/wiki-title-night.png" alt="饥沃托斯 Wiki">
+            </h1>
             <h2 id="directory-title">角色档案</h2>
             <button class="community-button bevel" id="icon-btn" type="button" aria-haspopup="dialog">
                 <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -38,7 +43,7 @@
         <div class="scene" aria-hidden="true"></div>
         <div class="stage">
             <div class="art-area">
-                <a class="art" id="art" draggable="false" tabindex="-1"></a>
+                <a id="art" draggable="false" tabindex="-1"></a>
                 <button type="button" id="art-switch" class="bevel" hidden>
                     <svg aria-hidden="true"><use href="#swap"/></svg>
                     <span>模组形象</span>

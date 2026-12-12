@@ -38,12 +38,23 @@ const schools = {
 
 const roster = document.querySelector('.roster-list');
 const stage = document.querySelector('.stage');
+const artArea = document.querySelector('.art-area');
 const art = document.querySelector('#art');
 const artSwitch = document.querySelector('#art-switch');
+const profileSheet = document.querySelector('.profile-sheet');
 const community = document.querySelector('#image-popup');
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
 let current = students.findIndex(student => student.id === 'hina');
 let modView = false;
+let position = current;
+let gesture;
+let snapFrame;
+let profileMotion;
+const slides = new Map();
+
+function wrap(index) {
+    return (index % students.length + students.length) % students.length;
+}
 
 function fullName(student) {
     return student.name + (student.edition ? '（' + student.edition + '）' : '');
@@ -67,20 +78,68 @@ const selectors = students.map((student, index) => {
     return button;
 });
 
-function showArt(student) {
+function getSlide(index) {
+    const student = students[wrap(index)];
+    if (slides.has(student)) return slides.get(student);
+    const slide = document.createElement('span');
     const useMod = modView && student.mod;
     const sources = useMod ? ['image/' + student.mod] :
         [student.id, student.pair].filter(Boolean).map(id => 'image/ba/portraits/' + id + '.webp');
-    art.className = 'art ' + (useMod ? 'mod' : student.id);
-    art.replaceChildren(...sources.map(src => {
+    slide.className = 'art ' + (useMod ? 'mod' : student.id);
+    slide.append(...sources.map(src => {
         const image = new Image();
         image.alt = '';
         image.draggable = false;
         image.src = src;
         return image;
     }));
-    artSwitch.hidden = !student.mod;
-    artSwitch.querySelector('span').textContent = useMod ? '学生立绘' : '模组形象';
+    slides.set(student, slide);
+    return slide;
+}
+
+// 位置以相邻立绘的间距为单位，允许跨过首尾。只挂载视野中的一到两张立绘。
+const slideSpacing = 0.76;
+function drawArt(next, appear = false) {
+    position = next;
+    const left = Math.floor(position);
+    const right = Math.ceil(position);
+    const first = getSlide(left);
+    const last = getSlide(right);
+    if (art.firstElementChild !== first || art.lastElementChild !== last) {
+        if (first === last) art.replaceChildren(first);
+        else art.replaceChildren(first, last);
+    }
+    for (let i = left; i <= right; i++) {
+        const slide = getSlide(i);
+        const distance = i - position;
+        slide.classList.toggle('appear', appear);
+        slide.style.transform = distance ? `translate3d(${distance * slideSpacing * 100}%,0,0)` : '';
+        slide.style.opacity = distance ? 1 - Math.abs(distance) ** 3 : '';
+    }
+}
+
+function snapTo(index, previousHeight) {
+    if (reduceMotion.matches) {
+        drawArt(index);
+        return;
+    }
+    const from = position;
+    const duration = 160 + Math.abs(index - from) * 280;
+    // 手机上资料卡与立绘共用高度，切换到未开放的角色时避免立绘突然变大。
+    const height = profileSheet.getBoundingClientRect().height;
+    if (height !== previousHeight) {
+        profileMotion = profileSheet.animate(
+            [{ height: previousHeight + 'px' }, { height: height + 'px' }],
+            { duration, easing: 'cubic-bezier(.33, 1, .67, 1)' }
+        );
+    }
+    const start = performance.now();
+    function step(now) {
+        const t = Math.min(1, Math.max(0, (now - start) / duration));
+        drawArt(index + (from - index) * (1 - t) ** 3);
+        if (t < 1) snapFrame = requestAnimationFrame(step);
+    }
+    if (from !== index) snapFrame = requestAnimationFrame(step);
 }
 
 function setLink(link, page) {
@@ -88,8 +147,13 @@ function setLink(link, page) {
     else link.removeAttribute('href');
 }
 
-function select(index, focus = false) {
-    current = (index + students.length) % students.length;
+function select(index, { focus = false, snap = false } = {}) {
+    cancelAnimationFrame(snapFrame);
+    const previousHeight = snap ? profileSheet.getBoundingClientRect().height : 0;
+    profileMotion?.cancel();
+    const previous = current;
+    current = wrap(index);
+    if (previous !== current) document.dispatchEvent(new Event('wiki:student-change'));
     const student = students[current];
     selectors.forEach((button, i) => {
         button.setAttribute('aria-pressed', i === current);
@@ -102,7 +166,8 @@ function select(index, focus = false) {
         left: active.offsetLeft + (active.offsetWidth - roster.clientWidth) / 2,
         behavior: reduceMotion.matches ? 'instant' : 'smooth'
     });
-    showArt(student);
+    artSwitch.hidden = !student.mod;
+    artSwitch.querySelector('span').textContent = modView && student.mod ? '学生立绘' : '模组形象';
     art.setAttribute('aria-label', fullName(student));
     setLink(art, student.page);
     setLink(document.querySelector('#profile-link'), student.page);
@@ -122,19 +187,22 @@ function select(index, focus = false) {
     document.querySelector('.pending').hidden = Boolean(student.page);
     document.querySelector('.stats').hidden = !student.stats;
     document.querySelectorAll('.stats dd').forEach((el, i) => el.textContent = student.stats?.[i] ?? '');
+    if (snap) snapTo(index, previousHeight);
+    else drawArt(current, true);
 }
 
 artSwitch.addEventListener('click', () => {
     modView = !modView;
-    showArt(students[current]);
+    slides.clear();
+    select(current);
 });
 document.querySelector('#previous-character').addEventListener('click', () => select(current - 1));
 document.querySelector('#next-character').addEventListener('click', () => select(current + 1));
 document.addEventListener('keydown', event => {
-    if (community.open || event.altKey || event.ctrlKey || event.metaKey) return;
+    if (gesture?.dragging || document.querySelector('dialog[open]') || event.altKey || event.ctrlKey || event.metaKey) return;
     if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
     event.preventDefault();
-    select(current + (event.key === 'ArrowRight' ? 1 : -1), roster.contains(document.activeElement));
+    select(current + (event.key === 'ArrowRight' ? 1 : -1), { focus: roster.contains(document.activeElement) });
 });
 
 let lastWheelStep = -Infinity;
@@ -145,28 +213,57 @@ document.querySelector('.character-directory').addEventListener('wheel', event =
     const delta = event.deltaY || event.deltaX;
     if (!delta) return;
     event.preventDefault();
-    if (event.timeStamp - lastWheelStep < 230) return;
+    if (gesture?.dragging || event.timeStamp - lastWheelStep < 230) return;
     lastWheelStep = event.timeStamp;
     select(current + Math.sign(delta));
 }, { passive: false });
 
-// 立绘区滑动切换，底栏保留原生的横向滚动。
-let gesture;
-stage.addEventListener('touchstart', event => {
-    gesture = event.touches.length === 1 ? event.touches[0] : null;
-}, { passive: true });
-stage.addEventListener('touchend', event => {
-    if (!gesture) return;
-    const touch = event.changedTouches[0];
-    const dx = touch.clientX - gesture.clientX;
-    const dy = touch.clientY - gesture.clientY;
-    if (Math.abs(dx) >= 40 && Math.abs(dx) > Math.abs(dy)) {
-        event.preventDefault();
-        select(current - Math.sign(dx));
+// 确认横拖后再捕获指针，轻点仍打开档案，纵向滚动交给浏览器。
+stage.addEventListener('pointerdown', event => {
+    if (!event.isPrimary || event.button !== 0 || event.target.closest('button, .profile-actions')) return;
+    if (event.pointerType === 'mouse' && !artArea.contains(event.target)) return;
+    gesture = { id: event.pointerId, x: event.clientX, y: event.clientY };
+    getSlide(current - 1);
+    getSlide(current + 1);
+});
+
+window.addEventListener('pointermove', event => {
+    if (event.pointerId !== gesture?.id) return;
+    const dx = event.clientX - gesture.x;
+    if (!gesture.dragging) {
+        const dy = event.clientY - gesture.y;
+        if (Math.max(Math.abs(dx), Math.abs(dy)) < 6) return;
+        if (Math.abs(dx) <= Math.abs(dy)) {
+            gesture = null;
+            return;
+        }
+        cancelAnimationFrame(snapFrame);
+        gesture.dragging = true;
+        gesture.start = position;
+        gesture.spacing = art.clientWidth * slideSpacing;
+        stage.setPointerCapture(event.pointerId);
+        artArea.classList.add('is-dragging');
     }
+    drawArt(gesture.start - dx / gesture.spacing);
+});
+
+function finishDrag(event) {
+    if (!gesture || (event.pointerId != null && event.pointerId !== gesture.id)) return;
+    const drag = gesture;
     gesture = null;
-}, { passive: false });
-stage.addEventListener('touchcancel', () => { gesture = null; });
+    if (!drag.dragging) return;
+    artArea.classList.remove('is-dragging');
+    if (stage.hasPointerCapture(drag.id)) stage.releasePointerCapture(drag.id);
+    if (event.type === 'pointerup') drawArt(drag.start - (event.clientX - drag.x) / drag.spacing);
+    select(Math.round(position), { snap: true });
+}
+window.addEventListener('pointerup', finishDrag);
+window.addEventListener('pointercancel', finishDrag);
+window.addEventListener('blur', finishDrag);
+stage.addEventListener('lostpointercapture', event => {
+    // 触屏从图片转交捕获时，图片自身也会冒泡该事件。
+    if (event.target === stage) finishDrag(event);
+});
 document.querySelector('#icon-btn').addEventListener('click', () => community.showModal());
 community.addEventListener('click', event => {
     const bounds = community.getBoundingClientRect();

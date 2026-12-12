@@ -1,0 +1,350 @@
+/* 全站设置入口。首页保留最右侧的加群按钮作为弹窗定位基准。 */
+.ba-theme .wiki-settings-trigger {
+    display: inline-grid;
+    place-items: center;
+    width: 46px;
+    height: 44px;
+    flex: none;
+    margin-left: auto;
+    padding: 0;
+    cursor: pointer;
+    color: var(--ba-navy);
+}
+.ba-theme :is(.wiki-settings-trigger, .wiki-settings) svg {
+    display: block;
+    width: 23px;
+    height: 23px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+.home-header-inner { --head-gap: clamp(28px, 3.5vw, 60px); gap: var(--head-gap); }
+.wiki-home .wiki-settings-trigger + .community-button { margin-left: calc(18px - var(--head-gap)); }
+.wiki-article .sidebar-header {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    padding-inline: 7%;
+}
+.wiki-article .sidebar-header i { margin-right: 9px; }
+.wiki-article .wiki-settings-trigger {
+    border: 1px solid var(--ba-line);
+    border-radius: 8px;
+    background: var(--ba-white);
+    box-shadow: 0 3px 8px #25436018;
+}
+.wiki-article .wiki-settings-trigger:hover { background: var(--ba-pale); }
+.wiki-article .wiki-settings-trigger:active { scale: .95; }
+@media (max-width: 768px) {
+    .wiki-article .sidebar, .wiki-article .sidebar:hover { padding-right: 106px; }
+    .wiki-article .sidebar-header {
+        display: flex;
+        position: absolute;
+        inset: 12px 58px auto auto;
+        padding: 0;
+        min-height: 0;
+        height: 44px;
+        border: 0;
+        background: none;
+    }
+    .wiki-article .sidebar-header :is(i, h2) { display: none; }
+    .wiki-article .wiki-settings-trigger { width: 44px; }
+}
+@media (max-width: 760px), (max-aspect-ratio: 9/10) {
+    .home-header-inner { --head-gap: 14px; }
+    .wiki-home .wiki-settings-trigger { width: 42px; height: 40px; }
+    .wiki-home .wiki-settings-trigger + .community-button { margin-left: 0; }
+}
+@media (max-width: 365px) {
+    .home-header-inner { --head-gap: 11px; }
+    .home-header h1 { max-width: 36vw; }
+    .wiki-home .community-button { padding-inline: 8px; }
+}
+@media (min-width: 580px) and (max-height: 600px) {
+    .wiki-home .wiki-settings-trigger { height: 36px; }
+}
+
+/* 选项即时生效。小屏横放时只滚动内容，关闭键仍在顶栏。 */
+html:has(.wiki-settings[open]) { overflow: hidden; }
+.ba-theme .wiki-settings {
+    --control: #227ba7;
+    --track: #cee0ef;
+    position: fixed;
+    inset: 0;
+    width: min(480px, 92vw);
+    max-height: 90svh;
+    margin: auto;
+    padding: 0;
+    overflow: hidden;
+    border: 1px solid var(--ba-line);
+    border-radius: 14px;
+    background: var(--ba-white);
+    color: var(--ba-navy);
+    font: 600 16px/1.5 var(--ba-font);
+    box-shadow: 0 20px 70px #06152566;
+}
+.wiki-settings[open] { display: flex; flex-direction: column; }
+.wiki-settings::backdrop { background: #061a33a1; backdrop-filter: blur(4px); }
+.ba-theme .wiki-settings header {
+    position: relative;
+    padding: 13px 50px 11px;
+    background: linear-gradient(90deg, transparent, white 94%), url(../image/ba/Common_Top_Menu_Bg.png) left top / auto 135% no-repeat;
+    border-bottom: 1px solid var(--ba-line);
+}
+.ba-theme .wiki-settings h2 { color: inherit; text-align: center; font-size: 22px; margin: 0; line-height: 1.5; }
+.wiki-settings h2::after { content: ""; display: block; margin: 4px auto 0; width: 42px; height: 4px; background: var(--ba-yellow); }
+.ba-theme .wiki-settings button {
+    display: grid;
+    place-items: center;
+    min-width: 44px;
+    height: 44px;
+    border: 0;
+    border-radius: 7px;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+    font: inherit;
+}
+.ba-theme .wiki-settings button:hover { background: var(--ba-pale); }
+.ba-theme .wiki-settings button:active { scale: .96; }
+.ba-theme .wiki-settings button:disabled { opacity: .45; cursor: default; }
+.wiki-settings .settings-close { position: absolute; right: 11px; top: 11px; }
+.settings-body { padding: clamp(18px, 5vw, 30px); overflow-y: auto; overscroll-behavior: contain; }
+.settings-body fieldset { min-width: 0; padding: 0; margin: 0; border: 0; }
+.settings-body legend, .volume-title {
+    padding: 0;
+    font-weight: 750;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+.theme-options { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.theme-options label {
+    position: relative;
+    overflow: hidden;
+    display: grid;
+    border-radius: 9px;
+    border: 2px solid var(--ba-line);
+    cursor: pointer;
+}
+.theme-options input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.theme-options label:has(:focus-visible) { outline: 2px solid var(--control); outline-offset: 3px; }
+.theme-options label:has(:checked) { border-color: #39bfe9; background: var(--ba-pale); }
+.theme-options label:hover { border-color: var(--ba-cyan); }
+.theme-preview {
+    height: clamp(66px, 12svh, 104px);
+    position: relative;
+    background: url(../image/ba/front.webp) center 38% / cover,
+        url(../image/ba/cloud.webp) center / cover, url(../image/ba/sky.webp) center / cover;
+}
+.theme-preview.night { background-color: #243e64; background-blend-mode: multiply; }
+.theme-preview::after {
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    top: 15px;
+    left: 18px;
+    background: #fffbd6;
+    box-shadow: 0 0 0 5px #ffd45799, 0 0 22px 7px #fff6c3;
+}
+.theme-preview.night::after {
+    background: none;
+    box-shadow: -6px 4px 0 0 #fff5c3, 23px 6px 0 -9px white, 50px -2px 0 -9px white, 32px 23px 0 -9px white;
+}
+.theme-options label span:last-child {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 4px;
+    padding: 9px clamp(8px, 2.5vw, 14px);
+    font-size: clamp(14px, 3vw, 16px);
+}
+.ba-theme .theme-options label svg {
+    width: 20px;
+    height: 20px;
+    padding: 2px;
+    color: #163855;
+    background: var(--ba-cyan);
+    border-radius: 50%;
+    stroke-width: 3;
+    visibility: hidden;
+}
+.theme-options input:checked ~ span svg { visibility: visible; }
+.volume-title { margin: 24px 0 8px; display: flex; justify-content: space-between; align-items: center; }
+.volume-title output { font-variant-numeric: tabular-nums; color: var(--control); }
+.volume-controls { display: flex; align-items: center; gap: 14px; }
+.ba-theme .volume-controls button { background: var(--ba-pale); color: var(--ba-navy); }
+.ba-theme .volume-controls .test-sound { min-width: 70px; background: var(--ba-cyan); color: #163855; }
+.ba-theme .volume-controls button:enabled:hover { box-shadow: inset 0 0 0 2px #3dbfe6; }
+#wiki-volume {
+    flex: 1;
+    min-width: 0;
+    height: 44px;
+    padding: 0;
+    border: 0;
+    margin: 0;
+    cursor: pointer;
+    appearance: none;
+    background: linear-gradient(to right, #31bae9 var(--volume), var(--track) var(--volume)) center / 100% 7px no-repeat;
+}
+#wiki-volume::-webkit-slider-thumb {
+    appearance: none;
+    width: 21px;
+    height: 21px;
+    background: white;
+    border: 4px solid #31bae9;
+    border-radius: 50%;
+    box-shadow: 0 2px 6px #17375540;
+}
+#wiki-volume::-moz-range-thumb { background: white; border: 4px solid #31bae9; border-radius: 50%; }
+
+/* 夜间仍以青蓝表示交互、黄色表示选中。插图、头像、二维码保留原色。 */
+html[data-theme="night"] { color-scheme: dark; background: #0c192b; }
+[data-theme="night"] .ba-theme {
+    --ba-ink: #d7e6f5;
+    --ba-navy: #eff7ff;
+    --ba-muted: #abc3da;
+    --ba-line: #385372;
+    --ba-white: #172a41;
+    --ba-pale: #243f5c;
+    --ba-cyan: #68d6fc;
+    --ba-shadow: 0 8px 25px #020b1942;
+    --deep: #102136;
+    --raised: #203852;
+    --band: #295476;
+    --on-light: #142e49;
+    --header-bg: linear-gradient(118deg, #234666 0 16%, #1e3955 16% 33%, transparent 33%), linear-gradient(110deg, #1c344f, #14253b);
+    color: var(--ba-ink);
+    background: #0c192b;
+}
+[data-theme="night"] .ba-theme :focus-visible { outline-color: var(--ba-cyan); }
+[data-theme="night"] .ba-theme :is(.home-header, .sidebar-header, .content-header, dialog header),
+[data-theme="night"] #tradeModal header {
+    background: var(--header-bg);
+    border-color: var(--ba-line);
+}
+[data-theme="night"] .wiki-settings { --control: var(--ba-cyan); --track: #415a79; }
+[data-theme="night"] .wiki-settings .test-sound { color: var(--on-light); }
+[data-theme="night"] .wiki-settings .test-sound:hover { background: #94e6ff; }
+
+/* 首页 */
+.home-header h1 .title-night,
+[data-theme="night"] .home-header h1 .title-day { display: none; }
+[data-theme="night"] .home-header h1 .title-night { display: block; }
+[data-theme="night"] .home-header {
+    --header-bg:
+        linear-gradient(115deg, transparent 32%, #77ceff0b 32% 38%, transparent 38% 39%, #77ceff08 39% 41%, transparent 41%),
+        linear-gradient(104deg, #1c3956, #172f4a 45%, #13263e);
+    box-shadow: 0 4px 14px #04112540;
+}
+[data-theme="night"] .home-header h2::before {
+    background: linear-gradient(transparent, #79c4e7 25% 75%, transparent);
+}
+[data-theme="night"] .scene { z-index: -2; filter: blur(4px) saturate(.85) brightness(.64); }
+[data-theme="night"] .character-directory::before {
+    mask-image: none;
+    background: linear-gradient(110deg, #0c235070, #13396666 53%, #092040aa), linear-gradient(transparent 70%, #07192dec);
+}
+[data-theme="night"] .profile-sheet {
+    background: linear-gradient(115deg, #182c43fa 40%, #234463f7);
+    border-color: #547796;
+}
+[data-theme="night"] .profile-sheet::before { opacity: .14; }
+[data-theme="night"] .crest { filter: brightness(0) invert(1); opacity: .09; }
+[data-theme="night"] .school::before { background: var(--band); }
+[data-theme="night"] .wiki-home :is(.club, .directory-position, .stats dt, .pending) { color: var(--ba-muted); }
+[data-theme="night"] .profile .pending { --keyhole: var(--ba-white); }
+[data-theme="night"] .profile .quote { color: var(--ba-ink); }
+[data-theme="night"] .directory-position strong { color: var(--ba-cyan); }
+[data-theme="night"] .stats, [data-theme="night"] .stats > div + div { border-color: var(--ba-line); }
+[data-theme="night"] .roster {
+    background: linear-gradient(110deg, #162e48, #1c3855 50%, #12273f);
+    border-color: #477299;
+}
+[data-theme="night"] .student:not([aria-pressed=true]) { border-color: #567291; }
+[data-theme="night"] .wiki-home .student[aria-pressed=true] { box-shadow: 0 0 0 2px #ffe79c80, 0 4px 13px #081524ab; }
+[data-theme="night"] .wiki-home .bevel:not(#profile-link)::before {
+    background: linear-gradient(115deg, transparent 68%, #81cfff12 68% 84%, transparent 84%), var(--ba-pale);
+    border-color: #557798;
+    box-shadow: 0 3px 0 #0a1928b0, inset 0 1px #ffffff1c;
+}
+[data-theme="night"] #profile-link { color: var(--on-light); }
+[data-theme="night"] .profile-actions a:not([href]) { opacity: .63; }
+[data-theme="night"] .community-dialog { background: var(--deep); border-color: var(--ba-line); }
+
+/* 阅读区与导航 */
+[data-theme="night"] .wiki-article {
+    background: linear-gradient(120deg, #0d1c30f5, #081a31ed), url(../image/ba/Scenario_Bg.png) center / cover fixed;
+}
+[data-theme="night"] .wiki-article::before, [data-theme="night"] .wiki-article::after { opacity: .04; animation: none; }
+[data-theme="night"] .wiki-article .sidebar { background: var(--deep); border-color: var(--ba-line); }
+[data-theme="night"] .wiki-article .menu-item i { color: var(--ba-muted); }
+[data-theme="night"] .wiki-article .sidebar .submenu { background: var(--ba-white); }
+[data-theme="night"] .wiki-article .sidebar .submenu-item { color: var(--ba-ink); }
+[data-theme="night"] .wiki-article .sidebar :is(.submenu-item, .menu-item):hover { background: var(--raised); }
+[data-theme="night"] .wiki-article .sidebar .active-page { background: var(--ba-pale) !important; }
+[data-theme="night"] .wiki-article .sidebar :is(.active-category, .nav-open) > .menu-item {
+    background: linear-gradient(117deg, transparent 72%, #fff2 72% 83%, transparent 83%), var(--band);
+    color: var(--ba-navy);
+}
+[data-theme="night"] .wiki-article .sidebar :is(.active-category, .nav-open) > .menu-item i { color: var(--ba-cyan); }
+[data-theme="night"] .wiki-article .menu-category .menu-item::after { border-color: var(--ba-muted); }
+[data-theme="night"] .wiki-article :is(.profile-intro, .wiki-content, .charitem:has(.item_info), .wiki-table, .slide-caption, .search-box, .field-guide section),
+[data-theme="night"] #tradeModal {
+    background: var(--ba-white);
+    border-color: var(--ba-line);
+}
+[data-theme="night"] .wiki-article :is(.charitem, .info-box, .paneldata, .empty-state, .search-box input, .wiki-table tbody tr:nth-child(even) td) {
+    background: var(--raised);
+    border-color: var(--ba-line);
+}
+[data-theme="night"] .wiki-article :is(.info-box, .charitem:not(:has(.item_info))) { border-left-color: var(--ba-cyan); }
+[data-theme="night"] .wiki-article :is(.wiki-content h2, .category-tag, .last-updated, .tag, .wiki-table td, .category-btn, .mob-tab, .carousel-btn, .skin-toggle, #icon-btn) {
+    border-color: var(--ba-line);
+}
+[data-theme="night"] .wiki-article .wiki-content :is(h3,h4,h5,h6,strong,b,abbr,summary),
+[data-theme="night"] .wiki-article .paneldata :is(span,strong) { color: var(--ba-navy); }
+[data-theme="night"] .wiki-article .wiki-content [style*="color: rgb("] { color: var(--ba-ink) !important; }
+[data-theme="night"] .wiki-article .u-c-red { color: #ff9496 !important; }
+[data-theme="night"] .wiki-article .wiki-content a[href]:not(.card) { color: var(--ba-cyan); }
+[data-theme="night"] .wiki-article abbr:hover { background: var(--ba-pale); }
+[data-theme="night"] .wiki-article .wiki-table thead th { background: var(--band); }
+[data-theme="night"] .wiki-article .item_info { background: linear-gradient(123deg, #285174 45%, #234360 45% 86%, transparent 86%) top / 100% 128px no-repeat, var(--raised); }
+[data-theme="night"] .wiki-article :is(.u-blur, .u-glass, .u-glass-top) { background-color: var(--ba-white); }
+[data-theme="night"] .wiki-article :is(.u-tint, .u-cookicon, .u-pill) { background-color: var(--ba-pale) !important; }
+[data-theme="night"] .wiki-article .image-carousel-container { background: linear-gradient(120deg, #154064c9, #173354eb), url(../image/ba/Scenario_Bg.png) center / cover; }
+[data-theme="night"] .wiki-article .skin-toggle-input:not(:checked) ~ .skin-toggle img { filter: brightness(0) invert(1); }
+[data-theme="night"] .wiki-article .catalog .card {
+    background: linear-gradient(122deg, #244560 22%, #203c57 22% 75%, #24415d 75%);
+    border-color: var(--ba-line);
+}
+[data-theme="night"] .wiki-article .catalog .card:hover { border-color: var(--ba-cyan); }
+[data-theme="night"] .wiki-article .catalog .card span { background: var(--deep); border-color: var(--band); }
+[data-theme="night"] .wiki-article :is(.category-btn.active, .mob-tab-input:checked + .mob-tab, .search-box button) { background: var(--ba-cyan); color: var(--on-light); }
+[data-theme="night"] .wiki-article .search-box button:hover { background: #98e5ff; }
+[data-theme="night"] .wiki-article .audio-btn { --ba-navy: var(--on-light); }
+[data-theme="night"] .wiki-article input::placeholder { color: var(--ba-muted); }
+
+/* 生物、作物与黑服交易 */
+[data-theme="night"] .field-guide :is(section, dialog) a { color: var(--ba-cyan); }
+[data-theme="night"] .field-guide :is(section, dialog) b { color: var(--ba-navy); }
+[data-theme="night"] .field-guide :is(.entry-title span, blockquote) { color: var(--ba-muted); }
+[data-theme="night"] .field-guide :is(.readings, .wave-count) dd { color: var(--ba-navy); }
+[data-theme="night"] .field-guide :is(.entry-title b, .entry-links a:last-child, .pose-toggle, #modalWiki, .harvest input:checked + label) { color: var(--on-light); }
+[data-theme="night"] .field-guide .specimen { background: linear-gradient(145deg,#204267,#31628a 66%,#294e6e); }
+[data-theme="night"] .field-guide .specimen::before { opacity: .23; }
+[data-theme="night"] .field-guide :is(.chapter .tip, .facts > div:nth-child(odd), .growth, .yield-pair figure, .sketch-list tbody tr:nth-child(even), .exchange, .trade-search) {
+    background: var(--raised);
+    border-color: var(--ba-line);
+}
+[data-theme="night"] .field-guide :is(.chapter h2 span, .rings span, .sketch-list thead) { background: var(--band); }
+[data-theme="night"] .field-guide .range-map { background: radial-gradient(#355272 1px, transparent 1.3px) 0 0 / 13px 13px, var(--deep); }
+[data-theme="night"] .field-guide .rings { background: radial-gradient(circle closest-side, #285779 39%, #6392b4 39% 40%, #214261 40% 59%, #6392b4 59% 60%, #1e3a54bb 60%); }
+[data-theme="night"] .field-guide .range-list dt { color: var(--ba-cyan); }
+[data-theme="night"] .field-guide .product-links a:not(:hover)::before { background-color: var(--ba-pale); }
+[data-theme="night"] .field-guide .product-links a:hover { color: var(--on-light); }
+[data-theme="night"] .field-guide #bsGrid .bs-card { background: linear-gradient(112deg, #294f70 20%, var(--raised) 20%); }
+[data-theme="night"] .field-guide :is(#roleToggle:hover, #roleToggle[aria-expanded=true], #bsTabs button:hover, #bsTabs [aria-pressed=true], .trade-pages button:enabled:hover, #bsDots [aria-current]) { color: var(--on-light); }
