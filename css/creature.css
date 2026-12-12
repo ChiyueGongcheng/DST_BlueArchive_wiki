@@ -1,514 +1,796 @@
-/* =====================================================================
-   生物图鉴页样式（css/creature.css）
-   ---------------------------------------------------------------------
-   用途：给「生物介绍」页面用的一套组件，配合 character.css / utils.css。
-   配色、圆角、阴影、断点全部沿用站点原有的一套值
-   （主色 #1a2a6c / #2a5298，强调粉 #ff9a9e，卡片圆角 16px，
-     阴影 0 10px 30px rgba(0,0,0,.06)，断点 1200 / 900 / 768 / 480），
-   所以生物页和角色页、物品页看起来是同一张皮肤。
+/* 黑服、生物、作物图鉴共用的档案。侧栏与页头沿用 ba-theme。 */
+.field-guide .content-container {
+    width: 100%;
+    --inset: clamp(22px, 2.8vw, 44px);
+    --space: clamp(18px, 1.6vw, 28px);
+    container: guide / inline-size;
+}
 
-   模块清单：
-     .mob-card           生物名片：顶部形态切换 + 各形态的立绘 / 属性 / 掉落物
-     .mob-tabs           形态切换标签（纯 CSS 单选实现，不依赖脚本）
-     .mob-portrait       立绘框；没图时放 .mob-portrait-empty 占位
-     .mob-stats          核心属性网格
-     .mob-meta           元信息（生成自 / 生成代码）
-     .mob-drops          掉落物网格
-     .mob-variant-title  形态变体标题（火焰 / 寒冰两套配色）
+.field-guide :is(section, #list) { scroll-margin-top: 24px; }
+.field-guide section {
+    color: var(--ba-ink);
+    font-size: clamp(16px, 1.17vw, 19px);
+    line-height: 1.9;
+    border-radius: 12px;
+    background: #fff;
+    margin-bottom: var(--page-gap);
+    box-shadow: var(--ba-shadow);
+}
+.field-guide :is(section, dialog) a {
+    text-underline-offset: .2em;
+    color: #116692;
+    font-weight: 700;
+}
+.field-guide :is(section, dialog) a:hover { color: #094568; }
+.field-guide :is(section, dialog) b { color: #1d436a; }
+.field-guide section p { text-wrap: pretty; }
+.field-guide section p b { white-space: nowrap; }
+.field-guide :is(section, dialog) button {
+    cursor: pointer;
+    border: 0;
+    font-size: inherit;
+    color: var(--ba-navy);
+    font-weight: 700;
+    line-height: 1.5;
+    transition: background-color .15s, box-shadow .15s, scale .12s;
+}
+.field-guide :is(section, dialog) button:enabled:active { scale: .975; }
+.field-guide [hidden] { display: none !important; }
 
-   依赖：character.css 里的 .wiki-content / .category-tag / .info-box /
-         .charitem / .wiki-table / .submenu 等，本文件只补生物页特有的部分。
-   ===================================================================== */
-
-/* ---------- 生物名片 ---------- */
-/* 顶部一行形态标签，下面挂若干面板；「左图右文」的横排交给 .mob-panel */
-.mob-card {
+/* 展示区 */
+.dossier {
+    display: grid;
+    grid-template-columns: 38% minmax(0, 1fr);
+    overflow: hidden;
+    border: 1px solid white;
+}
+.specimen {
+    display: grid;
+    grid-template-rows: minmax(300px, 1fr) auto;
+    position: relative;
+    isolation: isolate;
+    background: linear-gradient(140deg, #74ccfc, #bce8ff 48%, #e4f5ff 90%);
+}
+.coffee .specimen { background: linear-gradient(145deg, #8cdaff, #ccf6f1 70%, #e6f9fc); }
+.blacksuit .specimen { background: linear-gradient(145deg, #294369, #477da3 55%, #98cff1); }
+.specimen::before, .specimen::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+}
+.specimen::before {
+    background: linear-gradient(120deg, transparent 17%, #fff5 17% 23%, transparent 23% 68%, #fff6 68% 81%, transparent 81%),
+        url(../image/ba/UITex_BGPoliLight_1.png) 32% 40% / 900px auto;
+    opacity: .62;
+}
+.specimen::after {
+    background-image: linear-gradient(#fff5 1px, transparent 1px), linear-gradient(90deg, #fff5 1px, transparent 1px);
+    background-size: 33px 33px;
+    mask-image: linear-gradient(130deg, #0009, transparent 70%);
+}
+.display-art {
+    position: relative;
+    display: grid;
+    place-items: center;
+    isolation: isolate;
+    overflow: hidden;
+}
+.display-art::before {
+    content: "";
+    position: absolute;
+    width: min(74%, 298px);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    border: 2px solid #fffc;
+    outline: 1px dashed #ffffffe0;
+    outline-offset: 10px;
+    box-shadow: inset 0 0 0 10px #ffffff42, 0 0 0 25px #ffffff2e;
+    background: radial-gradient(circle, #fff7, transparent 75%);
+    z-index: -1;
+}
+.display-art::after {
+    content: "";
+    position: absolute;
+    bottom: max(6%, 50% - 184px);
+    width: min(46%, 155px);
+    height: 5.5%;
+    border-radius: 50%;
+    background: #315c7e38;
+    filter: blur(3px);
+    z-index: -1;
+}
+.display-art > img {
+    position: absolute;
+    width: 96%;
+    height: 84%;
+    max-height: 342px;
+    object-fit: contain;
+    filter: drop-shadow(0 7px 2px #28496924);
+}
+.creeper .display-art > img { max-height: 279px; }
+.creeper .display-art::after { bottom: max(6%, 50% - 146px); }
+.blacksuit .display-art > img {
+    width: 100%;
+    height: 98%;
+    object-position: bottom;
+    max-height: none;
+}
+.blacksuit .display-art > img[src$=".gif"] {
+    bottom: 0;
+    width: 100%;
+    height: 85%;
+    object-fit: cover;
+}
+.blacksuit .display-art::after { display: none; }
+.prefab {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 3px 12px;
+    text-align: center;
+    background: #274766;
+    color: #c6eaff;
+    font-size: 13px;
+    padding: 10px 8px;
+}
+.prefab code { color: white; font: 14px/1.6 Consolas, monospace; overflow-wrap: anywhere; }
+.pose-toggle {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    width: 40px;
+    height: 40px;
+    border-radius: 6px;
+    background: white;
+    box-shadow: var(--ba-shadow);
+}
+.pose-toggle::before {
+    content: "";
     display: block;
-    padding: 30px;
-    margin: 10px 0 35px;
-    background: linear-gradient(135deg, #fbfdff 0%, #f2f7fd 100%);
-    border: 1px solid #e6eef8;
-    border-radius: 16px;
-    box-shadow: 0 8px 24px rgba(26, 42, 108, 0.07);
+    width: 0;
+    border: solid transparent;
+    margin: auto;
+    border-width: 8px 0 8px 13px;
+    border-left-color: currentColor;
+}
+.pose-toggle[aria-pressed="true"] { background-color: var(--ba-cyan); }
+.pose-toggle[aria-pressed="true"]::before {
+    border: solid currentColor;
+    width: 6px;
+    height: 15px;
+    box-sizing: content-box;
+    border-width: 0 4px;
 }
 
-/* flex 子项默认 min-width:auto，不加这行会被内部内容撑破 */
-.mob-card-body {
-    flex: 1;
-    min-width: 0;
+/* 名称、数值、台词与相关条目 */
+.overview {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: var(--space);
+    padding: var(--inset);
 }
-
-/* =====================================================================
-   形态切换（参考饥荒 wiki 的 tabber）
-   ---------------------------------------------------------------------
-   纯 CSS：每个形态一个单选按钮 + 一个标签 + 一个面板，三者顺序一一对应。
-   不用任何脚本 —— 编辑器预览里会剥掉 <script>，靠脚本做的话预览就切不动了。
-
-     <div class="mob-card">
-         <div class="mob-tabs">
-             <input type="radio" name="mob-form" id="mob-form-1" class="mob-tab-input" checked>
-             <label class="mob-tab" for="mob-form-1">猎犬</label>
-             <input type="radio" name="mob-form" id="mob-form-2" class="mob-tab-input">
-             <label class="mob-tab" for="mob-form-2">红色猎犬</label>
-         </div>
-         <div class="mob-panels">
-             <div class="mob-panel">…形态 1…</div>
-             <div class="mob-panel">…形态 2…</div>
-         </div>
-     </div>
-
-   注意：同一个页面上有多张名片时，name 要各用各的（mob-form-a / mob-form-b），
-   否则radio 会串组，点一张卡会切换另一张。
-   ===================================================================== */
-
-.mob-tabs {
+.entry-title {
     display: flex;
     flex-wrap: wrap;
-    gap: 8px;
-    margin-bottom: 22px;
-    padding-bottom: 18px;
-    border-bottom: 1px solid #e8f0fa;
+    align-items: baseline;
+    gap: 6px 14px;
 }
+.entry-title h2 {
+    font-size: clamp(32px, 3vw, 46px);
+    font-weight: 850;
+    letter-spacing: -.03em;
+    color: var(--ba-navy);
+}
+.entry-title span {
+    font: 700 16px/1.4 Arial, sans-serif;
+    letter-spacing: .045em;
+    color: #547492;
+}
+.entry-title b {
+    margin-right: 3px;
+    align-self: center;
+    margin-left: auto;
+    position: relative;
+    isolation: isolate;
+    padding: 3px 14px;
+    font-size: 14px;
+}
+.entry-title b::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    transform: skew(-10deg);
+    border-radius: 4px;
+    background: linear-gradient(115deg, transparent 68%, #fff6 68% 76%, transparent 76%), var(--ba-cyan);
+    z-index: -1;
+}
+.readings, .wave-count {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding-block: 15px;
+    border-block: 1px solid var(--ba-line);
+    text-align: center;
+    line-height: 1.45;
+    font-variant-numeric: tabular-nums;
+}
+:is(.readings, .wave-count) > div + div { border-left: 1px solid var(--ba-line); }
+:is(.readings, .wave-count) dt { font-size: .85em; color: var(--ba-muted); font-weight: 550; }
+:is(.readings, .wave-count) dd {
+    font-size: clamp(21px, 1.8vw, 29px);
+    font-weight: 800;
+    color: #244a71;
+    margin-top: 6px;
+}
+.readings img { width: 1em; vertical-align: -.16em; margin-right: 4px; }
+.readings small { font-weight: 600; font-size: .6em; }
+.field-guide blockquote {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    line-height: 1.8;
+    color: #365778;
+    font-size: .95em;
+}
+.field-guide blockquote b {
+    flex: none;
+    padding: 1px 7px;
+    border-left: 4px solid var(--ba-cyan);
+    background: var(--ba-pale);
+    font-size: .9em;
+}
+.entry-links, .entry-links > *, .product-links, .product-links a, .trade-heading a {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+}
+.entry-links { padding-right: 4px; justify-content: space-between; row-gap: 14px; }
+.entry-links img, .product-links img { width: 44px; height: 44px; object-fit: contain; }
+.entry-links a:last-child, .product-links a, #modalWiki {
+    position: relative;
+    justify-content: center;
+    isolation: isolate;
+    padding: 9px 20px;
+    min-height: 46px;
+    color: #214768;
+    font-weight: 750;
+    line-height: 1.5;
+}
+.entry-links a:last-child::before, .product-links a::before, #modalWiki::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: 6px;
+    transform: skewX(-10deg);
+    background: linear-gradient(120deg, transparent 68%, #fff5 68% 80%, transparent 80%), var(--ba-cyan);
+    box-shadow: 0 3px 0 #349ac633, 0 5px 12px #20699d1c;
+    transition: background-color .16s;
+}
+.entry-links a:last-child:hover::before, .product-links a:hover::before, #modalWiki:hover::before { background-color: var(--ba-yellow); }
+.entry-links i, .product-links i, .trade-heading i { font-size: .8em; }
+.entry-links a:first-child:hover, .trade-heading a:hover { text-decoration: underline; }
 
-/* 单选按钮本体藏起来，只留标签当按钮用 */
-.mob-tab-input {
+/* 正文 */
+.chapter { padding: var(--inset); }
+.chapter h2 {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    margin-bottom: 1em;
+    color: var(--ba-navy);
+    font-size: clamp(23px, 1.85vw, 32px);
+}
+.chapter h2::after { content: ""; flex: 1; height: 1px; background: var(--ba-line); }
+.chapter h2 span {
+    background: var(--ba-navy);
+    color: white;
+    font: 800 .85em/1.6 Arial, sans-serif;
+    text-align: center;
+    padding: 1px .65em;
+    border-radius: 4px;
+    transform: skewX(-10deg);
+    box-shadow: -5px 0 var(--ba-yellow);
+    margin-left: 6px;
+}
+.chapter h3 { color: var(--ba-navy); font-size: 1.17em; }
+.chapter h3 > img, .chapter .inline-icon { width: 1.7em; vertical-align: middle; margin-inline: 0 .4em; }
+.chapter :where(p, h3, blockquote) + :is(p, blockquote), .chapter > :not(h2) + h3 { margin-top: .9em; }
+.chapter > :not(h2) + h3 { margin-top: 1.7em; }
+.chapter .tip {
+    border-left: 4px solid var(--ba-cyan);
+    background: linear-gradient(110deg, #e8f6ff, #f4faff);
+    padding: 15px 22px;
+    border-radius: 5px;
+    margin-top: var(--space);
+}
+.facts { margin-block: var(--space); }
+.facts:last-child { margin-bottom: 0; }
+.facts > div {
+    display: grid;
+    grid-template-columns: minmax(9em, 20%) 1fr;
+    padding: 12px 20px;
+    gap: 10px;
+}
+.facts > div:nth-child(odd) { background: #f0f7fd; border-radius: 5px; }
+.facts dt { font-weight: 750; color: var(--ba-navy); }
+
+/* 苦力怕的三个作用范围共用同一比例尺。 */
+.range-guide {
+    display: grid;
+    grid-template-columns: minmax(205px, 32%) 1fr;
+    gap: var(--inset);
+    align-items: center;
+}
+.range-map {
+    padding: 16px;
+    display: grid;
+    place-items: center;
+    background: radial-gradient(#b9daea 1px, transparent 1.3px) 0 0 / 13px 13px, #f4fbff;
+    border-radius: 8px;
+}
+.rings {
+    display: grid;
+    place-items: center;
+    width: min(100%, 250px);
+    aspect-ratio: 1;
+    position: relative;
+    border-radius: 50%;
+    background: radial-gradient(circle closest-side, #caecff 39%, #8bc3e0 39% 40%, #daf4fc 40% 59%, #8bc3e0 59% 60%, #e7f4ffb5 60%);
+    border: 2px dashed #7fb5dd;
+}
+.rings span {
+    position: absolute;
+    background: var(--ba-navy);
+    color: white;
+    width: 1.75em;
+    line-height: 1.75;
+    border-radius: 50%;
+    font: 700 15px/1.75 Arial, sans-serif;
+    text-align: center;
+}
+.rings span:nth-child(1) { right: -8px; }
+.rings span:nth-child(2) { top: calc(20% - 12px); }
+.rings span:nth-child(3) { left: calc(30% - 12px); }
+.rings img { width: 30%; }
+.range-list > div {
+    display: grid;
+    grid-template-columns: 5em 1fr;
+    align-items: baseline;
+    border-top: 1px solid var(--ba-line);
+    margin-top: 12px;
+    padding-top: 12px;
+}
+.range-list dt { font-size: 1.2em; font-weight: 750; color: #215e89; }
+.range-list small { font-size: .75em; }
+.wave-count { grid-template-columns: repeat(5, 1fr); margin-block: var(--space); }
+.wave-count dd { font-size: 1.16em; }
+
+/* 咖啡植株的阶段图和采摘前后对照 */
+.growth {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    list-style: none;
+    margin-block: var(--space);
+    border-radius: 8px;
+    background: linear-gradient(115deg, #f4faff, #e9f7ff);
+    padding: 16px 10px 18px;
+}
+.growth li { position: relative; text-align: center; }
+.growth img {
+    display: block;
+    width: 82%;
+    height: clamp(105px, 13cqw, 150px);
+    margin: 0 auto 10px;
+    object-position: center bottom;
+    object-fit: contain;
+}
+.growth li:nth-child(1) img { padding-top: 65px; }
+.growth li:nth-child(2) img { padding-top: 48px; }
+.growth li:nth-child(3) img { padding-top: 30px; }
+.growth li:nth-child(4) img { padding-top: 12px; }
+.growth li + li::before {
+    content: "";
+    width: .7em;
+    height: .7em;
+    border: solid #70aecb;
+    border-width: 3px 3px 0 0;
+    transform: rotate(45deg);
+    position: absolute;
+    left: -.5em;
+    top: 45%;
+}
+.growth span { display: block; color: var(--ba-muted); font-size: .88em; }
+.harvest {
+    border: 0;
+    min-width: 0;
+    margin-block: var(--space);
+    text-align: center;
+    position: relative;
+}
+.harvest :is(legend, input) {
     position: absolute;
     width: 1px;
     height: 1px;
-    opacity: 0;
-    pointer-events: none;
-}
-
-.mob-tab {
-    padding: 9px 22px;
-    border-radius: 30px;
-    font-size: 15px;
-    font-weight: 500;
-    color: #2a5298;
-    background: linear-gradient(135deg, #eef4ff 0%, #dfe9ff 100%);
-    border: 1px solid #d6e0f0;
-    cursor: pointer;
-    user-select: none;
-    transition: all 0.25s;
-    -webkit-tap-highlight-color: transparent;
-}
-
-.mob-tab:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 4px 8px rgba(42, 82, 152, 0.15);
-}
-
-/* 选中的标签：实心蓝，和未选中的浅蓝拉开对比 */
-.mob-tab-input:checked + .mob-tab {
-    color: #fff;
-    background: linear-gradient(135deg, #2a5298, #3a6ea5);
-    border-color: transparent;
-    box-shadow: 0 4px 12px rgba(42, 82, 152, 0.28);
-}
-
-.mob-panel {
-    display: none;
-    gap: 30px;
-    align-items: flex-start;
-}
-
-/* 第 N 个单选按钮选中 → 显示第 N 个面板。
-   单选按钮在 .mob-tabs 里、面板在 .mob-panels 里，两者不是兄弟关系，
-   所以不能用 ~ 选择器，得用 :has() 从名片往下找。
-   要加形态就照着往下续一行；编辑器里那对「＋ / −」按钮的上限（8 个）
-   就是照这里数的，改这里记得把编辑器那边的上限一起改。 */
-.mob-card:has(.mob-tab-input:nth-of-type(1):checked) .mob-panels > .mob-panel:nth-child(1),
-.mob-card:has(.mob-tab-input:nth-of-type(2):checked) .mob-panels > .mob-panel:nth-child(2),
-.mob-card:has(.mob-tab-input:nth-of-type(3):checked) .mob-panels > .mob-panel:nth-child(3),
-.mob-card:has(.mob-tab-input:nth-of-type(4):checked) .mob-panels > .mob-panel:nth-child(4),
-.mob-card:has(.mob-tab-input:nth-of-type(5):checked) .mob-panels > .mob-panel:nth-child(5),
-.mob-card:has(.mob-tab-input:nth-of-type(6):checked) .mob-panels > .mob-panel:nth-child(6),
-.mob-card:has(.mob-tab-input:nth-of-type(7):checked) .mob-panels > .mob-panel:nth-child(7),
-.mob-card:has(.mob-tab-input:nth-of-type(8):checked) .mob-panels > .mob-panel:nth-child(8) {
-    display: flex;
-}
-
-/* 兜底：万一 checked 被手滑删掉，也别让整张卡空着 */
-.mob-card:not(:has(.mob-tab-input:checked)) .mob-panels > .mob-panel:first-child {
-    display: flex;
-}
-
-/* ---------- 立绘框 ---------- */
-/* 图片和占位提示共用同一个方框，换成真图时页面高度不会跳 */
-.mob-portrait {
-    flex-shrink: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 240px;
-    height: 240px;
     overflow: hidden;
-    background: linear-gradient(135deg, #ffffff 0%, #eaf1fb 100%);
-    border: 1px solid #e0e8f0;
-    border-radius: 16px;
-    box-shadow: inset 0 2px 10px rgba(26, 42, 108, 0.05);
+    clip-path: inset(50%);
 }
-
-.mob-portrait img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-}
-
-/* 竖长的立绘（大多数生物全身像都是）给个高一点的框：
-   同样一张图放在正方形里只能撑到一半宽，看着会很小。
-   用法：<div class="mob-portrait mob-portrait--tall"> */
-.mob-portrait--tall {
-    height: 320px;
-}
-
-/* 还没放立绘时的虚线占位：放上 <img> 后把这一层整块删掉。
-   父级 .mob-portrait 是 flex 容器，这里靠 flex + stretch 撑满，
-   只留 12px 外边距——写 width/height:100% 会被 margin 顶出去再被裁掉。 */
-.mob-portrait-empty {
-    display: flex;
-    flex: 1;
-    align-self: stretch;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    margin: 12px;
-    border: 2px dashed #c3d4ea;
-    border-radius: 12px;
-    color: #9fb0c9;
-    text-align: center;
-}
-
-.mob-portrait-empty i {
-    font-size: 34px;
-}
-
-.mob-portrait-empty span {
-    font-size: 15px;
-    font-weight: 600;
-    color: #7d90ad;
-}
-
-.mob-portrait-empty small {
-    font-size: 12px;
-    line-height: 1.5;
-}
-
-/* ---------- 生物名 ---------- */
-.mob-name {
-    display: flex;
-    align-items: baseline;
-    gap: 12px;
-    flex-wrap: wrap;
-}
-
-/* 名字后面的英文原名 */
-.mob-en {
-    font-size: 15px;
-    font-weight: 500;
-    color: #7d90ad;
-    letter-spacing: 0.5px;
-}
-
-/* 标签行：.category-tag 自带右 / 下外边距，这里只收一下与简介之间的距离 */
-.mob-tags {
-    margin: 0 0 14px;
-}
-
-.mob-desc {
-    margin-bottom: 0;
-}
-
-/* 名片内部的小节标题（比如「掉落物」）。
-   用 <div> 而不是 <p>：.wiki-content p 的字号颜色特异性更高，会盖掉这里的设置 */
-.mob-block-title {
-    margin: 22px 0 10px;
-    padding-left: 10px;
-    font-size: 15px;
-    font-weight: 600;
-    line-height: 1.2;
-    color: #1a2a6c;
-    border-left: 3px solid #2a5298;
-    border-radius: 2px;
-}
-
-/* ---------- 核心属性网格 ---------- */
-.mob-stats {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(92px, 1fr));
-    gap: 10px;
-    margin-top: 18px;
-}
-
-.mob-stat {
-    padding: 12px 8px;
-    text-align: center;
-    background: #fff;
-    border: 1px solid #e2ebf7;
-    border-radius: 12px;
-    box-shadow: 0 4px 10px rgba(26, 42, 108, 0.05);
-    transition: transform 0.2s, box-shadow 0.2s;
-}
-
-.mob-stat:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 8px 18px rgba(42, 82, 152, 0.14);
-}
-
-.mob-stat-label {
-    display: block;
-    margin-bottom: 4px;
-    font-size: 13px;
-    color: #5a6c84;
-}
-
-.mob-stat-value {
-    display: block;
-    font-size: 21px;
+.harvest label {
+    display: inline-block;
+    padding: 7px 1.6em;
     font-weight: 700;
-    line-height: 1.2;
-    color: #1a2a6c;
-}
-
-.mob-stat-value small {
-    margin-left: 2px;
-    font-size: 12px;
-    font-weight: 500;
-    color: #5a6c84;
-}
-
-/* 生命 / 伤害 / 理智三类数值换色，扫一眼就能区分开 */
-.mob-stat--hp .mob-stat-value {
-    color: #d94f4f;
-}
-
-.mob-stat--damage .mob-stat-value {
-    color: #e2601f;
-}
-
-.mob-stat--sanity .mob-stat-value {
-    color: #7b5ea7;
-}
-
-/* ---------- 元信息栏 ---------- */
-.mob-meta {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 10px 24px;
-    margin: 18px 0 4px;
-    padding: 16px 20px;
-    background: #f7faff;
-    border: 1px solid #e8f0fa;
-    border-radius: 12px;
-}
-
-.mob-meta > div {
-    display: flex;
-    gap: 10px;
-    align-items: baseline;
-    font-size: 15px;
-}
-
-.mob-meta dt {
-    flex-shrink: 0;
-    color: #5a6c84;
-}
-
-.mob-meta dd {
-    margin: 0;
-    color: #1a2a6c;
-    font-weight: 600;
-}
-
-/* 生成代码这类小块代码：元信息栏和表格里统一是同一种长相 */
-.mob-meta code,
-.wiki-table code {
-    padding: 2px 8px;
-    font-family: Consolas, Monaco, "Courier New", monospace;
-    font-size: 14px;
-    color: #2a5298;
-    background: #eaf1fb;
+    background: var(--ba-pale);
+    color: var(--ba-navy);
+    cursor: pointer;
     border-radius: 6px;
 }
-
-/* ---------- 掉落物网格 ---------- */
-/* 一格的最小宽度：原来是 140，名字长一点（「火药 ×2 – 5」这种）就会被挤成两行，
-   所以加宽 1/4 到 175，给名字和概率说明留出余地 */
-.mob-drops {
+.harvest input:checked + label { background: var(--ba-cyan); }
+.harvest input:focus-visible + label { outline: 2px solid #17668e; outline-offset: 2px; }
+.yield-pair {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
-    gap: 12px;
-    margin: 20px 0;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 15px;
+    gap: 14px;
 }
-
-.mob-drop {
+.yield-pair figure {
     display: flex;
-    gap: 12px;
-    align-items: center;
-    padding: 12px 14px;
-    background: #fff;
-    border: 1px solid #e0e8f0;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(26, 42, 108, 0.06);
-    transition: transform 0.2s, box-shadow 0.2s;
-}
-
-.mob-drop:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 8px 18px rgba(42, 82, 152, 0.14);
-}
-
-.mob-drop-icon {
-    display: flex;
-    flex-shrink: 0;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: center;
-    width: 40px;
-    height: 40px;
-    background: linear-gradient(135deg, #f7faff 0%, #eaf1fb 100%);
-    border: 1px solid #e6eef8;
-    border-radius: 10px;
+    gap: 10%;
+    background: linear-gradient(115deg, #e8f6ff 25%, #f5faff 25% 83%, #e8f6ff 83%);
+    padding: 14px;
+    border-radius: 6px;
+}
+.yield-pair figure > img { height: 170px; width: auto; max-width: 100%; object-fit: contain; }
+#growing:checked ~ .yield-pair .stem, #picked:checked ~ .yield-pair .bearing { display: none; }
+.yield-pair figcaption b { font-size: 1.12em; }
+.yield-pair figcaption span { display: block; }
+.yield-pair figcaption img { width: 2em; vertical-align: middle; margin-right: .36em; }
+.illustrated { display: flex; align-items: center; gap: var(--space); }
+.illustrated > img { width: 80px; flex: none; }
+.illustrated p + p { margin-top: 4px; }
+.product-links { margin-block: var(--space); gap: 16px; }
+.product-links a::before { background-color: var(--ba-pale); }
+.product-links a { padding-block: 2px; }
+
+/* 黑服 */
+.encounter { list-style: none; padding-left: 10px; }
+.encounter li {
+    position: relative;
+    padding-left: 30px;
+}
+.encounter li:not(:last-child) { padding-bottom: var(--space); }
+.encounter li:not(:last-child)::before {
+    content: "";
+    position: absolute;
+    left: -1px;
+    top: 14px;
+    height: 100%;
+    width: 2px;
+    background: var(--ba-line);
+}
+.encounter li::after {
+    content: "";
+    width: 14px;
+    height: 14px;
+    position: absolute;
+    top: .4em;
+    left: -7px;
+    background: var(--ba-cyan);
+    border: 2px solid #449ed1;
+    transform: rotate(45deg);
+}
+.encounter li:last-child::after { background: var(--ba-yellow); border-color: #d3a828; top: .65em; }
+.encounter li p { margin-top: 6px; }
+.sketch-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space);
+    margin-top: var(--space);
+}
+.sketch-list table { border-collapse: collapse; text-align: left; line-height: 1.6; }
+.sketch-list th, .sketch-list td { padding: 10px 5%; width: 50%; }
+.sketch-list thead { color: white; background: var(--ba-navy); }
+.sketch-list tbody th { font-weight: 550; }
+.sketch-list tbody tr:nth-child(even) { background: #f0f7fd; }
+.sketch-list td { position: relative; }
+.sketch-list td::before {
+    content: "";
+    position: absolute;
+    left: -7px;
+    top: calc(50% - 4px);
+    width: 8px;
+    height: 8px;
+    border: solid #6198ba;
+    border-width: 2px 2px 0 0;
+    transform: rotate(45deg);
 }
 
-/* 掉落物图标与「制作配方」里的材料图标同规格：32×32
-   （对应 utils.css 的 .u-ic32；给 <img> 直接挂那个类也是同样的尺寸）。
-   没找到素材时才退回用 Font Awesome 的 <i>，见下面的 .mob-drop-icon i。 */
-.mob-drop-icon img {
-    width: 32px;
-    height: 32px;
-    object-fit: contain;
-}
-
-.mob-drop-icon i {
-    font-size: 18px;
-    color: #7d90ad;
-}
-
-.mob-drop-text {
-    min-width: 0;
-}
-
-.mob-drop-name {
-    display: block;
-    font-size: 15px;
-    font-weight: 600;
-    color: #333;
-}
-
-.mob-drop-rate {
-    display: block;
-    font-size: 12px;
-    color: #5a6c84;
-}
-
-/* ---------- 形态变体标题：火焰 / 寒冰各一套配色 ---------- */
-.mob-variant-title {
+/* 交易查询 */
+.trade-list { margin-top: calc(1.5 * var(--space)); }
+.trade-heading, .filters, #roleToggle, .trade-search, #bsTabs button, .trade-pages, #bsDots, #modalMeta {
     display: flex;
     align-items: center;
     gap: 10px;
 }
-
-.wiki-content h2.mob-variant-title--fire {
-    color: #c9541a;
+.trade-heading { justify-content: space-between; flex-wrap: wrap; margin-bottom: 16px; }
+.trade-heading small { margin-left: 6px; color: var(--ba-muted); font-size: .75em; font-weight: 500; }
+.trade-heading a { font-size: .93em; }
+.filters { margin-bottom: 16px; }
+.role-avatar { width: 32px; height: 32px; object-fit: contain; }
+#roleToggle, #bsTabs button, .trade-search, .trade-pages button, #bsGrid > button:not(.bs-card) {
+    border-radius: 6px;
+    padding: 8px 16px;
+    background: var(--ba-pale);
 }
-
-.wiki-content h2.mob-variant-title--fire:after {
-    background: linear-gradient(90deg, #e2601f, #f0a06a);
+#roleToggle { justify-content: flex-start; min-width: 12em; }
+#roleToggle::after {
+    content: "";
+    height: 9px;
+    width: 9px;
+    border: solid currentColor;
+    border-width: 0 2px 2px 0;
+    transform: translateY(-2px) rotate(45deg);
+    margin-left: auto;
 }
-
-.wiki-content h2.mob-variant-title--ice {
-    color: #2f6fb5;
+#roleToggle[aria-expanded="true"]::after { transform: translateY(2px) rotate(225deg); }
+.trade-search {
+    min-width: 0;
+    flex: 1;
+    background: white;
+    border: 1px solid #a8c8de;
+    height: 48px;
+    color: #4d769b;
 }
-
-.wiki-content h2.mob-variant-title--ice:after {
-    background: linear-gradient(90deg, #2f6fb5, #6aa9e0);
+.trade-search:focus-within { outline: 2px solid #2781ae; outline-offset: 1px; }
+.trade-search input {
+    height: 100%;
+    width: 100%;
+    min-width: 0;
+    border: 0;
+    background: transparent;
+    outline: none;
+    font-size: 16px;
+    color: var(--ba-ink);
 }
-
-/* ---------- 变体卡片里的小标题（火 / 冰 / 普通形态的强调线） ---------- */
-.mob-variant-card {
-    border-left: 4px solid #2a5298;
+#bsTabs {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(142px, 1fr));
+    gap: 8px;
+    margin-bottom: var(--space);
+    max-height: min(425px, 50vh);
+    overflow-y: auto;
+    padding: 5px;
 }
-
-.mob-variant-card--fire {
-    border-left-color: #e2601f;
+#bsTabs button { font-size: 15px; gap: 7px; padding-inline: 10px; }
+#roleToggle:hover, #bsTabs button:hover, .trade-pages button:enabled:hover,
+#roleToggle[aria-expanded="true"], #bsTabs [aria-pressed="true"] { background: var(--ba-cyan); }
+#bsGrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
 }
-
-.mob-variant-card--ice {
-    border-left-color: #2f6fb5;
+#bsGrid > :not(.bs-card) { grid-column: 1 / -1; justify-self: center; }
+#bsGrid .bs-card {
+    display: grid;
+    align-items: center;
+    text-align: left;
+    grid-template-columns: 64px 1fr auto;
+    gap: 16px;
+    padding: 14px 18px;
+    border-radius: 8px;
+    background: linear-gradient(112deg, #e0f5ff 78px, #f4faff 79px);
+    border: 1px solid var(--ba-line);
 }
-
-/* .charitem 原本是「左边文字 + 右边贴图」，
-   这里的贴图换成占位框，尺寸跟 .item_img 对齐（200×200） */
-.mob-variant-card .mob-portrait {
-    width: 200px;
-    height: 200px;
+#bsGrid .bs-card:hover {
+    border-color: #54badf;
+    box-shadow: 0 2px 8px #1b649024;
 }
-
-/* ---------- 响应式：窄屏名片改为上下排列 ---------- */
-@media (max-width: 900px) {
-    .mob-card {
-        padding: 22px;
-    }
-
-    /* 面板内部由「左图右文」改成上下，立绘居中 */
-    .mob-panel {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .mob-portrait {
-        width: 200px;
-        height: 200px;
-    }
-
-    .mob-card-body {
-        width: 100%;
-    }
+.bs-card .reward-icon { width: 58px; height: 58px; object-fit: contain; filter: drop-shadow(0 2px 2px #20446126); }
+.trade-text { display: grid; gap: 5px; }
+.trade-text span, .trade-role { font-size: .86em; font-weight: 500; color: var(--ba-muted); }
+.trade-role {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    min-width: 4em;
+    gap: 4px;
 }
-
-@media (max-width: 768px) {
-    .mob-stats {
-        grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
-    }
-
-    .mob-meta {
-        grid-template-columns: 1fr;
-        padding: 14px 16px;
-    }
-
-    /* 窄屏下标签换行后收一点，别占掉半屏 */
-    .mob-tabs {
-        gap: 6px;
-        margin-bottom: 18px;
-        padding-bottom: 14px;
-    }
-
-    .mob-tab {
-        padding: 8px 16px;
-        font-size: 14px;
-    }
-
-    /* 变体卡片在窄屏下由 character.css 改成上下排列，
-       占位框跟着居中，不要贴着左边 */
-    .mob-variant-card .mob-portrait {
-        margin: 0 auto 12px;
-    }
+.trade-pages { justify-content: center; margin-top: var(--space); }
+.trade-pages button, #bsDots button {
+    width: 42px;
+    height: 42px;
+    line-height: 1;
+    padding: 0;
 }
-
+.trade-pages button:disabled { opacity: .42; cursor: default; }
+#bsDots [aria-current] { background: var(--ba-yellow); }
+body:has(#tradeModal[open]) { overflow: hidden; }
+#tradeModal {
+    inset: 0;
+    margin: auto;
+    color: var(--ba-ink);
+    border: 0;
+    border-radius: 12px;
+    box-shadow: 0 12px 40px #162e514d;
+    width: min(94vw, 550px);
+    max-width: none;
+    max-height: 90vh;
+    max-height: 90dvh;
+    line-height: 1.7;
+    overflow: hidden;
+}
+#tradeModal[open] { display: flex; flex-direction: column; }
+#tradeModal::backdrop { background: #172d46a8; }
+#tradeModal header {
+    position: relative;
+    padding: 18px 52px 12px;
+    flex: none;
+    text-align: center;
+    background: linear-gradient(90deg, transparent, white 84%), url(../image/ba/Common_Top_Menu_Bg.png) left top / auto 135% no-repeat;
+    border-bottom: 1px solid var(--ba-line);
+}
+#modalTitle { font-size: 22px; color: var(--ba-navy); }
+#modalTitle::after {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 4px;
+    background: var(--ba-yellow);
+    transform: skewX(-22deg);
+    margin: 6px auto 0;
+}
+#tradeClose {
+    position: absolute;
+    right: 12px;
+    top: calc(50% - 22px);
+    width: 44px;
+    height: 44px;
+    border-radius: 6px;
+    color: var(--ba-navy);
+    font: 400 32px/1 Arial, sans-serif;
+    background: transparent;
+}
+#tradeClose:hover { background: var(--ba-pale); }
+.deal-content { text-align: center; padding: 24px; overflow: auto; }
+.exchange {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    gap: 8px;
+    align-items: center;
+    padding: 16px 12px;
+    border-radius: 8px;
+    background: #edf7ff;
+}
+.exchange > div { align-self: stretch; display: flex; flex-direction: column; }
+.exchange h3 { font-size: 15px; color: var(--ba-muted); margin-bottom: 10px; }
+#modalCost, #modalReward {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 6px;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+}
+.payment { display: flex; align-items: center; gap: 6px; }
+.payment:only-child { flex-direction: column; }
+.exchange img { width: 36px; height: 36px; object-fit: contain; }
+#modalReward img, .payment:only-child img { width: 56px; height: 56px; }
+#modalDesc { margin: 20px auto; }
+#modalMeta { flex-wrap: wrap; justify-content: center; font-size: 15px; }
+#modalMeta span { color: var(--ba-muted); }
+#modalWiki { display: inline-flex; align-items: center; margin-top: 20px; text-decoration: none; }
+@container guide (max-width: 800px) {
+    #bsGrid .bs-card { padding: 12px; gap: 12px; grid-template-columns: 50px 1fr auto; }
+    .bs-card .reward-icon { width: 46px; height: 46px; }
+}
+@container guide (max-width: 650px) {
+    .filters { align-items: stretch; flex-direction: column; }
+    .trade-search { flex: none; }
+    #bsGrid { grid-template-columns: 1fr; gap: 9px; }
+    #bsGrid .bs-card { background: linear-gradient(112deg, #e0f5ff 55px, #f4faff 56px); }
+    #bsTabs { grid-template-columns: 1fr 1fr; gap: 6px; }
+    #bsTabs button { font-size: 14px; padding-inline: 6px; }
+    .trade-pages, #bsDots { gap: 4px; }
+    .trade-pages button, #bsDots button { width: clamp(26px, 8.6cqw, 40px); height: 40px; }
+}
 @media (max-width: 480px) {
-    .mob-portrait {
-        width: 160px;
-        height: 160px;
-    }
+    .deal-content { padding: 14px; }
+    .exchange { font-size: 14px; padding-inline: 5px; gap: 4px; }
+    .payment img { width: 27px; height: 27px; }
+}
 
-    /* 变体卡片里的占位框跟着缩，否则会顶破 .item_img */
-    .mob-variant-card .mob-portrait {
-        width: 160px;
-        height: 160px;
+@container guide (680px < width <= 980px) {
+    .blacksuit .display-art > img:not([src$=".gif"]) {
+        width: 128%;
+        max-width: 128%;
     }
-
-    .mob-drop-name {
-        font-size: 14px;
+}
+@container guide (max-width: 810px) {
+    .dossier { grid-template-columns: 35% minmax(0, 1fr); }
+    .overview { padding: 22px; gap: 18px; }
+    .entry-title { gap: 6px 10px; }
+    .entry-title span { font-size: 14px; }
+    .entry-title b { padding-inline: 9px; }
+    .entry-links a:last-child { padding-inline: 12px; }
+    .range-guide { gap: 20px; }
+    .yield-pair figure { flex-direction: column; gap: 10px; }
+    .sketch-list { grid-template-columns: 1fr; gap: 0; }
+    .sketch-list table + table thead { display: none; }
+}
+@container guide (max-width: 680px) {
+    .dossier { grid-template-columns: 1fr; }
+    .specimen { grid-template-rows: 208px auto; }
+    .blacksuit .display-art > img[src$=".gif"] { height: 100%; object-fit: contain; }
+    .display-art::before { width: 180px; }
+    .entry-title h2 { font-size: 29px; }
+    .range-guide { grid-template-columns: 1fr; }
+    .rings { width: 188px; }
+    .wave-count { display: block; padding-block: 6px; }
+    .wave-count > div, .wave-count > div + div {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border-left: none;
+        padding: 6px 15px;
     }
+    .wave-count dd { margin: 0; }
+    .wave-count dt { font-size: 1em; }
+    .facts > div { grid-template-columns: 7.5em 1fr; padding-inline: 12px; }
+    .growth { padding-inline: 4px; }
+    .growth li + li::before { width: 7px; height: 7px; border-width: 2px 2px 0 0; }
+    .growth span { font-size: 13px; }
+}
+@container guide (max-width: 500px) {
+    .chapter, .overview { padding: 20px 17px; }
+    .overview { gap: 15px; }
+    .entry-title { gap: 6px; }
+    .entry-title span { font-size: 13px; }
+    .entry-title b { margin-right: 2px; padding: 2px 8px; font-size: 13px; }
+    .entry-links { font-size: 14px; }
+    .entry-links img { width: 32px; height: 32px; }
+    .entry-links > * { gap: 5px; }
+    .prefab { gap: 6px; padding: 8px; }
+    .prefab code { font-size: 13px; }
+    .readings dt { font-size: 13px; }
+    .readings dd { font-size: 18px; }
+    .chapter h2 { gap: 12px; margin-bottom: 18px; }
+    .chapter .tip { padding: 12px 14px; }
+    .range-list > div { grid-template-columns: 4.5em 1fr; }
+    .facts > div { grid-template-columns: 1fr; gap: 0; }
+    .illustrated { display: block; }
+    .illustrated > img { float: left; width: 50px; margin: 5px 14px 2px 0; }
+    .growth { grid-template-columns: 1fr; padding: 8px 14px; gap: 0; }
+    .growth li { display: grid; grid-template-columns: 32% 26% 42%; align-items: center; padding: 8px 0; }
+    .growth li + li { border-top: 1px solid var(--ba-line); }
+    .growth li + li::before { display: none; }
+    .growth li:nth-child(n) img { width: 66px; height: 66px; object-position: center; margin: 0 auto; padding: 0; }
+    .growth span { font-size: .93em; }
+    .yield-pair { gap: 8px; }
+    .yield-pair figure { padding: 12px 2px; font-size: 14px; }
+    .yield-pair figure > img { height: 130px; }
+    .yield-pair figcaption img { display: none; }
+    .product-links a { width: 100%; }
+    .sketch-list td, .sketch-list th { padding: 10px 4%; font-size: .92em; }
+    .encounter li { padding-left: 20px; }
+}
+@container guide (max-width: 330px) {
+    .entry-title span { order: 3; width: 100%; }
+    .entry-links { flex-direction: column; }
+    .entry-links a:last-child { width: 100%; }
+    .readings { grid-template-columns: 1fr 1fr; row-gap: 12px; }
+    .readings div:nth-child(3) { border-left: 0; }
+}
+@media (max-width: 768px) {
+    .field-guide :is(section, #list) { scroll-margin-top: 82px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .field-guide :is(section, dialog) button { transition: none; }
 }

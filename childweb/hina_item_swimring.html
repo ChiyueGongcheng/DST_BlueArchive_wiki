@@ -5,11 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>空崎日奈-日奈的假日游泳圈</title>
     <link rel="icon" type="image/png" href="../image/main_logo.png">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/wiki-icons.css">
     <link rel="stylesheet" href="../css/item.css">
     <link rel="stylesheet" href="../css/utils.css">
+    <link rel="stylesheet" href="../css/ba-theme.css">
+    <script type="module" src="../css/ba/ba-effects-upstream.js"></script>
 </head>
-<body>
+<body class="ba-theme wiki-article" data-ba-effects="3">
     <!-- 侧边导航栏 - 保持不变 -->
     <aside class="sidebar">
     <div class="sidebar-header">
@@ -18,10 +20,10 @@
     </div>
     <div class="menu">
         <div class="menu-category">
-            <div class="menu-item u-top3">
+            <button type="button" class="menu-item u-top3">
                 <i class="fas fa-user"></i>
                 <span>人物详情</span>
-            </div>
+            </button>
             <div class="submenu">
                 <a href="./hina.html#data"><div class="submenu-item">面板数据</div></a>
                 <a href="./hina.html#ability"><div class="submenu-item">角色被动</div></a>
@@ -60,11 +62,8 @@
         <div class="content-container">
             <div class="content-header">
                 <h1>物品详情</h1>
-                <a href="../index.html">
-                    <button id="icon-btn">
-                        <i class="fas fa-home"></i>
-                    </button>
-                </a>
+                <a class="guide-owner" href="./hina.html"><img src="../image/ba/faces/hina.webp" alt="">空崎日奈</a>
+                <a href="../index.html" id="icon-btn" aria-label="返回首页"><i class="fas fa-home"></i></a>
             </div>
 
             <div class="wiki-content">
@@ -103,10 +102,10 @@
 
                 <h2>物品总览</h2>
                 <div id="item">
-                    <ul>
+                    <div class="catalog" data-source="./hina_data/item.json">
                         <div class="search-box">
-                            <input type="text" id="searchInput" placeholder="搜索物品...">
-                            <button><i class="fas fa-search"></i></button>
+                            <input type="search" id="searchInput" aria-label="搜索物品" placeholder="搜索物品...">
+                            <button type="button" aria-label="搜索物品"><i class="fas fa-search"></i></button>
                         </div>
 
                         <div class="categories">
@@ -121,74 +120,14 @@
                             <button class="category-btn" data-category="other">杂项</button>
                         </div>
 
-                        <div class="grid" id="iconGrid"><a href="#" class="card"><div class="icon-container"><img src="../image/hina/hina_destoryer.png" alt="终幕：毁灭者" class="icon-img"></div></a><a href="#" class="card"><div class="icon-container"><img src="../image/hina/hina_swimring.png" alt="日奈的假日游泳圈" class="icon-img"></div></a><a href="#" class="card"><div class="icon-container"><img src="../image/hina/hina_sleepdress.png" alt="安心睡衣" class="icon-img"></div></a><a href="#" class="card"><div class="icon-container"><img src="../image/hina/hina_coffee_fruit.png" alt="咖啡" class="icon-img"></div></a><a href="#" class="card"><div class="icon-container"><img src="../image/hina/hina_coffee.png" alt="美式咖啡" class="icon-img"></div></a><a href="#" class="card"><div class="icon-container"><img src="../image/hina/hina_milkcoffee.png" alt="拿铁咖啡" class="icon-img"></div></a><a href="#" class="card"><div class="icon-container"><img src="../image/hina/hina_buttercoffee.png" alt="黄油咖啡" class="icon-img"></div></a><a href="#" class="card"><div class="icon-container"><img src="../image/hina/hina_shears.png" alt="精巧剪刀" class="icon-img"></div></a><a href="#" class="card"><div class="icon-container"><img src="../image/hina/hina_overcoat.png" alt="风纪委员长大衣" class="icon-img"></div></a><a href="#" class="card"><div class="icon-container"><img src="../image/hina/hina_mark.png" alt="风纪委员会肩章" class="icon-img"></div></a><a href="#" class="card"><div class="icon-container"><img src="../image/hina/hina_swimsuit.png" alt="迷你学校泳衣" class="icon-img"></div></a><a href="#" class="card"><div class="icon-container"><img src="../image/hina/hina_bear.png" alt="棕色小熊玩偶" class="icon-img"></div></a></div>
-                    </ul>
+                        <div class="grid" id="iconGrid" aria-live="polite"></div>
+                    </div>
                 </div>
             </div>
         </div>
     </main>
 
     <script src="./nav.js"></script>
-    <script>
-        // 物品总览：数据来自 ./hina_data/item.json，由页面自动生成
-        document.addEventListener('DOMContentLoaded', function () {
-            var searchInput = document.getElementById('searchInput');
-            var categoryButtons = document.querySelectorAll('.category-btn');
-            var grid = document.getElementById('iconGrid');
-            var activeCategory = 'all';
-
-            function renderIcons(list) {
-                if (!grid) return;
-                grid.innerHTML = '';
-                if (!list.length) {
-                    grid.innerHTML = '<div class="empty-state"><i class="fas fa-search"></i><h3>未找到匹配的物品</h3><p>请尝试其他搜索词或选择其他分类</p></div>';
-                    return;
-                }
-                list.forEach(function (item) {
-                    var card = document.createElement('a');
-                    card.href = item.link;
-                    card.className = 'card';
-                    card.innerHTML = '<div class="icon-container"><img src="' + item.imageUrl + '" alt="' + item.name + '" class="icon-img"></div>';
-                    grid.appendChild(card);
-                });
-            }
-
-            function applyFilters() {
-                var list = icons;
-                if (activeCategory !== 'all') {
-                    list = list.filter(function (item) {
-                        return item.category.toLowerCase() === activeCategory.toLowerCase() ||
-                            item.tags.some(function (tag) { return tag.toLowerCase() === activeCategory.toLowerCase(); });
-                    });
-                }
-                var term = (searchInput.value || '').trim().toLowerCase();
-                if (term) {
-                    list = list.filter(function (item) {
-                        return item.name.toLowerCase().indexOf(term) >= 0 ||
-                            item.category.toLowerCase().indexOf(term) >= 0 ||
-                            item.tags.some(function (tag) { return tag.toLowerCase().indexOf(term) >= 0; });
-                    });
-                }
-                renderIcons(list);
-            }
-
-            var icons = [];
-            fetch('./hina_data/item.json').then(function (r) { return r.json(); }).then(function (data) {
-                icons = data.icons || [];
-                renderIcons(icons);
-                if (searchInput) searchInput.addEventListener('input', applyFilters);
-                Array.prototype.forEach.call(categoryButtons, function (button) {
-                    button.addEventListener('click', function () {
-                        Array.prototype.forEach.call(categoryButtons, function (b) { b.classList.remove('active'); });
-                        button.classList.add('active');
-                        activeCategory = button.dataset.category || 'all';
-                        applyFilters();
-                    });
-                });
-            }).catch(function (err) {
-                console.error('加载物品数据失败:', err);
-            });
-        });
-    </script>
+    <script src="./catalog.js"></script>
 </body>
 </html>

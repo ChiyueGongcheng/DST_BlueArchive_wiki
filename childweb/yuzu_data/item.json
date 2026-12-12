@@ -95,7 +95,7 @@
                     "name": "方块入侵", 
                     "imageUrl": "../image/yuzu/block_invasion.png",
                     "category": "other",
-                    "link": "./black_suit.html#trade",
+                    "link": "./black_suit.html?role=yuzu#list",
                     "tags":["黑服","苦力怕","突袭","uncreatable"]
                 }
             ]

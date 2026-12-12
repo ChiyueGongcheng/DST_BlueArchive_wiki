@@ -1,70 +1,57 @@
-/* 窄屏（顶部横栏）下：导航子菜单由 hover 展开改为点击展开的下拉面板。
-   桌面宽度下不做任何处理，仍由 CSS 的 hover 规则控制。 */
-(function () {
-    var narrow = window.matchMedia('(max-width: 768px)');
-    var OPEN = 'nav-open';
+(() => {
+    const narrow = matchMedia('(max-width: 768px)');
+    const menu = document.querySelector('.sidebar .menu');
+    const categories = [...menu.querySelectorAll('.menu-category')];
 
-    function closeAll(except) {
-        var opened = document.querySelectorAll('.menu-category.' + OPEN);
-        for (var i = 0; i < opened.length; i++) {
-            if (opened[i] !== except) {
-                opened[i].classList.remove(OPEN);
-            }
+    function closeMenus(except) {
+        for (const category of categories) {
+            if (category === except) continue;
+            category.classList.remove('nav-open');
+            category.querySelector('[aria-expanded]')?.setAttribute('aria-expanded', 'false');
         }
     }
 
-    function init() {
-        var categories = document.querySelectorAll('.menu-category');
-
-        for (var i = 0; i < categories.length; i++) {
-            (function (cat) {
-                var item = cat.querySelector('.menu-item');
-                var submenu = cat.querySelector('.submenu');
-                if (!item || !submenu) {
-                    return;
-                }
-                // 子菜单为空时不拦截点击，保持原有的链接跳转行为
-                if (!submenu.children.length) {
-                    return;
-                }
-
-                item.addEventListener('click', function (e) {
-                    if (!narrow.matches) {
-                        return; // 桌面宽度交给 CSS hover
-                    }
-                    e.preventDefault();
-                    e.stopPropagation();
-                    var isOpen = cat.classList.contains(OPEN);
-                    closeAll(cat);
-                    if (isOpen) {
-                        cat.classList.remove(OPEN);
-                    } else {
-                        cat.classList.add(OPEN);
-                    }
-                });
-            })(categories[i]);
+    function markSection() {
+        const links = [...menu.querySelectorAll('.submenu a[href]')];
+        const match = links.find(link => link.pathname === location.pathname && link.hash === location.hash);
+        if (!match) return;
+        for (const link of links) {
+            link.querySelector('.submenu-item')?.classList.toggle('active-page', link === match);
         }
+    }
 
-        // 点击导航之外的地方收起面板
-        document.addEventListener('click', function (e) {
-            if (!narrow.matches) {
-                return;
-            }
-            if (e.target && e.target.closest && e.target.closest('.menu-category')) {
-                return;
-            }
-            closeAll(null);
-        });
+    for (const category of categories) {
+        const item = category.querySelector('.menu-item');
+        const parentLink = item.closest('a');
+        const submenu = category.querySelector('.submenu');
+        if (parentLink?.pathname === location.pathname) category.classList.add('active-category');
+        if (!submenu?.querySelector('.submenu-item')) continue;
 
-        // 视口变化时清理状态，避免旋转屏幕后残留展开态
-        narrow.addEventListener('change', function () {
-            closeAll(null);
+        function reset() {
+            const open = !narrow.matches && category.classList.contains('active-category');
+            category.classList.toggle('nav-open', open);
+            if (parentLink && !narrow.matches) item.removeAttribute('aria-expanded');
+            else item.setAttribute('aria-expanded', open);
+        }
+        reset();
+        narrow.addEventListener('change', reset);
+        item.addEventListener('click', event => {
+            if (parentLink && !narrow.matches) return;
+            event.preventDefault();
+            if (narrow.matches) closeMenus(category);
+            item.setAttribute('aria-expanded', category.classList.toggle('nav-open'));
         });
     }
 
-    if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', init);
-    } else {
-        init();
-    }
+    document.addEventListener('click', event => {
+        if (narrow.matches && !event.target.closest('.menu-item')) closeMenus();
+    });
+    document.addEventListener('keydown', event => {
+        if (event.key !== 'Escape') return;
+        const category = menu.querySelector('.nav-open:focus-within');
+        closeMenus();
+        category?.querySelector('[aria-expanded]')?.focus();
+    });
+    window.addEventListener('hashchange', markSection);
+    markSection();
 })();

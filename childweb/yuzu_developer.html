@@ -5,11 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>花冈柚子-作者</title>
     <link rel="icon" type="image/png" href="../image/main_logo.png">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/wiki-icons.css">
     <link rel="stylesheet" href="../css/developer.css">
     <link rel="stylesheet" href="../css/utils.css">
+    <link rel="stylesheet" href="../css/ba-theme.css">
+    <script type="module" src="../css/ba/ba-effects-upstream.js"></script>
 </head>
-<body>
+<body class="ba-theme wiki-article" data-ba-effects="3">
     <!-- 侧边导航栏 - 保持不变 -->
     <aside class="sidebar">
         <div class="sidebar-header">
@@ -86,11 +88,7 @@
         <div class="content-container">
             <div class="content-header">
                 <h1>关于作者</h1>
-                <a href="../index.html">
-                    <button id="icon-btn">
-                        <i class="fas fa-home"></i>
-                    </button>
-                </a>
+                <a href="../index.html" id="icon-btn" aria-label="返回首页"><i class="fas fa-home"></i></a>
 
             </div>
                
@@ -101,12 +99,12 @@
                 
                 <div style="display: flex;flex: 1;justify-content: center;">
                     <div class="u-grid2">
-                        <div class="dev-avatar" style="background-image: url(../image/yuzu/developer/toon.jpg);width: 100px;height: 100px;background-size: cover;border-radius: 5px;box-shadow: 0 8px 10px rgb(230, 190, 228);"><div class="u-flex-ini"><img src="https://cdn.fastly.steamstatic.com/steamcommunity/public/images/items/1263950/175875a819256fdeb4a2f4bf1b124afba6c3e2e3.png" class="u-w120"></div></div>
+                        <div class="dev-avatar" style="background-image: url(../image/yuzu/developer/toon.jpg);width: 100px;height: 100px;background-size: cover;border-radius: 5px;box-shadow: 0 8px 10px rgb(230, 190, 228);"><div class="u-flex-ini"><img src="https://cdn.fastly.steamstatic.com/steamcommunity/public/images/items/1263950/175875a819256fdeb4a2f4bf1b124afba6c3e2e3.png" class="u-w120" alt=""></div></div>
                         <div class="u-mt10"><p><b><abbr title="CN：卡通"><u>老师，和小桃一起玩原！</u></abbr></b></p></div>
                         <div class="u-pill"><p><b>码师</b></p></div>
                     </div>
                     <div class="u-grid2">
-                        <div class="dev-avatar" style="background-image: url(../image/yuzu/developer/yue.jpg);width: 100px;height: 100px;background-size: cover;border-radius: 5px;box-shadow: 0 8px 10px rgb(42, 46, 71);"><div class="u-flex-ini"><img src="https://cdn.fastly.steamstatic.com/steamcommunity/public/images/items/322330/61f2f2c6f2c409c0ca2814f24c00efe5d23076b2.png" class="u-w120"></div></div>
+                        <div class="dev-avatar" style="background-image: url(../image/yuzu/developer/yue.jpg);width: 100px;height: 100px;background-size: cover;border-radius: 5px;box-shadow: 0 8px 10px rgb(42, 46, 71);"><div class="u-flex-ini"><img src="https://cdn.fastly.steamstatic.com/steamcommunity/public/images/items/322330/61f2f2c6f2c409c0ca2814f24c00efe5d23076b2.png" class="u-w120" alt=""></div></div>
                         <div class="u-mt10"><p><b><abbr title="CN：阿月"><u>老师，爱丽丝想玩滋崩！</u></abbr></b></p></div>
                         <div class="u-pill"><p><b>美术</b></p></div>
                     </div>
@@ -138,295 +136,6 @@
         </div>
     </main>
 
-    <script>
-
-
-        // 目录交互功能
-        document.addEventListener('DOMContentLoaded', function() {
-            const categories = document.querySelectorAll('.menu-category');
-            const submenuItems = document.querySelectorAll('.submenu-item');
-            
-            // 分类点击事件
-            categories.forEach(category => {
-                const menuItem = category.querySelector('.menu-item');
-                const submenu = category.querySelector('.submenu');
-                
-                menuItem.addEventListener('click', function(e) {
-                    e.stopPropagation();
-                    
-                    // 关闭其他分类
-                    categories.forEach(otherCategory => {
-                        if (otherCategory !== category) {
-                            otherCategory.classList.remove('active-category');
-                            otherCategory.querySelector('.submenu').classList.remove('active');
-                        }
-                    });
-                    
-                    // 切换当前分类
-                    category.classList.toggle('active-category');
-                    submenu.classList.toggle('active');
-                });
-            });
-            
-            // 子菜单项点击事件
-            submenuItems.forEach(item => {
-                item.addEventListener('click', function() {
-                    // 移除所有活动状态
-                    submenuItems.forEach(i => i.classList.remove('active-page'));
-                    // 添加当前活动状态
-                    this.classList.add('active-page');
-                    
-                    // 添加动画效果
-                    content.style.opacity = 0;
-                    content.style.transform = "translateY(20px)";
-                    setTimeout(() => {
-                        content.style.transition = "opacity 0.5s, transform 0.5s";
-                        content.style.opacity = 1;
-                        content.style.transform = "translateY(0)";
-                    }, 50);
-                });
-            });
-
-            const slides = document.querySelectorAll('.carousel-slide');
-            const indicators = document.querySelectorAll('.indicator');
-            const prevBtn = document.querySelector('.prev-btn');
-            const nextBtn = document.querySelector('.next-btn');
-            let currentSlide = 0;
-            
-            // 切换到指定幻灯片
-            function goToSlide(index) {
-                slides.forEach(slide => slide.classList.remove('active'));
-                indicators.forEach(indicator => indicator.classList.remove('active'));
-                
-                currentSlide = (index + slides.length) % slides.length;
-                slides[currentSlide].classList.add('active');
-                indicators[currentSlide].classList.add('active');
-                
-                // 添加动画效果
-                slides[currentSlide].style.animation = "slideIn 0.8s ease";
-                setTimeout(() => {
-                    slides[currentSlide].style.animation = "";
-                }, 800);
-            }
-            
-            // 下一张幻灯片
-            function nextSlide() {
-                goToSlide(currentSlide + 1);
-            }
-            
-            // 上一张幻灯片
-            function prevSlide() {
-                goToSlide(currentSlide - 1);
-            }
-            
-            // 自动轮播
-            let slideInterval = setInterval(nextSlide, 5000);
-            
-            // 事件监听器
-            prevBtn.addEventListener('click', function() {
-                prevSlide();
-                resetInterval();
-            });
-            
-            nextBtn.addEventListener('click', function() {
-                nextSlide();
-                resetInterval();
-            });
-            
-            // 指示器点击事件
-            indicators.forEach(indicator => {
-                indicator.addEventListener('click', function() {
-                    const index = parseInt(this.getAttribute('data-index'));
-                    goToSlide(index);
-                    resetInterval();
-                });
-            });
-            
-            // 重置自动轮播计时器
-            function resetInterval() {
-                clearInterval(slideInterval);
-                slideInterval = setInterval(nextSlide, 5000);
-            }
-            
-            // 鼠标悬停时暂停自动轮播
-            const carousel = document.querySelector('.image-carousel');
-            carousel.addEventListener('mouseenter', () => {
-                clearInterval(slideInterval);
-            });
-            
-            carousel.addEventListener('mouseleave', () => {
-                resetInterval();
-            });
-        });
-          // 图标数据
-        const icons = [
-            { 
-                name: "柚子定制千禧外套", 
-                imageUrl: "../image/yuzu/yuzu_coat.png",
-                category: "body",
-                link: "./yuzu_item_coat.html",
-                tags:["大衣","creatable"]
-            },
-            { 
-                name: "喵冲", 
-                imageUrl: "../image/yuzu/yuzu_gun.png",
-                category: "weapon",
-                link: "#",
-                tags:["榴弹炮","专武","creatable"]
-            },
-            { 
-                name: "榴弹子弹", 
-                imageUrl: "../image/yuzu/yuzu_grenade_icon.png",
-                category: "other",
-                link: "#",
-                tags:["creatable"]
-            },
-            { 
-                name: "储物柜", 
-                imageUrl: "../image/yuzu/yuzu_wardrobe.png",
-                category: "building",
-                link: "#",
-                tags:["柜子","creatable"]
-            },
-            { 
-                name: "纸箱", 
-                imageUrl: "../image/yuzu/yuzu_paperbox.png",
-                category: "body",
-                link: "#",
-                tags:["箱子","潜行纸箱","creatable"]
-            },
-            { 
-                name: "无敌炫酷双色鸡毛掸子", 
-                imageUrl: "../image/yuzu/yuzu_duster.png",
-                category: "weapon",
-                link: "#",
-                tags:["creatable"]
-            },
-            { 
-                name: "全自动灌溉水桶", 
-                imageUrl: "../image/yuzu/yuzu_wateringcan.png",
-                category: "tools",
-                link: "#",
-                tags:["小桃","浇水","creatable"]
-            },
-            { 
-                name: "女仆装", 
-                imageUrl: "../image/yuzu/yuzu_maidsuit.png",
-                category: "body",
-                link: "#",
-                tags:["creatable","月亮阵营"]
-            }
-        ];
-        
-        // 渲染图标网格
-        function renderIcons(iconsArray) {
-            const grid = document.getElementById('iconGrid');
-            grid.innerHTML = '';
-            
-            if (iconsArray.length === 0) {
-                grid.innerHTML = `
-                    <div class="empty-state">
-                        <i class="fas fa-search"></i>
-                        <h3>未找到匹配的物品</h3>
-                        <p>请尝试其他搜索词或选择其他分类</p>
-                    </div>
-                `;
-                return;
-            }
-            
-            iconsArray.forEach(item => {
-                const card = document.createElement('a');
-                card.href = item.link;
-                card.className = 'card';
-                card.innerHTML = `
-                    <div class="icon-container">
-                        <img src="${item.imageUrl}" alt="${item.name}" class="icon-img">
-                    </div>
-                `;
-                grid.appendChild(card);
-            });
-        }
-        
-        //读取json
-        function loadIcons() {
-            return fetch("./yuzu_data/item.json")
-                .then(response => {
-                    if (!response.ok) {
-                        throw new Error('网络响应不正常');
-                    }
-                    return response.json();
-                })
-                .then(data => data.icons);
-        }
-        // 初始化页面
-        async function initPage() {
-            try {
-                // 加载图标数据
-                const icons = await loadIcons();
-                
-                const searchInput = document.getElementById('searchInput');
-                const categoryButtons = document.querySelectorAll('.category-btn');
-                // 当前选中的分类，'all' 表示不筛选
-                let activeCategory = 'all';
-                
-                // 先按分类筛选（精确匹配），再在筛选结果中做文字搜索（模糊匹配）
-                function applyFilters() {
-                    // 1. 分类筛选
-                    let list = icons;
-                    if (activeCategory !== 'all') {
-                        list = list.filter(item =>
-                            item.category.toLowerCase() === activeCategory.toLowerCase() ||
-                            item.tags.some(tag => tag.toLowerCase() === activeCategory.toLowerCase())
-                        );
-                    }
-                
-                    // 2. 在筛选结果中搜索文字
-                    const searchTerm = searchInput.value.trim().toLowerCase();
-                    if (searchTerm) {
-                        list = list.filter(item =>
-                            item.name.toLowerCase().includes(searchTerm) ||
-                            item.category.toLowerCase().includes(searchTerm) ||
-                            item.tags.some(tag => tag.toLowerCase().includes(searchTerm))
-                        );
-                    }
-                
-                    renderIcons(list);
-                }
-                
-                // 初始渲染
-                renderIcons(icons);
-                
-                // 搜索：只作用于当前分类筛选后的结果
-                searchInput.addEventListener('input', applyFilters);
-                
-                // 分类过滤（精确匹配）：结果作为搜索的范围
-                categoryButtons.forEach(button => {
-                    button.addEventListener('click', () => {
-                        // 更新活动按钮
-                        categoryButtons.forEach(btn => btn.classList.remove('active'));
-                        button.classList.add('active');
-                
-                        activeCategory = button.dataset.category || 'all';
-                        applyFilters();
-                    });
-                });
-            } catch (error) {
-                console.error('加载图标数据失败:', error);
-                const grid = document.getElementById('iconGrid');
-                grid.innerHTML = `
-                    <div class="empty-state">
-                        <i class="fas fa-exclamation-triangle"></i>
-                        <h3>无法加载图标数据</h3>
-                        <p>请检查网络连接或稍后再试</p>
-                    </div>
-                `;
-            }
-        }
-        
-        // 页面加载完成后初始化
-        document.addEventListener('DOMContentLoaded', initPage);
-
-    </script>
     <script src="./nav.js"></script>
 </body>
 </html>

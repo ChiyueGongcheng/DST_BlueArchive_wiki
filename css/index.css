@@ -1,397 +1,592 @@
-
-        /* ============================================================
-           多分辨率适配：卡片尺寸统一由变量驱动
-           --base-w / --base-h 由宽度断点给出基准尺寸；
-           --item-h 再与视口可用高度取小值，--item-w 按 --ratio 派生。
-           宽屏下最终结果为 350px × 500px，与原样式完全一致。
-           ============================================================ */
-        :root {
-            --base-w: 350px;
-            --base-h: 500px;
-            /* 卡片高宽比，与各断点的原始尺寸保持一致 */
-            --ratio: 1.4286;
-            /* 为导航点、外边距与 body 内边距预留的垂直空间 */
-            --vertical-reserve: 150px;
-            /* 视口全高，移动端改用动态视口高度 */
-            --vh100: 100vh;
-            --item-h: min(var(--base-h), calc(var(--vh100) - var(--vertical-reserve)));
-            --item-w: min(var(--base-w), calc(var(--item-h) / var(--ratio)));
-        }
-
-        /* 地址栏伸缩时以动态视口高度为准，避免内容被裁切或页面高度错位 */
-        @supports (height: 100dvh) {
-            :root {
-                --vh100: 100dvh;
-            }
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        /* 页面尺寸锁定为视口，禁止产生可滚动区域 */
-        html {
-            height: 100%;
-            overflow: hidden;
-            overscroll-behavior: none;
-        }
-
-        body {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100%;
-            min-height: 100vh;
-            min-height: 100dvh;
-            background: linear-gradient(135deg, #1a1a2e, #16213e);
-            background-image: url(../image/main_bg.jpg);
-            backdrop-filter: blur(5px);
-            background-repeat: no-repeat;
-            background-size:auto;
-            background-position: center center;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            color: #fff;
-            padding: 20px;
-            /* 轮播卡片会被平移出视口，hidden 仍会撑出可拖动的滚动区域，
-               clip 直接裁剪且不产生滚动容器，移动端就不会再把页面当成可滑动页面 */
-            overflow: hidden;
-            overflow: clip;
-            overscroll-behavior: none;
-        }
-        
-        .container {
-            max-width: 1400px;
-            width: 100%;
-            text-align: center;
-        }
-        
-        .header {
-            margin-bottom: 40px;
-        }
-        
-        .header h1 {
-            font-size: 2.8rem;
-            margin-bottom: 10px;
-            background: linear-gradient(45deg, #ff9a9e, #a1c4fd);
-            -webkit-background-clip: text;
-            background-clip: text;
-            color: transparent;
-            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
-        }
-        
-        .header p {
-            font-size: 1.2rem;
-            color: #e0e0ff;
-        }
-        
-        .carousel-container {
-            position: relative;
-            width: 100%;
-            /* 兜底尺寸，再交给变量驱动，使容器高度始终等于卡片高度 */
-            height: 500px;
-            height: var(--item-h, 500px);
-            perspective: 1500px;
-            margin: 0 auto 30px;
-            overflow: visible;
-            /* 横向手势交给轮播处理，纵向滚动与缩放仍交还浏览器 */
-            touch-action: pan-y pinch-zoom;
-        }
-        
-        .carousel {
-            position: relative;
-            width: 100%;
-            height: 100%;
-            transform-style: preserve-3d;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            --current: 3; /* 当前中心位置 */
-        }
-        
-        .item {
-            position: absolute;
-            /* 兜底尺寸：不支持 min() / 自定义属性时保持原始外观 */
-            width: 350px;
-            height: 500px;
-            width: var(--item-w, 350px);
-            height: var(--item-h, 500px);
-            transition: all 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
-            border-radius: 12px;
-            overflow: hidden;
-            filter: drop-shadow(0 15px 25px rgba(0, 0, 0, 0.5));
-            cursor: pointer;
-            backface-visibility: hidden;
-        }
-        
-        .item-content {
-            width: 100%;
-            height: 100%;
-            background-size: cover;
-            background-position: center;
-            display: flex;
-            flex-direction: column;
-            justify-content: flex-end;
-            padding: 25px;
-            transition: transform 0.3s;
-        }
-        
-        .item:hover .item-content {
-            transform: scale(1.05);
-        }
-        
-        .item-title {
-            font-size: 1.6rem;
-            font-weight: 600;
-            margin-bottom: 8px;
-            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
-            color: white;
-        }
-        
-        .nav-dots {
-            display: flex;
-            justify-content: center;
-            gap: 15px;
-            margin-top: 30px;
-        }
-        
-        .dot {
-            width: 14px;
-            height: 14px;
-            border-radius: 50%;
-            background: rgba(255, 255, 255, 0.3);
-            cursor: pointer;
-            transition: all 0.3s;
-        }
-        
-        .dot.active {
-            background: white;
-            transform: scale(1.3);
-            box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
-        }
-        
-        
-        .item:nth-child(1) .item-content {
-            background-image: url(../image/hina/hina_none.png);
-        }
-        
-        .item:nth-child(2) .item-content {
-            background-image: url(../image/yuzu/yuzu_none.png);
-        }
-        
-        .item:nth-child(3) .item-content {
-            background-image: linear-gradient(rgba(28, 9, 44,0), rgba(28, 9, 44, 0.8)), url(../image/hoshino_leaf/hoshino2_none.png);
-        }
-        
-        /* 星野（鲸）已开放：按编辑器的规则，开放卡片不带渐变压暗 */
-        .item:nth-child(4) .item-content {
-            background-image: url(../image/hoshino_whale/whale_hoshino_none.png);
-        }
-        
-        /* 枫香：暂无专属立绘，暂用星野（鲸）的图占位 */
-        .item:nth-child(5) .item-content {
-            background-image: linear-gradient(rgba(28, 9, 44,0), rgba(28, 9, 44, 0.8)), url(../image/hoshino_whale/whale_hoshino_none.png);
-        }
-
-        .item:nth-child(6) .item-content {
-            background-image: linear-gradient(rgba(28, 9, 44,0), rgba(28, 9, 44, 0.8)), url(../image/AL1S/alice.png);
-        }
-
-        .item:nth-child(7) .item-content {
-            background-image: linear-gradient(rgba(28, 9, 44,0), rgba(28, 9, 44, 0.8)), url(../image/CCC_Tachibana/CCC_Tachibana.jpg);
-        }
-
-        /* 平板与小尺寸桌面 */
-        @media (max-width: 1200px) {
-            :root {
-                --base-w: 300px;
-                --base-h: 430px;
-            }
-        }
-        
-        /* 手机与窄窗口：肖像高度占视口 65%，宽度最多占 92vw */
-        @media (max-width: 900px) {
-            :root {
-                --base-w: 92vw;
-                --base-h: calc(var(--vh100) * 0.65);
-                --ratio: 1.44;
-            }
-            
-            .item-title {
-                font-size: 1.4rem;
-            }
-            
-            .header h1 {
-                font-size: 2.2rem;
-            }
-        }
-          #image-popup-container {
-            position: fixed;
-            top: 20px;
-            right: 20px;
-            z-index: 1000;
-        }
-        
-        /* 图标按钮样式 */
-        #icon-btn {
-            background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%);
-            border: none;
-            width: 60px;
-            height: 60px;
-            border-radius: 50%;
-            cursor: pointer;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
-            transition: all 0.3s ease;
-            position: relative;
-        }
-        
-        #icon-btn:hover {
-            transform: translateY(-3px) rotate(5deg);
-            box-shadow: 0 6px 20px rgba(0,0,0,0.25);
-            background: linear-gradient(135deg, #fad0c4 0%, #ff9a9e 100%);
-        }
-        
-        #icon-btn i {
-            font-size: 28px;
-            color: #fff;
-        }
-        
-
-        #icon-btn:hover .tooltip {
-            opacity: 1;
-            visibility: visible;
-            bottom: -30px;
-        }
-        
-        /* 图片容器 - 默认隐藏 */
-        #image-popup {
-            position: absolute;
-            top: calc(100% + 15px);
-            right: 0;
-            /* 窄屏下不超出视口，宽屏仍为 300px */
-            width: min(300px, calc(100vw - 40px));
-            padding: 15px;
-            background: white;
-            border-radius: 12px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
-            opacity: 0;
-            visibility: hidden;
-            transform: translateY(10px);
-            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-            z-index: 1001;
-        }
-        
-        /* 鼠标悬停时显示图片 */
-        #image-popup-container:hover #image-popup {
-            opacity: 1;
-            visibility: visible;
-            transform: translateY(0);
-        }
-        
-        /* 图片样式 */
-        #popup-image {
-            width: 100%;
-            border-radius: 8px;
-            display: block;
-            transition: transform 0.3s ease;
-        }
-        
-        #popup-image:hover {
-            transform: scale(1.03);
-        }
-        
-        .image-title {
-            text-align: center;
-            font-weight: 600;
-            margin-top: 10px;
-            color: #2c3e50;
-        }
-        
-        /* 小三角形指示器 */
-        #image-popup::before {
-            content: '';
-            position: absolute;
-            bottom: 100%;
-            right: 20px;
-            border-width: 10px;
-            border-style: solid;
-            border-color: transparent transparent white transparent;
-        }
-        
-        /* 尊重系统的“减少动态效果”偏好，不影响默认外观 */
-        @media (prefers-reduced-motion: reduce) {
-            .item,
-            .item-content,
-            .dot {
-                transition-duration: 0.01ms;
-            }
-        }
-
-/* =====================================================================
-   数据表格（.wiki-table）
-   —— 与人物页 css/character.css 保持一致，各页面的表格长得一样
-   ===================================================================== */
-
-.wiki-table {
-    width: 100%;
-    max-width: 760px;
-    margin: 25px 0;
-    border-collapse: separate;
-    border-spacing: 0;
-    overflow: hidden;
-    background: #fff;
-    border: 1px solid #e0e8f0;
-    border-radius: 12px;
-    box-shadow: 0 6px 18px rgba(26, 42, 108, 0.08);
-    font-size: 15px;
-    line-height: 1.6;
-    color: #333;
+.wiki-home {
+    --gutter: clamp(26px, 5vw, 120px);
+    --header: clamp(76px, 9.6svh, 104px);
+    --tile: clamp(76px, min(7.4vw, 12.5svh), 128px);
+    --gap: clamp(10px, 1.2vw, 24px);
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    min-height: 100svh;
+    background: #b5dcf3;
+    color: #253e5d;
 }
+.wiki-home::before, .wiki-home::after { display: none; }
+.wiki-home [hidden] { display: none !important; }
+.wiki-home :is(h1, h2, h3, p, dl, dd) { margin: 0; }
+.wiki-home button, .wiki-home a {
+    font: inherit;
+    border: 0;
+    padding: 0;
+    background: transparent;
+    text-decoration: none;
+    color: inherit;
+    -webkit-tap-highlight-color: transparent;
+}
+.wiki-home button, .wiki-home a[href] { cursor: pointer; }
+.wiki-home svg {
+    width: 1.32em;
+    height: 1.32em;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    flex: none;
+}
+.wiki-home .symbols { position: absolute; width: 0; height: 0; }
 
-.wiki-table thead th {
-    padding: 12px 20px;
-    text-align: center;
-    background: linear-gradient(135deg, #ff9a9e, #ff9a9e);
-    color: #fff;
-    font-weight: 600;
-    letter-spacing: 1px;
+/* 斜面仅用于底板，文字和图标保持正立。 */
+.wiki-home .bevel {
+    position: relative;
+    isolation: isolate;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .58em;
+    font-weight: 750;
     white-space: nowrap;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    transition: transform 160ms, filter 160ms;
 }
-
-.wiki-table tbody td {
-    padding: 11px 20px;
-    text-align: center;
-    border-bottom: 1px solid #eef2f7;
-    color: #444;
+.bevel::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    transform: skewX(-11deg);
+    border-radius: 8px;
+    border: 1px solid #36557430;
+    background: linear-gradient(115deg, transparent 68%, #bbddf539 68% 84%, transparent 84%), white;
+    box-shadow: 0 3px 0 #375b7740, 0 5px 10px #23395622, inset 0 1px 1px #fff9;
 }
-
-.wiki-table tbody tr:nth-child(even) td {
-    background: #f6f9fd;
+@media (hover: hover) {
+    .bevel:hover { transform: translateY(-2px); filter: brightness(1.04); }
+    .student:hover { translate: 0 -4px; }
 }
-
-/*
-.wiki-table tbody tr:hover td {
-    background: #ecf3fb;
+.bevel:active { transform: scale(.96); }
+.home-header {
+    z-index: 2;
+    box-shadow: 0 4px 12px #23396433;
+    border-bottom: 1px solid white;
 }
-*/
-
-.wiki-table tbody tr:last-child td {
-    border-bottom: none;
+.home-header-inner {
+    display: flex;
+    align-items: center;
+    gap: clamp(28px, 3.5vw, 60px);
+    height: var(--header);
+    max-width: 2080px;
+    margin: auto;
+    padding: 0 var(--gutter);
 }
-
-/* ---------- 默认行距 ---------- */
-/* 页面此前没有全局行高，正文沿用浏览器默认值（约 1.2），中文正文偏挤。
-   这里给出全局默认行距；已显式设置 line-height 的元素不受影响。 */
-body {
-    line-height: 1.6;
+.home-header h1 img { display: block; height: calc(var(--header) - 5px); }
+.home-header h2 {
+    position: relative;
+    font-weight: 800;
+    font-size: clamp(21px, 1.85vw, 31px);
+    white-space: nowrap;
 }
+.home-header h2::before {
+    content: "";
+    position: absolute;
+    left: clamp(-30px, -1.75vw, -14px);
+    inset-block: 13%;
+    width: 1px;
+    background: #abc4da;
+    transform: skewX(-18deg);
+}
+.home-header h2::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    width: 52%;
+    height: 4px;
+    transform: skewX(-24deg);
+    background: var(--ba-yellow);
+}
+.wiki-home .community-button {
+    margin-left: auto;
+    padding: 0 22px;
+    min-height: 44px;
+    font-size: clamp(16px, 1.15vw, 20px);
+}
+.community-button::before { background-color: var(--ba-pale); }
 
-/* 标题保持紧凑，避免继承正文行距后过于松散 */
-h1, h2, h3, h4, h5, h6 {
+/* 全屏场景与底部选角栏共用一张背景，立绘在栏顶自然截断。 */
+.character-directory {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    isolation: isolate;
+    overflow: clip;
+}
+.scene {
+    position: absolute;
+    z-index: -1;
+    inset: -6px;
+    background: linear-gradient(105deg, #e6f9ff18 40%, #effaff88 100%),
+        url(../image/ba/front.webp) center 54% / cover no-repeat,
+        url(../image/ba/cloud.webp) center / cover no-repeat,
+        url(../image/ba/sky.webp) center / cover no-repeat;
+    filter: blur(4px) saturate(.9);
+}
+.character-directory::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: url(../image/ba/UITex_BGPoliLight_1.png) right center / 1080px auto,
+        linear-gradient(113deg, transparent 55%, #ecf8ff6b 55% 73%, transparent 73%),
+        linear-gradient(0deg, #f1fbffde, transparent 30%);
+    mask-image: linear-gradient(120deg, #0003 29%, #000 85%);
+}
+.stage {
+    position: relative;
+    flex: 1;
+    display: grid;
+    grid-template-columns: 50% 50%;
+    width: min(100%, 1880px);
+    min-height: 465px;
+    margin-inline: auto;
+    touch-action: pan-y pinch-zoom;
+}
+.art-area { position: relative; min-width: 0; }
+.art {
+    position: absolute;
+    inset: 0;
+    user-select: none;
+    -webkit-touch-callout: none;
+    pointer-events: none;
+}
+.art img {
+    pointer-events: auto;
+    position: absolute;
+    height: 172%;
+    top: 4%;
+    left: 54%;
+    transform: translateX(-50%);
+    filter: drop-shadow(3px 6px 6px #1e476839);
+    animation: show-student 230ms ease-out;
+}
+.art.hina img { left: 58%; height: 143%; max-height: 94vw; }
+.art.aris img { left: 59%; height: 161%; }
+.art.swimsuit img { left: 59%; height: 149%; }
+.art.maki img { height: 170%; }
+.art.hikari img { height: 143%; left: 29%; }
+.art.hikari img + img { left: 72%; top: 5%; }
+.art.mod img {
+    height: 89%;
+    max-width: 96%;
+    object-fit: contain;
+    top: 4%;
+    border-radius: 12px;
+}
+@keyframes show-student {
+    from { opacity: .4; translate: -10px; }
+}
+.wiki-home #art-switch {
+    position: absolute;
+    left: var(--gutter);
+    bottom: 6%;
+    padding: 0 18px;
+    min-height: 44px;
+    font-size: 15px;
+}
+#art-switch::before { background-color: #ffffffed; }
+
+.profile {
+    width: min(83%, 650px);
+    margin-block: clamp(28px, 5vh, 72px);
+    align-self: center;
+    justify-self: start;
+    position: relative;
+    left: 2%;
+    --inset: clamp(25px, 3.2vw, 54px);
+}
+.profile-sheet {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    border: 2px solid #fff;
+    border-radius: 12px;
+    padding: clamp(22px, 3.5svh, 46px) var(--inset);
+    background: linear-gradient(115deg, #fff 24%, #f9fdfff5 65%, #e9f6fff5);
+    box-shadow: 0 12px 32px #16386336, 0 2px 3px #27508024;
+}
+.profile-sheet::before {
+    content: "";
+    z-index: -1;
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(120deg, transparent 62%, #d8eeff75 62% 80%, transparent 80%),
+        url(../image/ba/UITex_BGPoliLight_4.png) 72% 12% / 840px auto;
+    mask-image: linear-gradient(110deg, transparent 33%, black);
+}
+.crest {
+    position: absolute;
+    z-index: -1;
+    right: 2%;
+    top: 11%;
+    width: 35%;
+    height: 65%;
+    object-fit: contain;
+    opacity: .075;
+}
+.profile-meta {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-weight: 700;
+    font-size: clamp(14px, 1.2vw, 20px);
+    white-space: nowrap;
+}
+.school {
+    position: relative;
+    isolation: isolate;
+    color: white;
+    padding: .27em 1.15em .28em 0;
+}
+.school::before {
+    content: "";
+    z-index: -1;
+    position: absolute;
+    inset: 0 0 0 calc(-1 * var(--inset) - 12px);
+    transform: skewX(-21deg);
+    background: var(--ba-navy);
+    border-right: 6px solid var(--ba-cyan);
+}
+.club { color: #46678b; }
+.directory-position {
+    margin-left: auto;
+    font: italic bold 1em Arial, sans-serif;
+    color: #65849f;
+    word-spacing: .14em;
+}
+.directory-position strong { color: #247aa9; font-size: 1.4em; }
+#character-name {
+    display: flex;
+    align-items: center;
+    gap: .28em;
+    font-size: clamp(40px, min(4.1vw, 6.8svh), 74px);
+    font-weight: 900;
     line-height: 1.35;
+    letter-spacing: -.04em;
+    margin-top: clamp(14px, 2svh, 30px);
+}
+#character-name span {
+    padding: .09em .42em;
+    font-size: .45em;
+    color: #284f79;
+    letter-spacing: 0;
+    border-radius: 5px;
+    background: #c9edff;
+}
+.profile .quote {
+    min-height: 3.2em;
+    text-wrap: pretty;
+    font-size: clamp(16px, 1.35vw, 23px);
+    color: #415c76;
+    margin: 10px 0 clamp(12px, 2svh, 26px);
+}
+.profile .quote:empty { display: none; }
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding-top: clamp(18px, 3svh, 34px);
+    border-top: 1px solid #caddec;
+}
+.stats > div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(7px, .75vw, 14px);
+    position: relative;
+    line-height: 1.2;
+}
+.stats > div + div { border-left: 1px solid #d0e1ed; }
+.stats dt {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #537291;
+    font-size: clamp(13px, 1vw, 17px);
+    font-weight: 600;
+}
+.stats img { width: clamp(26px, 2.4vw, 40px); }
+.stats dd { font: bold clamp(22px, 2vw, 34px) Arial, sans-serif; }
+.profile .pending {
+    margin-top: 24px;
+    display: flex;
+    align-items: center;
+    gap: .5em;
+    color: #516782;
+    font-size: 18px;
+    --keyhole: white;
+}
+.profile-actions {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    gap: clamp(17px, 1.7vw, 32px);
+    margin-top: clamp(18px, 3.2svh, 36px);
+    padding-inline: clamp(6px, .8svh, 9px);
+}
+.profile-actions a {
+    height: clamp(58px, 8svh, 88px);
+    font-size: clamp(18px, 1.55vw, 28px);
+}
+#profile-link { font-size: clamp(21px, 1.85vw, 32px); }
+#profile-link::before {
+    background: linear-gradient(117deg, transparent 61%, #fff3 61% 72%, transparent 72% 82%, #ffb9184f 82%),
+        var(--ba-yellow);
+}
+.profile-actions a:not([href]) {
+    color: #657487;
+    pointer-events: none;
+    filter: grayscale(1);
+    opacity: .76;
+}
+
+/* 角色头像保持独立的点击区域，小屏由头像条自身滚动。 */
+.roster {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(6px, 1vw, 20px);
+    padding: 0 clamp(10px, 2vw, 40px) env(safe-area-inset-bottom);
+    border-top: 2px solid #ffffffee;
+    background: linear-gradient(105deg, #d7f2ffe8, #f8fcfff2 50%, #d9f2ffed),
+        url(../image/ba/Scenario_Bg.png) center / cover;
+    backdrop-filter: blur(14px);
+    box-shadow: 0 -5px 20px #173f6926;
+}
+.roster-list {
+    position: relative;
+    display: flex;
+    gap: var(--gap);
+    min-width: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding: clamp(28px, 4svh, 50px) 16px clamp(18px, 3svh, 42px);
+    overscroll-behavior-inline: contain;
+}
+.wiki-home .student {
+    position: relative;
+    flex: 0 0 var(--tile);
+    height: calc(var(--tile) * 1.05);
+    transform: skewX(-8deg);
+    border: 3px solid white;
+    border-radius: 9px;
+    box-shadow: 0 3px 6px #1d416b42, 0 0 0 1px #45638430;
+    transition: translate 170ms, box-shadow 170ms;
+}
+.face {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    border-radius: 6px;
+    background: linear-gradient(145deg, #b1e2fd, #effaff);
+}
+.face img {
+    position: absolute;
+    height: 100%;
+    left: 50%;
+    transform: skewX(8deg) translateX(-50%);
+    pointer-events: none;
+}
+.face:has(img + img) img { left: 24%; height: 83%; top: 4%; }
+.face:has(img + img) img + img { left: 79%; top: 11%; }
+.face span {
+    display: block;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: .56em 0 .14em;
+    font-size: clamp(13px, calc(var(--tile) * .163), 20px);
+    font-weight: 750;
+    line-height: 1.65;
+    color: white;
+    background: linear-gradient(transparent, #203956de 41%, #203956f2);
+    text-shadow: 0 1px 3px #203956;
+}
+.student:has(.locked):not([aria-pressed="true"]) .face img { filter: saturate(.64); }
+.student .locked {
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    top: -3px;
+    right: -3px;
+    padding: 4px;
+    color: white;
+    background: #38536de8;
+    border-radius: 0 8px 0 6px;
+}
+.wiki-home .student[aria-pressed="true"] {
+    translate: 0 -7px;
+    border-color: var(--ba-yellow);
+    box-shadow: 0 0 0 2px white, 0 4px 12px #15385f61;
+}
+.student[aria-pressed="true"]::before {
+    content: "";
+    position: absolute;
+    top: -20px;
+    left: calc(50% - 11px);
+    border: 11px solid transparent;
+    border-top-color: var(--ba-yellow);
+    filter: drop-shadow(0 2px 1px #8660046b);
+}
+.student[aria-pressed="true"] .face span {
+    background: var(--ba-yellow);
+    text-shadow: none;
+    color: #243d5e;
+    padding: .08em 0 0;
+}
+.student:active { scale: .96; }
+.wiki-home .directory-arrow {
+    width: clamp(44px, 3.6vw, 60px);
+    flex: none;
+    height: calc(var(--tile) * .76);
+    font-size: 22px;
+}
+#previous-character svg { transform: rotate(180deg); }
+.community-dialog {
+    padding: 0;
+    width: min(360px, 90vw, 43svh);
+    border: 2px solid white;
+    border-radius: 12px;
+    background: #f3f8fc;
+    color: var(--ba-ink);
+    box-shadow: var(--ba-shadow);
+}
+.community-dialog::backdrop { background: #172d4699; }
+.community-dialog header {
+    position: relative;
+    padding-block: 15px;
+    text-align: center;
+    border-bottom: 1px solid #dae6ee;
+}
+.community-dialog h2 { font-size: 20px; }
+.community-dialog h2::after {
+    content: "";
+    display: block;
+    margin: 4px auto 0;
+    width: 46px;
+    height: 4px;
+    background: var(--ba-yellow);
+}
+.wiki-home .community-close {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 44px;
+    height: 44px;
+    font-size: 30px;
+}
+.community-dialog img { display: block; width: calc(100% - 32px); margin: 16px; }
+@media (hover: hover) {
+    .home-header:has(.community-button:hover) ~ .community-dialog:not([open]) {
+        display: block;
+        position: absolute;
+        inset: calc(var(--header) + 10px) var(--gutter) auto auto;
+        margin: 0;
+        z-index: 5;
+        width: min(265px, 40vh);
+        pointer-events: none;
+    }
+    .community-dialog:not([open]) form { display: none; }
+}
+@media (max-width: 1100px) {
+    .wiki-home { --tile: max(68px, calc(8.2vw - 10px)); --gap: 10px; }
+    .stage { grid-template-columns: 46% 54%; }
+    .profile { width: 92%; --inset: 22px; }
+    .profile-meta { gap: 10px; }
+    .stats > div { gap: 6px; }
+    .stats dt { gap: 4px; }
+    .roster-list { padding-inline: 12px; }
+}
+@media (max-width: 760px), (max-aspect-ratio: 9/10) {
+    .wiki-home { --header: 64px; --gutter: 5vw; --tile: clamp(68px, 18vw, 94px); }
+    .home-header-inner { gap: 18px; }
+    .home-header h1 img { max-width: 41vw; height: auto; max-height: 60px; }
+    .home-header h2 { font-size: 16px; }
+    .home-header h2::before { display: none; }
+    .wiki-home .community-button { font-size: 14px; padding: 0 12px; min-height: 40px; }
+    .stage { display: flex; flex-direction: column; min-height: auto; }
+    .art-area { flex: 1; min-height: clamp(164px, 29svh, 270px); }
+    .art { inset-block-end: -32px; overflow: hidden; mask-image: linear-gradient(black 85%, transparent); }
+    .art img { left: 49%; height: 183%; }
+    .art.hina img { height: 158%; left: 60%; max-height: none; }
+    .art.aris img { height: 180%; left: 56%; }
+    .art.hikari img { height: 151%; left: 30%; }
+    .art.mod img { height: 98%; }
+    .wiki-home #art-switch { min-height: 40px; font-size: 13px; padding-inline: 10px; bottom: 7%; }
+    .profile { width: min(92%, 550px); left: 0; margin: 0 0 18px; --inset: 5vw; }
+    .profile-sheet { padding-block: 16px; }
+    .profile-meta { font-size: 13px; }
+    #character-name { font-size: 32px; margin-top: 9px; }
+    .profile .quote { font-size: 14px; margin: 4px 0 12px; min-height: 0; }
+    .stats { padding-top: 12px; }
+    .stats img { width: 22px; }
+    .stats dt { font-size: 12px; }
+    .stats dd { font-size: 18px; }
+    .profile-actions { margin-top: 12px; padding-inline: 6px; gap: 13px; }
+    .profile-actions a { height: 48px; font-size: 16px; }
+    #profile-link { font-size: 18px; }
+    .roster { padding-inline: 10px; gap: 1px; }
+    .roster-list { padding-block: 27px 15px; mask-image: linear-gradient(90deg, transparent, black 12px calc(100% - 12px), transparent); }
+    .wiki-home .directory-arrow { width: 40px; font-size: 16px; }
+    .student .locked { width: 20px; height: 20px; padding: 3px; }
+    .student[aria-pressed="true"]::before { top: -16px; border-width: 8px; }
+}
+@media (max-width: 490px) {
+    .home-header h2 { display: none; }
+    .home-header h1 img { max-width: 51vw; }
+}
+@media (max-width: 365px) {
+    .profile-meta { font-size: 12px; gap: 6px; }
+    .profile { --inset: 12px; }
+    .stats dt { font-size: 0; }
+    .stats img { width: 25px; }
+}
+@media (max-width: 760px) and (max-height: 690px) {
+    .wiki-home { --header: 56px; --tile: 61px; }
+    .home-header h1 img { max-height: 52px; }
+    .profile { margin-bottom: 12px; }
+    .profile-sheet { padding-block: 10px; }
+    #character-name { margin-top: 4px; font-size: 28px; }
+    .profile .quote { margin: 3px 0 7px; line-height: 1.42; }
+    .stats { padding-top: 9px; }
+    .profile-actions a { height: 44px; }
+    .roster-list { padding-block: 23px 11px; }
+    .face span { font-size: 12px; }
+}
+@media (min-width: 580px) and (max-height: 600px) {
+    .wiki-home { --header: 50px; --gutter: 4vw; --tile: clamp(54px, 13svh, 72px); }
+    .home-header h1 img { max-height: 48px; }
+    .home-header h2 { font-size: 16px; }
+    .wiki-home .community-button, .wiki-home #art-switch { min-height: 36px; padding-inline: 14px; font-size: 13px; }
+    .stage { display: grid; grid-template-columns: 43% 57%; min-height: 228px; }
+    .art { inset: 0; overflow: visible; mask-image: none; }
+    .art img { height: 178%; }
+    .profile { margin-block: 10px; width: 92%; --inset: 16px; }
+    .profile-sheet { padding-block: 10px; }
+    .profile-meta { gap: 6px; font-size: 12px; }
+    #character-name { margin-top: 5px; font-size: 26px; }
+    .profile .quote { min-height: 0; font-size: 13px; margin: 3px 0 8px; line-height: 1.4; }
+    .stats { padding-top: 8px; }
+    .stats dt { font-size: 12px; }
+    .stats dd { font-size: 17px; }
+    .stats img { width: 21px; }
+    .profile-actions { margin-top: 10px; gap: 12px; }
+    .profile-actions a, #profile-link { height: 42px; font-size: 16px; }
+    .roster-list { padding-block: 23px 9px; }
+    .face span { font-size: 11px; }
+    .student[aria-pressed="true"]::before { top: -14px; border-width: 7px; }
+    .student .locked { width: 17px; height: 17px; padding: 2px; }
+    .wiki-home .directory-arrow { width: 38px; font-size: 16px; }
+    .community-dialog { width: min(300px, 78vw); }
+    .community-dialog header { position: sticky; top: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .art img, .wiki-home .bevel, .wiki-home .student { animation: none; transition: none; }
 }

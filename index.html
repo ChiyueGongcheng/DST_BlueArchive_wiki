@@ -1,301 +1,101 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>饥沃托斯wiki</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>饥沃托斯 Wiki · 角色档案</title>
     <link rel="icon" type="image/png" href="./image/main_logo.png">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/ba-theme.css">
     <link rel="stylesheet" href="css/index.css">
-    <link rel="stylesheet" href="css/utils.css">
+    <script type="module" src="./css/ba/ba-effects-upstream.js"></script>
+    <script src="./home.js" defer></script>
 </head>
-<body>
-     <div id="image-popup-container">
-        <button id="icon-btn">
-            <i class="fa fa-qrcode"></i>
-        </button>
-        <div id="image-popup">
-            <img id="popup-image" 
-                 src="./image/main_qrcode.jpg" 
-                 alt="加群二维码">
-            <p class="image-title">欢迎加群讨论噢！</p>
+<body class="ba-theme wiki-home" data-ba-effects="3">
+    <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+        <symbol id="lock" viewBox="0 0 24 24">
+            <rect x="4" y="10" width="16" height="12" rx="3" fill="currentColor" stroke="none"/>
+            <path d="M7 10V7a5 5 0 1 1 10 0v3" stroke-width="2.6"/>
+            <path d="M12 15v2" stroke="var(--keyhole, #38536d)" stroke-width="2.8"/>
+        </symbol>
+        <symbol id="chevron" viewBox="0 0 24 24"><path d="m8 4 8 8-8 8" stroke-width="3"/></symbol>
+        <symbol id="swap" viewBox="0 0 24 24"><path d="M3 8h17l-4-4M21 16H4l4 4"/></symbol>
+    </svg>
+
+    <header class="home-header">
+        <div class="home-header-inner">
+            <h1><img src="./image/ba/wiki-title.png" alt="饥沃托斯 Wiki"></h1>
+            <h2 id="directory-title">角色档案</h2>
+            <button class="community-button bevel" id="icon-btn" type="button" aria-haspopup="dialog">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M3 3h6v6H3zm12 0h6v6h-6zM3 15h6v6H3zm12 0h3v3h3v3h-6zm6 0v2M3 12h2m7-9v5m0 4h5m-5 3v4"/>
+                </svg>
+                加群讨论
+            </button>
         </div>
-    </div>
-    <div class="container">
-        
-        <div class="carousel-container" id="carouselContainer">
-            <div class="carousel" id="carousel">
-                <a href="./childweb/hina.html" class="item" data-index="1">
-                    <div class="item-content" style="background-image: url(&quot;./image/hina/hina_none.png&quot;);">
-                        <h3 class="item-title">空崎日奈</h3>
-                    </div>
-                </a>
-                
-                <a href="./childweb/yuzu.html" class="item" data-index="2">
-                    <div class="item-content" style="background-image: url(&quot;./image/yuzu/yuzu_none.png&quot;);">
-                        <h3 class="item-title">花冈柚子</h3>
-                    </div>
-                </a>
-                
-                <a href="#" class="item" data-index="3">
-                    <div class="item-content" style="background-image: linear-gradient(rgba(28, 9, 44, 0), rgba(28, 9, 44, 0.8)), url(&quot;./image/hoshino_leaf/hoshino2_none.png&quot;);">
-                        <h3 class="item-title">小鸟游星野（葉）</h3>
-                        <img src="./image/NOT_DONE.png" class="u-thumb150">
-                    </div>
-                </a>
-                
-                <a href="./childweb/whale_hoshino.html" class="item" data-index="4">
-                    <div class="item-content" style="background-image: url(&quot;./image/hoshino_whale/whale_hoshino_none.png&quot;);">
-                        <h3 class="item-title">小鸟游星野（鲸）</h3>
-                    </div>
-                </a><a href="#" class="item" data-index="5">
-                    <div class="item-content" style="background-image: linear-gradient(rgba(28, 9, 44, 0), rgba(28, 9, 44, 0.8)), url(&quot;./image/hoshino_whale/whale_hoshino_none.png&quot;);">
-                        <h3 class="item-title">爱清枫香</h3>
-                    <img src="./image/NOT_DONE.png" class="u-thumb150"></div>
-                </a>
-                
-                <a href="#" class="item" data-index="6">
-                    <div class="item-content" style="background-image: linear-gradient(rgba(28, 9, 44, 0), rgba(28, 9, 44, 0.8)), url(&quot;./image/AL1S/alice.png&quot;);">
-                        <h3 class="item-title">天童爱丽丝</h3>
-                        <img src="./image/NOT_DONE.png" class="u-thumb150">
-                    </div>
-                </a>
+    </header>
 
-
-                <a href="#" class="item" data-index="7">
-                    <div class="item-content" style="background-image: linear-gradient(rgba(28, 9, 44, 0), rgba(28, 9, 44, 0.8)), url(&quot;./image/CCC_Tachibana/CCC_Tachibana.jpg&quot;);">
-                        <h3 class="item-title">铁道双子</h3>
-                        <img src="./image/NOT_DONE.png" class="u-thumb150">
+    <main class="character-directory" aria-labelledby="directory-title">
+        <div class="scene" aria-hidden="true"></div>
+        <div class="stage">
+            <div class="art-area">
+                <a class="art" id="art" draggable="false" tabindex="-1"></a>
+                <button type="button" id="art-switch" class="bevel" hidden>
+                    <svg aria-hidden="true"><use href="#swap"/></svg>
+                    <span>模组形象</span>
+                </button>
+            </div>
+            <section class="profile" aria-labelledby="character-name">
+                <div class="profile-sheet">
+                    <img class="crest" alt="">
+                    <div class="profile-meta">
+                        <span class="school"></span>
+                        <span class="club"></span>
+                        <span class="directory-position"><strong id="current"></strong> / 10</span>
                     </div>
-                </a>
-            
-                
-                
-                
-                
-                
-                
-                
-                
-                
-                
-                
-                
-                
-                
-                
-                <a href="#" class="item" data-index="8">
-    <div class="item-content" style="background-image: linear-gradient(rgba(28, 9, 44, 0), rgba(28, 9, 44, 0.8)), url(./image/seia/seia_none.png);">
-        <h3 class="item-title">百合园圣娅</h3>
-        <img src="./image/NOT_DONE.png" class="u-thumb150">
-    </div>
-</a><a href="#" class="item" data-index="9">
-    <div class="item-content" style="background-image: linear-gradient(rgba(28, 9, 44, 0), rgba(28, 9, 44, 0.8)), url(./image/minori/minori_none.png);">
-        <h3 class="item-title">安守实梨</h3>
-        <img src="./image/NOT_DONE.png" class="u-thumb150">
-    </div>
-</a><a href="#" class="item" data-index="10">
-    <div class="item-content" style="background-image: linear-gradient(rgba(28, 9, 44, 0), rgba(28, 9, 44, 0.8)), url(./image/maki/maki_none.png);">
-        <h3 class="item-title">小涂真纪</h3>
-        <img src="./image/NOT_DONE.png" class="u-thumb150">
-    </div>
-</a></div>
+                    <h3 id="character-name" aria-live="polite"></h3>
+                    <p class="quote"></p>
+                    <dl class="stats">
+                        <div><dt><img src="./image/40px-Health_Meter.png" alt="">生命</dt><dd></dd></div>
+                        <div><dt><img src="./image/40px-Hunger_Meter.png" alt="">饱食</dt><dd></dd></div>
+                        <div><dt><img src="./image/40px-Sanity_Meter.png" alt="">理智</dt><dd></dd></div>
+                    </dl>
+                    <p class="pending" hidden><svg aria-hidden="true"><use href="#lock"/></svg>角色档案暂未开放</p>
+                </div>
+                <div class="profile-actions">
+                    <a class="bevel" id="items-link">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="m12 2 9.2 5v10L12 22l-9.2-5V7zM3 7l9 5 9-5m-9 5v10M7.5 4.5l9 5v4"/>
+                        </svg>
+                        物品总览
+                    </a>
+                    <a class="bevel" id="profile-link">查看档案
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 7 7-7 7m8-14 7 7-7 7" stroke-width="3"/></svg>
+                    </a>
+                </div>
+            </section>
         </div>
-        
-        <div class="nav-dots" id="navDots"><div class="dot active" data-position="1"></div>
-            <div class="dot" data-position="2"></div>
-            <div class="dot" data-position="3"></div>
-            <div class="dot" data-position="4"></div>
-            <div class="dot" data-position="5"></div>
-            <div class="dot" data-position="6"></div>
-            <div class="dot" data-position="7"></div><div class="dot" data-position="8"></div><div class="dot" data-position="9"></div><div class="dot" data-position="10"></div></div>
-  
-    </div>
+        <nav class="roster" aria-label="角色选择">
+            <button class="directory-arrow bevel" id="previous-character" type="button" aria-label="上一位角色">
+                <svg aria-hidden="true"><use href="#chevron"/></svg>
+            </button>
+            <div class="roster-list" role="group" aria-label="角色列表"></div>
+            <button class="directory-arrow bevel" id="next-character" type="button" aria-label="下一位角色">
+                <svg aria-hidden="true"><use href="#chevron"/></svg>
+            </button>
+        </nav>
+        <noscript>
+            <a href="childweb/hina.html">空崎日奈</a>
+            <a href="childweb/yuzu.html">花冈柚子</a>
+            <a href="childweb/whale_hoshino.html">小鸟游星野（鲸）</a>
+        </noscript>
+    </main>
 
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            const carouselContainer = document.getElementById('carouselContainer');
-            const carousel = document.getElementById('carousel');
-            const dots = document.querySelectorAll('.dot');
-            const items = document.querySelectorAll('.item');
-            
-            // 图片总数
-            const totalItems = items.length;
-            // 当前中心位置
-            let currentCenter = 4;
-            // 相邻卡片的水平间距，跟随卡片当前实际宽度（多分辨率适配）
-            let itemStep = 350;
-            
-            // 读取当前分辨率下卡片的实际宽度作为间距
-            // offsetWidth 取的是 CSS 计算后的布局宽度，不受 transform 影响
-            function measureItemStep() {
-                if (!items.length) return;
-                const width = items[0].offsetWidth;
-                if (width > 0) {
-                    itemStep = width;
-                }
-            }
-            
-            // 更新轮播位置
-            function updateCarousel() {
-                // 先按当前分辨率重新测量间距
-                measureItemStep();
-                
-                // 更新CSS变量
-                carousel.style.setProperty('--current', currentCenter);
-                
-                // 更新每个项目的位置
-                items.forEach(item => {
-                    const index = parseInt(item.getAttribute('data-index'));
-                    // 计算相对于中心位置的偏移量
-                    const offset = index - currentCenter;
-                    
-                    // 计算旋转角度和位移
-                    const translateX = offset * itemStep;
-                    const rotateY = offset * -15;
-                    const scale = 1 - Math.abs(offset) * 0.1;
-                    const zIndex = 10 - Math.abs(offset);
-                    
-                    // 应用变换
-                    item.style.transform = `translateX(${translateX}px) rotateY(${rotateY}deg) scale(${scale})`;
-                    item.style.zIndex = zIndex;
-                });
-                
-                // 更新导航点
-                updateDots();
-            }
-            
-            // 更新导航点
-            function updateDots() {
-                dots.forEach(dot => {
-                    dot.classList.remove('active');
-                    if (parseInt(dot.dataset.position) === currentCenter) {
-                        dot.classList.add('active');
-                    }
-                });
-            }
-            
-            // 切换到特定位置
-            function goToPosition(position) {
-                // 确保位置在有效范围内
-                if (position < 1) position = 1;
-                if (position > totalItems) position = totalItems;
-                
-                currentCenter = position;
-                updateCarousel();
-            }
-            
-            // 切换到下一张
-            function nextSlide() {
-                let nextPos = currentCenter + 1;
-                if (nextPos > totalItems) nextPos = 1;
-                goToPosition(nextPos);
-            }
-            
-            // 切换到上一张
-            function prevSlide() {
-                let prevPos = currentCenter - 1;
-                if (prevPos < 1) prevPos = totalItems;
-                goToPosition(prevPos);
-            }
-            
-            // 鼠标滚轮事件处理
-            carouselContainer.addEventListener('wheel', function(e) {
-                e.preventDefault();
-                
-                if (e.deltaY > 0) {
-                    // 向下滚动 - 下一张
-                    nextSlide();
-                } else {
-                    // 向上滚动 - 上一张
-                    prevSlide();
-                }
-            });
-            
-            // 导航点点击事件
-            dots.forEach(dot => {
-                dot.addEventListener('click', function() {
-                    const position = parseInt(this.dataset.position);
-                    goToPosition(position);
-                });
-            });
-            
-            // 初始更新轮播位置
-            updateCarousel();
-            
-            // 窗口缩放、旋屏时重新测量尺寸并适配
-            let resizeFrame = null;
-            function handleViewportChange() {
-                if (resizeFrame) return;
-                resizeFrame = requestAnimationFrame(function() {
-                    resizeFrame = null;
-                    updateCarousel();
-                });
-            }
-            window.addEventListener('resize', handleViewportChange);
-            window.addEventListener('orientationchange', handleViewportChange);
-            
-            // 触摸滑动支持（移动端没有滚轮事件）
-            let touchStartX = 0;
-            let touchStartY = 0;
-            let touchStartTime = 0;
-            let touchSwiping = false;
-            
-            carouselContainer.addEventListener('touchstart', function(e) {
-                const touch = e.changedTouches[0];
-                touchStartX = touch.clientX;
-                touchStartY = touch.clientY;
-                touchStartTime = Date.now();
-                touchSwiping = false;
-            }, { passive: true });
-            
-            // 判定为横向滑动后阻止默认行为，避免手势被页面拖动抢占
-            carouselContainer.addEventListener('touchmove', function(e) {
-                const touch = e.changedTouches[0];
-                const deltaX = touch.clientX - touchStartX;
-                const deltaY = touch.clientY - touchStartY;
-                
-                if (!touchSwiping && Math.abs(deltaX) > 10 && Math.abs(deltaX) > Math.abs(deltaY)) {
-                    touchSwiping = true;
-                }
-                
-                if (touchSwiping) {
-                    e.preventDefault();
-                }
-            }, { passive: false });
-            
-            carouselContainer.addEventListener('touchend', function(e) {
-                const touch = e.changedTouches[0];
-                const deltaX = touch.clientX - touchStartX;
-                const deltaY = touch.clientY - touchStartY;
-                const wasSwiping = touchSwiping;
-                touchSwiping = false;
-                
-                // 仅在横向滑动占主导、位移足够且动作足够快时切换
-                if (!wasSwiping) return;
-                if (Math.abs(deltaX) < 40 || Math.abs(deltaX) < Math.abs(deltaY)) return;
-                if (Date.now() - touchStartTime > 800) return;
-                
-                if (deltaX < 0) {
-                    nextSlide();
-                } else {
-                    prevSlide();
-                }
-            }, { passive: true });
-            
-            carouselContainer.addEventListener('touchcancel', function() {
-                touchSwiping = false;
-            }, { passive: true });
-            
-            // 添加键盘支持
-            document.addEventListener('keydown', function(e) {
-                if (e.key === 'ArrowLeft') {
-                    prevSlide();
-                } else if (e.key === 'ArrowRight') {
-                    nextSlide();
-                }
-            });
-        });
-    </script>
+    <dialog class="community-dialog" id="image-popup" aria-labelledby="community-title">
+        <header>
+            <h2 id="community-title">加群讨论</h2>
+            <form method="dialog"><button class="community-close" type="submit" aria-label="关闭">×</button></form>
+        </header>
+        <img src="./image/main_qrcode.jpg" alt="加群二维码">
+    </dialog>
 </body>
 </html>

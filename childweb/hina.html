@@ -5,11 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>空崎日奈</title>
     <link rel="icon" type="image/png" href="../image/main_logo.png">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/wiki-icons.css">
     <link rel="stylesheet" href="../css/character.css">
     <link rel="stylesheet" href="../css/utils.css">
+    <link rel="stylesheet" href="../css/ba-theme.css">
+    <script type="module" src="../css/ba/ba-effects-upstream.js"></script>
 </head>
-<body>
+<body class="ba-theme wiki-article" data-ba-effects="3">
     <!-- 侧边导航栏 - 保持不变 -->
     <aside class="sidebar">
     <div class="sidebar-header">
@@ -18,10 +20,10 @@
     </div>
     <div class="menu">
         <div class="menu-category active-category">
-            <div class="menu-item u-top3">
+            <button type="button" class="menu-item u-top3">
                 <i class="fas fa-user"></i>
                 <span>人物详情</span>
-            </div>
+            </button>
             <div class="submenu active">
                 <a href="#data"><div class="submenu-item active-page">面板数据</div></a>
                 <a href="#ability"><div class="submenu-item">角色被动</div></a>
@@ -42,20 +44,18 @@
     </div>
         </a>
 
-        <a href="./black_suit.html">
-    <div class="menu-category">
-        <div class="menu-item u-top3">
-            <i class="fas fa-mask"></i>
-            <span>黑服</span>
+        <div class="menu-category">
+            <a class="menu-item u-top3" href="./black_suit.html">
+                <i class="fas fa-mask"></i>
+                <span>黑服</span>
+            </a>
+            <div class="submenu">
+                <a href="./black_suit.html#get"><div class="submenu-item">召唤器</div></a>
+                <a href="./black_suit.html#skin"><div class="submenu-item">皮肤界面</div></a>
+                <a href="./black_suit.html#skin"><div class="submenu-item">无视替换</div></a>
+                <a href="./black_suit.html#skin"><div class="submenu-item">兑换码</div></a>
+            </div>
         </div>
-        <div class="submenu">
-            <a href="./black_suit.html#get"><div class="submenu-item">召唤器</div></a>
-            <a href="./black_suit.html#skin"><div class="submenu-item">皮肤界面</div></a>
-            <a href="./black_suit.html#skin"><div class="submenu-item">无视替换</div></a>
-            <a href="./black_suit.html#skin"><div class="submenu-item">兑换码</div></a>
-        </div>
-    </div>
-        </a>
 
         <a href="./hina_developer.html">
     <div class="menu-category">
@@ -78,93 +78,86 @@
         <div class="content-container">
             <div class="content-header">
                 <h1>人物详情</h1>
-                <a href="../index.html">
-                    <button id="icon-btn">
-                        <i class="fas fa-home"></i>
-                    </button>
-                </a>
+                <a href="../index.html" id="icon-btn" aria-label="返回首页"><i class="fas fa-home"></i></a>
 
             </div>
+            <section class="profile-intro">
                 <div class="image-carousel-container">
-                    <input type="checkbox" id="skin-gif-hina" class="skin-toggle-input">
-                    <label class="skin-toggle" for="skin-gif-hina">
-                        <span class="txt-png"><img src="../image/50px-skinswitch.png"></span>
-                        <span class="txt-gif"><img src="../image/50px-skinswitch.png"></span>
+                    <input type="checkbox" id="skin-gif-hina" class="skin-toggle-input" aria-label="显示皮肤动图">
+                    <label class="skin-toggle" title="切换皮肤动图" for="skin-gif-hina">
+                        <span class="txt-png"><img src="../image/50px-skinswitch.png" alt=""></span>
+                        <span class="txt-gif"><img src="../image/50px-skinswitch.png" alt=""></span>
                     </label>
                     <div class="image-carousel">
                         <div class="carousel-container">
-                            <div class="carousel-slide active"><img src="../image/hina/hina_none.png">
-<img class="skin-gif" src="../image/hina/default_preview.gif">
-<div class="slide-caption">默认皮肤</div></div>
-                            <!--
-                            <div class="carousel-slide">
-                                <img src="../image/yuzu/yuzu_none.png">
+                            <div class="carousel-slide active">
+                                <img src="../image/hina/hina_none.png" alt="默认皮肤">
+                                <img class="skin-gif" src="../image/hina/default_preview.gif" alt="默认皮肤">
                                 <div class="slide-caption">默认皮肤</div>
                             </div>
                             <div class="carousel-slide">
-                                <img src="../image/yuzu/yuzu_none.png">
-                                <div class="slide-caption">默认皮肤</div>
+                                <img src="../image/hina/overcoat_preview.gif" alt="风纪委员长大衣">
+                                <div class="slide-caption">风纪委员长大衣</div>
                             </div>
                             <div class="carousel-slide">
-                                <img src="../image/yuzu/yuzu_none.png">
-                                <div class="slide-caption">默认皮肤</div>
+                                <img src="../image/hina/swimsuit_preview.gif" alt="迷你学校泳衣">
+                                <div class="slide-caption">迷你学校泳衣</div>
                             </div>
-                            -->
-                        <div class="carousel-slide"><img src="../image/hina/overcoat_preview.gif">
-<div class="slide-caption">风纪委员长大衣</div></div><div class="carousel-slide"><img src="../image/hina/swimsuit_preview.gif">
-<div class="slide-caption">迷你学校泳衣</div></div><div class="carousel-slide"><img src="../image/hina/sleepdress_preview.gif">
-<div class="slide-caption">安心睡衣</div></div></div>
+                            <div class="carousel-slide">
+                                <img src="../image/hina/sleepdress_preview.gif" alt="安心睡衣">
+                                <div class="slide-caption">安心睡衣</div>
+                            </div>
+                        </div>
                     </div>
-                <div class="carousel-nav">
-                    <button class="carousel-btn prev-btn">
-                        <i class="fas fa-chevron-left"></i>
-                    </button>
-                    <button class="carousel-btn next-btn">
-                        <i class="fas fa-chevron-right"></i>
-                    </button>
-                </div>
-                
-                <div class="carousel-indicators">
-                    <div class="indicator active" data-index="0"></div>
-                    <!--
-                    <div class="indicator" data-index="1"></div>
-                    <div class="indicator" data-index="2"></div>
-                    <div class="indicator" data-index="3"></div>
-                    -->
-                <div class="indicator" data-index="1"></div><div class="indicator" data-index="2"></div><div class="indicator" data-index="3"></div></div>
-            </div>
-            
-            <div class="wiki-content">
-                <h2>空崎日奈</h2>
-                
-                <div id="data" class="chardata">
-                    <div class="paneldata">
-                    <span><strong>200</strong></span><img src="../image/40px-Health_Meter.png">
+                    <div class="carousel-nav">
+                        <button class="carousel-btn prev-btn" type="button" aria-label="上一款皮肤">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <button class="carousel-btn next-btn" type="button" aria-label="下一款皮肤">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
                     </div>
-                    <div class="paneldata">
-                    <span><strong>100</strong></span><img src="../image/40px-Hunger_Meter.png">
-                    </div>
-                    <div class="paneldata">
-                    <span><strong>250</strong></span><img src="../image/40px-Sanity_Meter.png">
-                    </div>
-                    <div class="paneldata" style="background-color: #e6bce3;border-radius: 15px;">
-                    <span><strong style="color: #770968;">100</strong></span><img src="../image/hina/24px_responsibility.png">
-                    </div>
-                </div>
-                
-                <div>
-                    <span><b>角色TAG：</b></span>
-                    <span class="category-tag">强度略高</span>
-                    <span class="category-tag">输出</span>
-                    <span class="category-tag"><abbr title="会被猪人、兔人和浣猫主动仇恨。">怪物</abbr></span>
-                    <!-- <span class="category-tag">MOD生物：有</span>-->
-                    <span class="category-tag">日奈占领世界</span>
-                </div>
 
-                <div class="info-box">
-                    <p><strong>？？？：</strong>风纪委员长日奈。你应该听过我的名字...请多关照。</p>
+                    <div class="carousel-indicators">
+                        <button type="button" class="indicator active" data-index="0"></button>
+                        <button type="button" class="indicator" data-index="1"></button>
+                        <button type="button" class="indicator" data-index="2"></button>
+                        <button type="button" class="indicator" data-index="3"></button>
+                    </div>
                 </div>
-                
+                <div class="profile-summary">
+                    <h2>空崎日奈</h2>
+
+                    <div id="data" class="chardata">
+                        <div class="paneldata">
+                            <span><strong>200</strong></span><img src="../image/40px-Health_Meter.png" alt="生命" title="生命">
+                        </div>
+                        <div class="paneldata">
+                            <span><strong>100</strong></span><img src="../image/40px-Hunger_Meter.png" alt="饱食" title="饱食">
+                        </div>
+                        <div class="paneldata">
+                            <span><strong>250</strong></span><img src="../image/40px-Sanity_Meter.png" alt="理智" title="理智">
+                        </div>
+                        <div class="paneldata">
+                            <span><strong>100</strong></span><img src="../image/hina/24px_responsibility.png" alt="责任心" title="责任心">
+                        </div>
+                    </div>
+
+                    <div>
+                        <span><b>角色TAG：</b></span>
+                        <span class="category-tag">强度略高</span>
+                        <span class="category-tag">输出</span>
+                        <span class="category-tag"><abbr title="会被猪人、兔人和浣猫主动仇恨。">怪物</abbr></span>
+                        <!-- <span class="category-tag">MOD生物：有</span>-->
+                        <span class="category-tag">日奈占领世界</span>
+                    </div>
+
+                    <div class="info-box">
+                        <p><strong>？？？：</strong>风纪委员长日奈。你应该听过我的名字...请多关照。</p>
+                    </div>
+                </div>
+            </section>
+            <div class="wiki-content">
                 <h2>角色被动</h2>
                 <div id="ability">
                     <p>日奈初始携带以下效果：</p>
@@ -284,10 +277,10 @@
                 <p></p>
                 <h2>物品总览</h2>
                 <div id="item">
-                    <ul>
+                    <div class="catalog" data-source="./hina_data/item.json">
                         <div class="search-box">
-                            <input type="text" id="searchInput" placeholder="搜索图标...">
-                            <button><i class="fas fa-search"></i></button>
+                            <input type="search" id="searchInput" aria-label="搜索物品" placeholder="搜索图标...">
+                            <button type="button" aria-label="搜索物品"><i class="fas fa-search"></i></button>
                         </div>
             
                         <div class="categories">
@@ -306,8 +299,8 @@
                         </div>
 
                         
-                        <div class="grid" id="iconGrid"><a href="#" class="card"><div class="icon-container"><img src="../image/hina/hina_destoryer.png" alt="终幕：毁灭者" class="icon-img"></div></a><a href="#" class="card"><div class="icon-container"><img src="../image/hina/hina_swimring.png" alt="日奈的假日游泳圈" class="icon-img"></div></a><a href="#" class="card"><div class="icon-container"><img src="../image/hina/hina_sleepdress.png" alt="安心睡衣" class="icon-img"></div></a><a href="#" class="card"><div class="icon-container"><img src="../image/hina/hina_coffee_fruit.png" alt="咖啡" class="icon-img"></div></a><a href="#" class="card"><div class="icon-container"><img src="../image/hina/hina_coffee.png" alt="美式咖啡" class="icon-img"></div></a><a href="#" class="card"><div class="icon-container"><img src="../image/hina/hina_milkcoffee.png" alt="拿铁咖啡" class="icon-img"></div></a><a href="#" class="card"><div class="icon-container"><img src="../image/hina/hina_buttercoffee.png" alt="黄油咖啡" class="icon-img"></div></a><a href="#" class="card"><div class="icon-container"><img src="../image/hina/hina_shears.png" alt="精巧剪刀" class="icon-img"></div></a><a href="#" class="card"><div class="icon-container"><img src="../image/hina/hina_overcoat.png" alt="风纪委员长大衣" class="icon-img"></div></a><a href="#" class="card"><div class="icon-container"><img src="../image/hina/hina_mark.png" alt="风纪委员会肩章" class="icon-img"></div></a><a href="#" class="card"><div class="icon-container"><img src="../image/hina/hina_swimsuit.png" alt="迷你学校泳衣" class="icon-img"></div></a><a href="#" class="card"><div class="icon-container"><img src="../image/hina/hina_bear.png" alt="棕色小熊玩偶" class="icon-img"></div></a><a href="#" class="card"><div class="icon-container"><img src="../image/hina/hina_farm_coffee_icon.png" alt="咖啡农作" class="icon-img"></div></a><a href="#" class="card"><div class="icon-container"><img src="../image/yuzu/blacksuit_face.png" alt="黑服" class="icon-img"></div></a><a href="#" class="card"><div class="icon-container"><img src="../image/yuzu/bs_reporticon.png" alt="神秘研究报告" class="icon-img"></div></a></div>
-                    </ul>
+                        <div class="grid" id="iconGrid" aria-live="polite"></div>
+                    </div>
                 </div>
 
                 <h2>易冲突模组</h2>
@@ -334,300 +327,8 @@
         </div>
     </main>
 
-    <script>
-
-
-        // 目录交互功能
-        document.addEventListener('DOMContentLoaded', function() {
-            const categories = document.querySelectorAll('.menu-category');
-            const submenuItems = document.querySelectorAll('.submenu-item');
-            
-            // 分类点击事件
-            categories.forEach(category => {
-                const menuItem = category.querySelector('.menu-item');
-                const submenu = category.querySelector('.submenu');
-                
-                menuItem.addEventListener('click', function(e) {
-                    e.stopPropagation();
-                    
-                    // 关闭其他分类
-                    categories.forEach(otherCategory => {
-                        if (otherCategory !== category) {
-                            otherCategory.classList.remove('active-category');
-                            otherCategory.querySelector('.submenu').classList.remove('active');
-                        }
-                    });
-                    
-                    // 切换当前分类
-                    category.classList.toggle('active-category');
-                    submenu.classList.toggle('active');
-                });
-            });
-            
-            // 内容区域，子菜单跳转时用于淡入动画
-            const content = document.querySelector('.wiki-content');
-
-            // 子菜单项点击事件
-            submenuItems.forEach(item => {
-                item.addEventListener('click', function() {
-                    // 移除所有活动状态
-                    submenuItems.forEach(i => i.classList.remove('active-page'));
-                    // 添加当前活动状态
-                    this.classList.add('active-page');
-                    
-                    // 添加动画效果
-                    if (content) {
-                        content.style.opacity = 0;
-                        content.style.transform = "translateY(20px)";
-                        setTimeout(() => {
-                            content.style.transition = "opacity 0.5s, transform 0.5s";
-                            content.style.opacity = 1;
-                            content.style.transform = "translateY(0)";
-                        }, 50);
-                    }
-                });
-            });
-
-            const slides = document.querySelectorAll('.carousel-slide');
-            const indicators = document.querySelectorAll('.indicator');
-            const prevBtn = document.querySelector('.prev-btn');
-            const nextBtn = document.querySelector('.next-btn');
-            let currentSlide = 0;
-            
-            // 切换到指定幻灯片
-            function goToSlide(index) {
-                slides.forEach(slide => slide.classList.remove('active'));
-                indicators.forEach(indicator => indicator.classList.remove('active'));
-                
-                currentSlide = (index + slides.length) % slides.length;
-                slides[currentSlide].classList.add('active');
-                indicators[currentSlide].classList.add('active');
-                
-                // 添加动画效果
-                slides[currentSlide].style.animation = "slideIn 0.8s ease";
-                setTimeout(() => {
-                    slides[currentSlide].style.animation = "";
-                }, 800);
-            }
-            
-            // 下一张幻灯片
-            function nextSlide() {
-                goToSlide(currentSlide + 1);
-            }
-            
-            // 上一张幻灯片
-            function prevSlide() {
-                goToSlide(currentSlide - 1);
-            }
-            
-            // 自动轮播
-            let slideInterval = setInterval(nextSlide, 5000);
-            
-            // 事件监听器
-            prevBtn.addEventListener('click', function() {
-                prevSlide();
-                resetInterval();
-            });
-            
-            nextBtn.addEventListener('click', function() {
-                nextSlide();
-                resetInterval();
-            });
-            
-            // 指示器点击事件
-            indicators.forEach(indicator => {
-                indicator.addEventListener('click', function() {
-                    const index = parseInt(this.getAttribute('data-index'));
-                    goToSlide(index);
-                    resetInterval();
-                });
-            });
-            
-            // 重置自动轮播计时器
-            function resetInterval() {
-                clearInterval(slideInterval);
-                slideInterval = setInterval(nextSlide, 5000);
-            }
-            
-            // 鼠标悬停时暂停自动轮播
-            const carousel = document.querySelector('.image-carousel');
-            carousel.addEventListener('mouseenter', () => {
-                clearInterval(slideInterval);
-            });
-            
-            carousel.addEventListener('mouseleave', () => {
-                resetInterval();
-            });
-        });
-          // 图标数据
-        const icons = [
-            { 
-                name: "柚子定制千禧外套", 
-                imageUrl: "../image/yuzu/yuzu_coat.png",
-                category: "body",
-                link: "./yuzu_item_coat.html",
-                tags:["大衣","creatable"]
-            },
-            { 
-                name: "喵冲", 
-                imageUrl: "../image/yuzu/yuzu_gun.png",
-                category: "weapon",
-                link: "#",
-                tags:["榴弹炮","专武","creatable"]
-            },
-            { 
-                name: "榴弹子弹", 
-                imageUrl: "../image/yuzu/yuzu_grenade_icon.png",
-                category: "other",
-                link: "#",
-                tags:["creatable"]
-            },
-            { 
-                name: "储物柜", 
-                imageUrl: "../image/yuzu/yuzu_wardrobe.png",
-                category: "building",
-                link: "#",
-                tags:["柜子","creatable"]
-            },
-            { 
-                name: "纸箱", 
-                imageUrl: "../image/yuzu/yuzu_paperbox.png",
-                category: "body",
-                link: "#",
-                tags:["箱子","潜行纸箱","creatable"]
-            },
-            { 
-                name: "无敌炫酷双色鸡毛掸子", 
-                imageUrl: "../image/yuzu/yuzu_duster.png",
-                category: "weapon",
-                link: "#",
-                tags:["creatable"]
-            },
-            { 
-                name: "全自动灌溉水桶", 
-                imageUrl: "../image/yuzu/yuzu_wateringcan.png",
-                category: "tools",
-                link: "#",
-                tags:["小桃","浇水","creatable"]
-            },
-            { 
-                name: "女仆装", 
-                imageUrl: "../image/yuzu/yuzu_maidsuit.png",
-                category: "body",
-                link: "#",
-                tags:["creatable","月亮阵营"]
-            }
-        ];
-        
-        // 渲染图标网格
-        function renderIcons(iconsArray) {
-            const grid = document.getElementById('iconGrid');
-            grid.innerHTML = '';
-            
-            if (iconsArray.length === 0) {
-                grid.innerHTML = `
-                    <div class="empty-state">
-                        <i class="fas fa-search"></i>
-                        <h3>未找到匹配的物品</h3>
-                        <p>请尝试其他搜索词或选择其他分类</p>
-                    </div>
-                `;
-                return;
-            }
-            
-            iconsArray.forEach(item => {
-                const card = document.createElement('a');
-                card.href = item.link;
-                card.className = 'card';
-                card.innerHTML = `
-                    <div class="icon-container">
-                        <img src="${item.imageUrl}" alt="${item.name}" class="icon-img">
-                    </div>
-                `;
-                grid.appendChild(card);
-            });
-        }
-        
-        //读取json
-        function loadIcons() {
-            return fetch("./hina_data/item.json")
-                .then(response => {
-                    if (!response.ok) {
-                        throw new Error('网络响应不正常');
-                    }
-                    return response.json();
-                })
-                .then(data => data.icons);
-        }
-        // 初始化页面
-        async function initPage() {
-            try {
-                // 加载图标数据
-                const icons = await loadIcons();
-                
-                const searchInput = document.getElementById('searchInput');
-                const categoryButtons = document.querySelectorAll('.category-btn');
-                // 当前选中的分类，'all' 表示不筛选
-                let activeCategory = 'all';
-                
-                // 先按分类筛选（精确匹配），再在筛选结果中做文字搜索（模糊匹配）
-                function applyFilters() {
-                    // 1. 分类筛选
-                    let list = icons;
-                    if (activeCategory !== 'all') {
-                        list = list.filter(item =>
-                            item.category.toLowerCase() === activeCategory.toLowerCase() ||
-                            item.tags.some(tag => tag.toLowerCase() === activeCategory.toLowerCase())
-                        );
-                    }
-                
-                    // 2. 在筛选结果中搜索文字
-                    const searchTerm = searchInput.value.trim().toLowerCase();
-                    if (searchTerm) {
-                        list = list.filter(item =>
-                            item.name.toLowerCase().includes(searchTerm) ||
-                            item.category.toLowerCase().includes(searchTerm) ||
-                            item.tags.some(tag => tag.toLowerCase().includes(searchTerm))
-                        );
-                    }
-                
-                    renderIcons(list);
-                }
-                
-                // 初始渲染
-                renderIcons(icons);
-                
-                // 搜索：只作用于当前分类筛选后的结果
-                searchInput.addEventListener('input', applyFilters);
-                
-                // 分类过滤（精确匹配）：结果作为搜索的范围
-                categoryButtons.forEach(button => {
-                    button.addEventListener('click', () => {
-                        // 更新活动按钮
-                        categoryButtons.forEach(btn => btn.classList.remove('active'));
-                        button.classList.add('active');
-                
-                        activeCategory = button.dataset.category || 'all';
-                        applyFilters();
-                    });
-                });
-            } catch (error) {
-                console.error('加载图标数据失败:', error);
-                const grid = document.getElementById('iconGrid');
-                grid.innerHTML = `
-                    <div class="empty-state">
-                        <i class="fas fa-exclamation-triangle"></i>
-                        <h3>无法加载图标数据</h3>
-                        <p>请检查网络连接或稍后再试</p>
-                    </div>
-                `;
-            }
-        }
-        
-        // 页面加载完成后初始化
-        document.addEventListener('DOMContentLoaded', initPage);
-
-    </script>
     <script src="./nav.js"></script>
+    <script src="./skins.js"></script>
+    <script src="./catalog.js"></script>
 </body>
 </html>
