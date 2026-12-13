@@ -1,0 +1,1215 @@
+{
+  "icons": [
+    {
+      "name": "基础之理",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_cards_pack.png",
+      "category": "card",
+      "link": "./leaf_hoshino_item.html?id=basic",
+      "tags": [
+        "hoshino_basic",
+        "uncreatable",
+        "初始礼物",
+        "白卡"
+      ]
+    },
+    {
+      "name": "神秘核心",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_cards_pack.png",
+      "category": "card",
+      "link": "./leaf_hoshino_item.html?id=item_cards_pack",
+      "tags": [
+        "hoshino_item_cards_pack",
+        "uncreatable",
+        "升级",
+        "抽卡",
+        "卡牌"
+      ]
+    },
+    {
+      "name": "窥秘权柄",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_cards_pack_authority_to_unveil_secrets.png",
+      "category": "card",
+      "link": "./leaf_hoshino_item.html?id=item_cards_pack_authority_to_unveil_secrets",
+      "tags": [
+        "hoshino_item_cards_pack_authority_to_unveil_secrets",
+        "uncreatable",
+        "金卡"
+      ]
+    },
+    {
+      "name": "最高神秘",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_cards_pack_supreme_mystery.png",
+      "category": "card",
+      "link": "./leaf_hoshino_item.html?id=item_cards_pack_supreme_mystery",
+      "tags": [
+        "hoshino_item_cards_pack_supreme_mystery",
+        "uncreatable",
+        "彩卡"
+      ]
+    },
+    {
+      "name": "荷鲁斯之眼",
+      "imageUrl": "../image/hoshino_leaf/hoshino_weapon_gun_eye_of_horus.png",
+      "category": "weapon",
+      "link": "./leaf_hoshino_item.html?id=weapon_gun_eye_of_horus",
+      "tags": [
+        "hoshino_weapon_gun_eye_of_horus",
+        "creatable",
+        "专武",
+        "霰弹枪",
+        "战术镇压"
+      ]
+    },
+    {
+      "name": "12号霰弹",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_12mm_shotgun_shells.png",
+      "category": "other",
+      "link": "./leaf_hoshino_item.html?id=item_12mm_shotgun_shells",
+      "tags": [
+        "hoshino_item_12mm_shotgun_shells",
+        "creatable",
+        "子弹",
+        "弹药",
+        "12mm"
+      ]
+    },
+    {
+      "name": "千年战术委托终端",
+      "imageUrl": "../image/hoshino_leaf/hoshino_building_millennium_tactics_delegate_terminal.png",
+      "category": "building",
+      "link": "./leaf_hoshino_item.html?id=building_millennium_tactics_delegate_terminal",
+      "tags": [
+        "hoshino_building_millennium_tactics_delegate_terminal",
+        "creatable",
+        "科技",
+        "制作站"
+      ]
+    },
+    {
+      "name": "阿拜多斯告示牌",
+      "imageUrl": "../image/hoshino_leaf/hoshino_building_task_board.png",
+      "category": "building",
+      "link": "./leaf_hoshino_item.html?id=building_task_board_pre",
+      "tags": [
+        "hoshino_building_task_board_pre",
+        "creatable",
+        "任务",
+        "委托"
+      ]
+    },
+    {
+      "name": "天使24自动售货机",
+      "imageUrl": "../image/hoshino_leaf/hoshino_building_shop24.png",
+      "category": "building",
+      "link": "./leaf_hoshino_item.html?id=building_shop24_pre",
+      "tags": [
+        "hoshino_building_shop24_pre",
+        "creatable",
+        "商店",
+        "便利店",
+        "24H"
+      ]
+    },
+    {
+      "name": "商店升级芯片 lv 1",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_shop_level_up_chip_1.png",
+      "category": "other",
+      "link": "./leaf_hoshino_item.html?id=item_shop_level_up_chip_1",
+      "tags": [
+        "hoshino_item_shop_level_up_chip_1",
+        "creatable"
+      ]
+    },
+    {
+      "name": "商店升级芯片 lv 2",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_shop_level_up_chip_2.png",
+      "category": "other",
+      "link": "./leaf_hoshino_item.html?id=item_shop_level_up_chip_2",
+      "tags": [
+        "hoshino_item_shop_level_up_chip_2",
+        "creatable"
+      ]
+    },
+    {
+      "name": "商店升级芯片 lv 3",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_shop_level_up_chip_3.png",
+      "category": "other",
+      "link": "./leaf_hoshino_item.html?id=item_shop_level_up_chip_3",
+      "tags": [
+        "hoshino_item_shop_level_up_chip_3",
+        "creatable"
+      ]
+    },
+    {
+      "name": "柴关拉面店",
+      "imageUrl": "../image/hoshino_leaf/hoshino_building_shiba_seki_ramen_cart.png",
+      "category": "building",
+      "link": "./leaf_hoshino_item.html?id=building_shiba_seki_ramen_cart",
+      "tags": [
+        "hoshino_building_shiba_seki_ramen_cart",
+        "creatable",
+        "拉面车"
+      ]
+    },
+    {
+      "name": "柴关拉面",
+      "imageUrl": "../image/hoshino_leaf/hoshino_food_shiba_seki_ramen.png",
+      "category": "food",
+      "link": "./leaf_hoshino_item.html?id=food_shiba_seki_ramen",
+      "tags": [
+        "hoshino_food_shiba_seki_ramen",
+        "uncreatable"
+      ]
+    },
+    {
+      "name": "曼德拉草浓缩液",
+      "imageUrl": "../image/hoshino_leaf/hoshino_food_mandrake_concentrate.png",
+      "category": "food",
+      "link": "./leaf_hoshino_item.html?id=food_mandrake_concentrate",
+      "tags": [
+        "hoshino_food_mandrake_concentrate",
+        "uncreatable"
+      ]
+    },
+    {
+      "name": "能量饮料",
+      "imageUrl": "../image/hoshino_leaf/hoshino_food_energy_drink.png",
+      "category": "food",
+      "link": "./leaf_hoshino_item.html?id=food_energy_drink",
+      "tags": [
+        "hoshino_food_energy_drink",
+        "uncreatable",
+        "cost"
+      ]
+    },
+    {
+      "name": "镒",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_yi.png",
+      "category": "other",
+      "link": "./leaf_hoshino_item.html?id=item_yi",
+      "tags": [
+        "hoshino_item_yi",
+        "uncreatable",
+        "材料"
+      ]
+    },
+    {
+      "name": "青辉石",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_blue_schist.png",
+      "category": "other",
+      "link": "./leaf_hoshino_item.html?id=item_blue_schist",
+      "tags": [
+        "hoshino_item_blue_schist",
+        "uncreatable",
+        "材料",
+        "货币"
+      ]
+    },
+    {
+      "name": "阿拜多斯高纯度合金",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_abydos_high_purity_alloy.png",
+      "category": "other",
+      "link": "./leaf_hoshino_item.html?id=item_abydos_high_purity_alloy",
+      "tags": [
+        "hoshino_item_abydos_high_purity_alloy",
+        "creatable",
+        "材料"
+      ]
+    },
+    {
+      "name": "神名文字碎片",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_fragments_of_divine_script.png",
+      "category": "other",
+      "link": "./leaf_hoshino_item.html?id=item_fragments_of_divine_script",
+      "tags": [
+        "hoshino_item_fragments_of_divine_script",
+        "creatable",
+        "材料",
+        "卡池"
+      ]
+    },
+    {
+      "name": "遍历之迹",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_travel_traces.png",
+      "category": "other",
+      "link": "./leaf_hoshino_item.html?id=item_travel_traces",
+      "tags": [
+        "hoshino_item_travel_traces",
+        "uncreatable",
+        "材料"
+      ]
+    },
+    {
+      "name": "以太精髓",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_ether_essence.png",
+      "category": "other",
+      "link": "./leaf_hoshino_item.html?id=item_ether_essence",
+      "tags": [
+        "hoshino_item_ether_essence",
+        "uncreatable",
+        "材料"
+      ]
+    },
+    {
+      "name": "以太池",
+      "imageUrl": "../image/hoshino_leaf/hoshino_building_ether_pool.png",
+      "category": "building",
+      "link": "./leaf_hoshino_item.html?id=building_ether_pool",
+      "tags": [
+        "hoshino_building_ether_pool",
+        "uncreatable",
+        "钓鱼",
+        "拆解"
+      ]
+    },
+    {
+      "name": "随地入场券",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_pillow.png",
+      "category": "tools",
+      "link": "./leaf_hoshino_item.html?id=item_pillow",
+      "tags": [
+        "hoshino_item_pillow",
+        "uncreatable",
+        "抱枕",
+        "睡觉"
+      ]
+    },
+    {
+      "name": "藏宝图",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_treasure_map.png",
+      "category": "tools",
+      "link": "./leaf_hoshino_item.html?id=item_treasure_map",
+      "tags": [
+        "hoshino_item_treasure_map",
+        "uncreatable"
+      ]
+    },
+    {
+      "name": "超级打包盒-千年改",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_special_packer.png",
+      "category": "tools",
+      "link": "./leaf_hoshino_item.html?id=item_special_packer",
+      "tags": [
+        "hoshino_item_special_packer",
+        "creatable",
+        "搬家"
+      ]
+    },
+    {
+      "name": "反熵水晶殖轮",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_anti_entropy_crystal_wheel.png",
+      "category": "tools",
+      "link": "./leaf_hoshino_item.html?id=item_anti_entropy_crystal_wheel",
+      "tags": [
+        "hoshino_item_anti_entropy_crystal_wheel",
+        "creatable",
+        "保鲜"
+      ]
+    },
+    {
+      "name": "超弦压缩模块",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_sp_container_unlocker.png",
+      "category": "tools",
+      "link": "./leaf_hoshino_item.html?id=item_sp_container_unlocker",
+      "tags": [
+        "hoshino_item_sp_container_unlocker",
+        "creatable",
+        "背包",
+        "容器",
+        "仓库"
+      ]
+    },
+    {
+      "name": "千年工程微波炉",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_microwave_oven_kit.png",
+      "category": "tools",
+      "link": "./leaf_hoshino_item.html?id=item_microwave_oven_kit",
+      "tags": [
+        "hoshino_item_microwave_oven_kit",
+        "creatable",
+        "烹饪锅"
+      ]
+    },
+    {
+      "name": "“小帮手”",
+      "imageUrl": "../image/hoshino_leaf/hoshino_animal_mole.png",
+      "category": "tools",
+      "link": "./leaf_hoshino_item.html?id=animal_mole",
+      "tags": [
+        "hoshino_animal_mole",
+        "creatable",
+        "鼹鼠",
+        "农场"
+      ]
+    },
+    {
+      "name": "尼卢火",
+      "imageUrl": "../image/hoshino_leaf/hoshino_building_nilou_fire.png",
+      "category": "building",
+      "link": "./leaf_hoshino_item.html?id=building_nilou_fire",
+      "tags": [
+        "hoshino_building_nilou_fire",
+        "creatable",
+        "防火",
+        "照明"
+      ]
+    },
+    {
+      "name": "阿拜多斯迷你水族箱",
+      "imageUrl": "../image/hoshino_leaf/hoshino_mini_aquarium.png",
+      "category": "building",
+      "link": "./leaf_hoshino_item.html?id=mini_aquarium",
+      "tags": [
+        "hoshino_mini_aquarium",
+        "creatable",
+        "鱼缸"
+      ]
+    },
+    {
+      "name": "阿拜多斯战术演习终端",
+      "imageUrl": "../image/hoshino_leaf/hoshino_tactical_drill_terminal.png",
+      "category": "building",
+      "link": "./leaf_hoshino_item.html?id=tactical_drill_terminal",
+      "tags": [
+        "hoshino_tactical_drill_terminal",
+        "creatable",
+        "演习"
+      ]
+    },
+    {
+      "name": "假日眼镜",
+      "imageUrl": "../image/hoshino_leaf/hoshino_equipment_holiday_glasses.png",
+      "category": "hat",
+      "link": "./leaf_hoshino_item.html?id=equipment_holiday_glasses",
+      "tags": [
+        "hoshino_equipment_holiday_glasses",
+        "creatable",
+        "夜视",
+        "护目镜"
+      ]
+    },
+    {
+      "name": "沙暴核心",
+      "imageUrl": "../image/hoshino_leaf/hoshino_equipment_sandstorm_core.png",
+      "category": "accessory",
+      "link": "./leaf_hoshino_item.html?id=equipment_sandstorm_core",
+      "tags": [
+        "hoshino_equipment_sandstorm_core",
+        "creatable",
+        "护符"
+      ]
+    },
+    {
+      "name": "仙人掌核心",
+      "imageUrl": "../image/hoshino_leaf/hoshino_equipment_cacti_core.png",
+      "category": "accessory",
+      "link": "./leaf_hoshino_item.html?id=equipment_cacti_core",
+      "tags": [
+        "hoshino_equipment_cacti_core",
+        "creatable",
+        "护符"
+      ]
+    },
+    {
+      "name": "绿洲核心",
+      "imageUrl": "../image/hoshino_leaf/hoshino_equipment_oasis_core.png",
+      "category": "accessory",
+      "link": "./leaf_hoshino_item.html?id=equipment_oasis_core",
+      "tags": [
+        "hoshino_equipment_oasis_core",
+        "creatable",
+        "护符"
+      ]
+    },
+    {
+      "name": "沙漠核心",
+      "imageUrl": "../image/hoshino_leaf/hoshino_equipment_desert_core.png",
+      "category": "accessory",
+      "link": "./leaf_hoshino_item.html?id=equipment_desert_core",
+      "tags": [
+        "hoshino_equipment_desert_core",
+        "creatable",
+        "护符"
+      ]
+    },
+    {
+      "name": "符章核心",
+      "imageUrl": "../image/hoshino_leaf/hoshino_equipment_rune_core.png",
+      "category": "accessory",
+      "link": "./leaf_hoshino_item.html?id=equipment_rune_core",
+      "tags": [
+        "hoshino_equipment_rune_core",
+        "creatable",
+        "护符"
+      ]
+    },
+    {
+      "name": "守护者核心",
+      "imageUrl": "../image/hoshino_leaf/hoshino_equipment_guardian_core.png",
+      "category": "accessory",
+      "link": "./leaf_hoshino_item.html?id=equipment_guardian_core",
+      "tags": [
+        "hoshino_equipment_guardian_core",
+        "uncreatable",
+        "护符"
+      ]
+    },
+    {
+      "name": "树精之心",
+      "imageUrl": "../image/hoshino_leaf/hoshino_equipment_tree_core.png",
+      "category": "accessory",
+      "link": "./leaf_hoshino_item.html?id=equipment_tree_core",
+      "tags": [
+        "hoshino_equipment_tree_core",
+        "uncreatable",
+        "护符"
+      ]
+    },
+    {
+      "name": "蛛后之心",
+      "imageUrl": "../image/hoshino_leaf/hoshino_equipment_spider_core.png",
+      "category": "accessory",
+      "link": "./leaf_hoshino_item.html?id=equipment_spider_core",
+      "tags": [
+        "hoshino_equipment_spider_core",
+        "uncreatable",
+        "护符"
+      ]
+    },
+    {
+      "name": "和谐之证",
+      "imageUrl": "../image/hoshino_leaf/hoshino_equipment_proof_of_harmony.png",
+      "category": "accessory",
+      "link": "./leaf_hoshino_item.html?id=equipment_proof_of_harmony",
+      "tags": [
+        "hoshino_equipment_proof_of_harmony",
+        "uncreatable",
+        "护符"
+      ]
+    },
+    {
+      "name": "暗影核心",
+      "imageUrl": "../image/hoshino_leaf/hoshino_equipment_shadow_core.png",
+      "category": "accessory",
+      "link": "./leaf_hoshino_item.html?id=equipment_shadow_core",
+      "tags": [
+        "hoshino_equipment_shadow_core",
+        "creatable",
+        "护符"
+      ]
+    },
+    {
+      "name": "巨蟹之眼",
+      "imageUrl": "../image/hoshino_leaf/hoshino_equipment_giant_crab_claw.png",
+      "category": "accessory",
+      "link": "./leaf_hoshino_item.html?id=equipment_giant_crab_claw",
+      "tags": [
+        "hoshino_equipment_giant_crab_claw",
+        "uncreatable",
+        "护符"
+      ]
+    },
+    {
+      "name": "至纯铥矿",
+      "imageUrl": "../image/hoshino_leaf/hoshino_equipment_ruins_core.png",
+      "category": "accessory",
+      "link": "./leaf_hoshino_item.html?id=equipment_ruins_core",
+      "tags": [
+        "hoshino_equipment_ruins_core",
+        "creatable",
+        "护符"
+      ]
+    },
+    {
+      "name": "废旧机械板材",
+      "imageUrl": "../image/hoshino_leaf/hoshino_equipment_used_mechanical_sheets.png",
+      "category": "accessory",
+      "link": "./leaf_hoshino_item.html?id=equipment_used_mechanical_sheets",
+      "tags": [
+        "hoshino_equipment_used_mechanical_sheets",
+        "creatable",
+        "护符"
+      ]
+    },
+    {
+      "name": "蠕虫之口",
+      "imageUrl": "../image/hoshino_leaf/hoshino_equipment_worm_core.png",
+      "category": "accessory",
+      "link": "./leaf_hoshino_item.html?id=equipment_worm_core",
+      "tags": [
+        "hoshino_equipment_worm_core",
+        "uncreatable",
+        "护符"
+      ]
+    },
+    {
+      "name": "T1 粉色休闲鞋",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_shoes_t1.png",
+      "category": "special",
+      "link": "./leaf_hoshino_item.html?id=special_equipment_shoes_t1",
+      "tags": [
+        "hoshino_special_equipment_shoes_t1",
+        "creatable",
+        "鞋子",
+        "T1"
+      ]
+    },
+    {
+      "name": "T2 雪地靴",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_shoes_t2.png",
+      "category": "special",
+      "link": "./leaf_hoshino_item.html?id=special_equipment_shoes_t2",
+      "tags": [
+        "hoshino_special_equipment_shoes_t2",
+        "creatable",
+        "鞋子",
+        "T2"
+      ]
+    },
+    {
+      "name": "T3 粉色羊驼拖鞋",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_shoes_t3.png",
+      "category": "special",
+      "link": "./leaf_hoshino_item.html?id=special_equipment_shoes_t3",
+      "tags": [
+        "hoshino_special_equipment_shoes_t3",
+        "creatable",
+        "鞋子",
+        "T3"
+      ]
+    },
+    {
+      "name": "T4 中古漆制学生鞋",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_shoes_t4.png",
+      "category": "special",
+      "link": "./leaf_hoshino_item.html?id=special_equipment_shoes_t4",
+      "tags": [
+        "hoshino_special_equipment_shoes_t4",
+        "creatable",
+        "鞋子",
+        "T4"
+      ]
+    },
+    {
+      "name": "T5 战术长靴",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_shoes_t5.png",
+      "category": "special",
+      "link": "./leaf_hoshino_item.html?id=special_equipment_shoes_t5",
+      "tags": [
+        "hoshino_special_equipment_shoes_t5",
+        "creatable",
+        "鞋子",
+        "T5"
+      ]
+    },
+    {
+      "name": "T6 高跟鞋",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_shoes_t6.png",
+      "category": "special",
+      "link": "./leaf_hoshino_item.html?id=special_equipment_shoes_t6",
+      "tags": [
+        "hoshino_special_equipment_shoes_t6",
+        "creatable",
+        "鞋子",
+        "T6"
+      ]
+    },
+    {
+      "name": "T7 休闲运动鞋",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_shoes_t7.png",
+      "category": "special",
+      "link": "./leaf_hoshino_item.html?id=special_equipment_shoes_t7",
+      "tags": [
+        "hoshino_special_equipment_shoes_t7",
+        "creatable",
+        "鞋子",
+        "T7"
+      ]
+    },
+    {
+      "name": "T8 防水登山靴",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_shoes_t8.png",
+      "category": "special",
+      "link": "./leaf_hoshino_item.html?id=special_equipment_shoes_t8",
+      "tags": [
+        "hoshino_special_equipment_shoes_t8",
+        "creatable",
+        "鞋子",
+        "T8"
+      ]
+    },
+    {
+      "name": "T9 水上专用运动鞋",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_shoes_t9.png",
+      "category": "special",
+      "link": "./leaf_hoshino_item.html?id=special_equipment_shoes_t9",
+      "tags": [
+        "hoshino_special_equipment_shoes_t9",
+        "creatable",
+        "鞋子",
+        "T9"
+      ]
+    },
+    {
+      "name": "T1 防水运动包",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_backpack_t1.png",
+      "category": "special",
+      "link": "./leaf_hoshino_item.html?id=special_equipment_backpack_t1",
+      "tags": [
+        "hoshino_special_equipment_backpack_t1",
+        "creatable",
+        "背包",
+        "T1"
+      ]
+    },
+    {
+      "name": "T2 防寒斜挎包",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_backpack_t2.png",
+      "category": "special",
+      "link": "./leaf_hoshino_item.html?id=special_equipment_backpack_t2",
+      "tags": [
+        "hoshino_special_equipment_backpack_t2",
+        "creatable",
+        "背包",
+        "T2"
+      ]
+    },
+    {
+      "name": "T3 佩洛洛书包",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_backpack_t3.png",
+      "category": "special",
+      "link": "./leaf_hoshino_item.html?id=special_equipment_backpack_t3",
+      "tags": [
+        "hoshino_special_equipment_backpack_t3",
+        "creatable",
+        "背包",
+        "T3"
+      ]
+    },
+    {
+      "name": "T4 藏蓝书包",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_backpack_t4.png",
+      "category": "special",
+      "link": "./leaf_hoshino_item.html?id=special_equipment_backpack_t4",
+      "tags": [
+        "hoshino_special_equipment_backpack_t4",
+        "creatable",
+        "背包",
+        "T4"
+      ]
+    },
+    {
+      "name": "T5 战术双肩包",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_backpack_t5.png",
+      "category": "special",
+      "link": "./leaf_hoshino_item.html?id=special_equipment_backpack_t5",
+      "tags": [
+        "hoshino_special_equipment_backpack_t5",
+        "creatable",
+        "背包",
+        "T5"
+      ]
+    },
+    {
+      "name": "T6 恶魔之翼挎包",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_backpack_t6.png",
+      "category": "special",
+      "link": "./leaf_hoshino_item.html?id=special_equipment_backpack_t6",
+      "tags": [
+        "hoshino_special_equipment_backpack_t6",
+        "creatable",
+        "背包",
+        "T6"
+      ]
+    },
+    {
+      "name": "T7 街头包",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_backpack_t7.png",
+      "category": "special",
+      "link": "./leaf_hoshino_item.html?id=special_equipment_backpack_t7",
+      "tags": [
+        "hoshino_special_equipment_backpack_t7",
+        "creatable",
+        "背包",
+        "T7"
+      ]
+    },
+    {
+      "name": "T8 蝴蝶单肩包",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_backpack_t8.png",
+      "category": "special",
+      "link": "./leaf_hoshino_item.html?id=special_equipment_backpack_t8",
+      "tags": [
+        "hoshino_special_equipment_backpack_t8",
+        "creatable",
+        "背包",
+        "T8"
+      ]
+    },
+    {
+      "name": "T9 斜挎式防水袋",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_backpack_t9.png",
+      "category": "special",
+      "link": "./leaf_hoshino_item.html?id=special_equipment_backpack_t9",
+      "tags": [
+        "hoshino_special_equipment_backpack_t9",
+        "creatable",
+        "背包",
+        "T9"
+      ]
+    },
+    {
+      "name": "T1 交通安全护符",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_amulet_t1.png",
+      "category": "special",
+      "link": "./leaf_hoshino_item.html?id=special_equipment_amulet_t1",
+      "tags": [
+        "hoshino_special_equipment_amulet_t1",
+        "creatable",
+        "护符",
+        "T1"
+      ]
+    },
+    {
+      "name": "T2 暖手贴",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_amulet_t2.png",
+      "category": "special",
+      "link": "./leaf_hoshino_item.html?id=special_equipment_amulet_t2",
+      "tags": [
+        "hoshino_special_equipment_amulet_t2",
+        "creatable",
+        "护符",
+        "T2"
+      ]
+    },
+    {
+      "name": "T3 佩洛洛羽毛",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_amulet_t3.png",
+      "category": "special",
+      "link": "./leaf_hoshino_item.html?id=special_equipment_amulet_t3",
+      "tags": [
+        "hoshino_special_equipment_amulet_t3",
+        "creatable",
+        "护符",
+        "T3"
+      ]
+    },
+    {
+      "name": "T4 十字架",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_amulet_t4.png",
+      "category": "special",
+      "link": "./leaf_hoshino_item.html?id=special_equipment_amulet_t4",
+      "tags": [
+        "hoshino_special_equipment_amulet_t4",
+        "creatable",
+        "护符",
+        "T4"
+      ]
+    },
+    {
+      "name": "T5 迷彩不倒翁",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_amulet_t5.png",
+      "category": "special",
+      "link": "./leaf_hoshino_item.html?id=special_equipment_amulet_t5",
+      "tags": [
+        "hoshino_special_equipment_amulet_t5",
+        "creatable",
+        "护符",
+        "T5"
+      ]
+    },
+    {
+      "name": "T6 诅咒娃娃",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_amulet_t6.png",
+      "category": "special",
+      "link": "./leaf_hoshino_item.html?id=special_equipment_amulet_t6",
+      "tags": [
+        "hoshino_special_equipment_amulet_t6",
+        "creatable",
+        "护符",
+        "T6"
+      ]
+    },
+    {
+      "name": "T7 便携式除臭剂",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_amulet_t7.png",
+      "category": "special",
+      "link": "./leaf_hoshino_item.html?id=special_equipment_amulet_t7",
+      "tags": [
+        "hoshino_special_equipment_amulet_t7",
+        "creatable",
+        "护符",
+        "T7"
+      ]
+    },
+    {
+      "name": "T8 捕梦网",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_amulet_t8.png",
+      "category": "special",
+      "link": "./leaf_hoshino_item.html?id=special_equipment_amulet_t8",
+      "tags": [
+        "hoshino_special_equipment_amulet_t8",
+        "creatable",
+        "护符",
+        "T8"
+      ]
+    },
+    {
+      "name": "T9 鲨齿御守",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_amulet_t9.png",
+      "category": "special",
+      "link": "./leaf_hoshino_item.html?id=special_equipment_amulet_t9",
+      "tags": [
+        "hoshino_special_equipment_amulet_t9",
+        "creatable",
+        "护符",
+        "T9"
+      ]
+    },
+    {
+      "name": "白子的无人机",
+      "imageUrl": "../image/hoshino_leaf/hoshino_building_white_drone_item.png",
+      "category": "tools",
+      "link": "./leaf_hoshino_item.html?id=building_white_drone_item",
+      "tags": [
+        "hoshino_building_white_drone_item",
+        "uncreatable",
+        "无人机",
+        "货舱",
+        "module"
+      ]
+    },
+    {
+      "name": "便携制作模块",
+      "imageUrl": "../image/hoshino_leaf/hoshino_drone_module_portable.png",
+      "category": "module",
+      "link": "./leaf_hoshino_item.html?id=drone_module_portable",
+      "tags": [
+        "hoshino_drone_module_portable",
+        "creatable",
+        "无人机"
+      ]
+    },
+    {
+      "name": "跃迁模块",
+      "imageUrl": "../image/hoshino_leaf/hoshino_drone_module_warp.png",
+      "category": "module",
+      "link": "./leaf_hoshino_item.html?id=drone_module_warp",
+      "tags": [
+        "hoshino_drone_module_warp",
+        "creatable",
+        "无人机"
+      ]
+    },
+    {
+      "name": "超级存储模块",
+      "imageUrl": "../image/hoshino_leaf/hoshino_drone_module_storage.png",
+      "category": "module",
+      "link": "./leaf_hoshino_item.html?id=drone_module_storage",
+      "tags": [
+        "hoshino_drone_module_storage",
+        "creatable",
+        "无人机"
+      ]
+    },
+    {
+      "name": "爆炸护盾模块",
+      "imageUrl": "../image/hoshino_leaf/hoshino_drone_module_shield.png",
+      "category": "module",
+      "link": "./leaf_hoshino_item.html?id=drone_module_shield",
+      "tags": [
+        "hoshino_drone_module_shield",
+        "creatable",
+        "无人机"
+      ]
+    },
+    {
+      "name": "天基炮模块",
+      "imageUrl": "../image/hoshino_leaf/hoshino_drone_module_orbital.png",
+      "category": "module",
+      "link": "./leaf_hoshino_item.html?id=drone_module_orbital",
+      "tags": [
+        "hoshino_drone_module_orbital",
+        "creatable",
+        "无人机"
+      ]
+    },
+    {
+      "name": "无限供能模块",
+      "imageUrl": "../image/hoshino_leaf/hoshino_drone_module_infinite.png",
+      "category": "module",
+      "link": "./leaf_hoshino_item.html?id=drone_module_infinite",
+      "tags": [
+        "hoshino_drone_module_infinite",
+        "creatable",
+        "无人机"
+      ]
+    },
+    {
+      "name": "施肥模块",
+      "imageUrl": "../image/hoshino_leaf/hoshino_drone_module_fertilize.png",
+      "category": "module",
+      "link": "./leaf_hoshino_item.html?id=drone_module_fertilize",
+      "tags": [
+        "hoshino_drone_module_fertilize",
+        "creatable",
+        "无人机"
+      ]
+    },
+    {
+      "name": "浇水模块",
+      "imageUrl": "../image/hoshino_leaf/hoshino_drone_module_watering.png",
+      "category": "module",
+      "link": "./leaf_hoshino_item.html?id=drone_module_watering",
+      "tags": [
+        "hoshino_drone_module_watering",
+        "creatable",
+        "无人机"
+      ]
+    },
+    {
+      "name": "极限增压模块",
+      "imageUrl": "../image/hoshino_leaf/hoshino_drone_module_overclock.png",
+      "category": "module",
+      "link": "./leaf_hoshino_item.html?id=drone_module_overclock",
+      "tags": [
+        "hoshino_drone_module_overclock",
+        "creatable",
+        "无人机"
+      ]
+    },
+    {
+      "name": "货物配送模块",
+      "imageUrl": "../image/hoshino_leaf/hoshino_drone_module_delivery.png",
+      "category": "module",
+      "link": "./leaf_hoshino_item.html?id=drone_module_delivery",
+      "tags": [
+        "hoshino_drone_module_delivery",
+        "creatable",
+        "无人机"
+      ]
+    },
+    {
+      "name": "制导模块",
+      "imageUrl": "../image/hoshino_leaf/hoshino_drone_module_guidance.png",
+      "category": "module",
+      "link": "./leaf_hoshino_item.html?id=drone_module_guidance",
+      "tags": [
+        "hoshino_drone_module_guidance",
+        "creatable",
+        "无人机"
+      ]
+    },
+    {
+      "name": "自动采集模块",
+      "imageUrl": "../image/hoshino_leaf/hoshino_drone_module_gathering.png",
+      "category": "module",
+      "link": "./leaf_hoshino_item.html?id=drone_module_gathering",
+      "tags": [
+        "hoshino_drone_module_gathering",
+        "creatable",
+        "无人机"
+      ]
+    },
+    {
+      "name": "委托接收模块",
+      "imageUrl": "../image/hoshino_leaf/hoshino_drone_module_commissions.png",
+      "category": "module",
+      "link": "./leaf_hoshino_item.html?id=drone_module_commissions",
+      "tags": [
+        "hoshino_drone_module_commissions",
+        "creatable",
+        "无人机"
+      ]
+    },
+    {
+      "name": "干草手雷",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_grass_grenade.png",
+      "category": "weapon",
+      "link": "./leaf_hoshino_item.html?id=item_grass_grenade",
+      "tags": [
+        "hoshino_item_grass_grenade",
+        "creatable"
+      ]
+    },
+    {
+      "name": "纳米黑死神",
+      "imageUrl": "../image/hoshino_leaf/hoshino_weapon_nanotech_black_reaper.png",
+      "category": "weapon",
+      "link": "./leaf_hoshino_item.html?id=weapon_nanotech_black_reaper",
+      "tags": [
+        "hoshino_weapon_nanotech_black_reaper",
+        "creatable",
+        "彩蛋"
+      ]
+    },
+    {
+      "name": "时光震荡",
+      "imageUrl": "../image/hoshino_leaf/hoshino_weapon_pepe_hammer.png",
+      "category": "weapon",
+      "link": "./leaf_hoshino_item.html?id=weapon_pepe_hammer",
+      "tags": [
+        "hoshino_weapon_pepe_hammer",
+        "creatable",
+        "锤子",
+        "工具",
+        "tools"
+      ]
+    },
+    {
+      "name": "炸虾星野",
+      "imageUrl": "../image/hoshino_leaf/hoshino_weapon_fried_shrimp.png",
+      "category": "weapon",
+      "link": "./leaf_hoshino_item.html?id=weapon_fried_shrimp",
+      "tags": [
+        "hoshino_weapon_fried_shrimp",
+        "creatable",
+        "彩蛋",
+        "料理"
+      ]
+    },
+    {
+      "name": "湫之赠",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_qiu_gift.png",
+      "category": "other",
+      "link": "./leaf_hoshino_item.html?id=item_qiu_gift",
+      "tags": [
+        "hoshino_item_qiu_gift",
+        "creatable",
+        "彩蛋"
+      ]
+    },
+    {
+      "name": "卡比帽子",
+      "imageUrl": "../image/hoshino_leaf/hoshino_eq_kirby_hat.png",
+      "category": "hat",
+      "link": "./leaf_hoshino_item.html?id=eq_kirby_hat",
+      "tags": [
+        "hoshino_eq_kirby_hat",
+        "creatable",
+        "柚子",
+        "联动"
+      ]
+    },
+    {
+      "name": "斩灵唐刀",
+      "imageUrl": "../image/hoshino_leaf/hoshino_weapon_soul_cleaving_tang_saber.png",
+      "category": "weapon",
+      "link": "./leaf_hoshino_item.html?id=weapon_soul_cleaving_tang_saber",
+      "tags": [
+        "hoshino_weapon_soul_cleaving_tang_saber",
+        "uncreatable",
+        "彩蛋",
+        "彩蛋任务"
+      ]
+    },
+    {
+      "name": "奈因",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_accessory_remnants.png",
+      "category": "other",
+      "link": "./leaf_hoshino_item.html?id=item_accessory_remnants",
+      "tags": [
+        "hoshino_item_accessory_remnants",
+        "uncreatable",
+        "彩蛋",
+        "材料"
+      ]
+    },
+    {
+      "name": "九",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_nine.png",
+      "category": "other",
+      "link": "./leaf_hoshino_item.html?id=item_nine",
+      "tags": [
+        "hoshino_item_nine",
+        "uncreatable",
+        "彩蛋",
+        "材料"
+      ]
+    },
+    {
+      "name": "Artifact · 都",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_artifact_du.png",
+      "category": "tools",
+      "link": "./leaf_hoshino_item.html?id=item_artifact_du",
+      "tags": [
+        "hoshino_item_artifact_du",
+        "uncreatable",
+        "彩蛋",
+        "彩蛋任务"
+      ]
+    },
+    {
+      "name": "天",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_sky.png",
+      "category": "other",
+      "link": "./leaf_hoshino_item.html?id=item_sky",
+      "tags": [
+        "hoshino_item_sky",
+        "uncreatable",
+        "彩蛋",
+        "材料"
+      ]
+    },
+    {
+      "name": "Artifact · 天",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_artifact_sky.png",
+      "category": "tools",
+      "link": "./leaf_hoshino_item.html?id=item_artifact_sky",
+      "tags": [
+        "hoshino_item_artifact_sky",
+        "uncreatable",
+        "彩蛋",
+        "彩蛋任务"
+      ]
+    },
+    {
+      "name": "春",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_spring.png",
+      "category": "other",
+      "link": "./leaf_hoshino_item.html?id=item_spring",
+      "tags": [
+        "hoshino_item_spring",
+        "uncreatable",
+        "彩蛋",
+        "材料"
+      ]
+    },
+    {
+      "name": "Artifact · 春风",
+      "imageUrl": "../image/hoshino_leaf/hoshino_equipment_artifact_spring_wind.png",
+      "category": "accessory",
+      "link": "./leaf_hoshino_item.html?id=equipment_artifact_spring_wind",
+      "tags": [
+        "hoshino_equipment_artifact_spring_wind",
+        "uncreatable",
+        "彩蛋",
+        "彩蛋任务"
+      ]
+    },
+    {
+      "name": "雪",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_snow.png",
+      "category": "other",
+      "link": "./leaf_hoshino_item.html?id=item_snow",
+      "tags": [
+        "hoshino_item_snow",
+        "uncreatable",
+        "彩蛋",
+        "材料"
+      ]
+    },
+    {
+      "name": "Artifact · 希亚",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_artifact_hia.png",
+      "category": "tools",
+      "link": "./leaf_hoshino_item.html?id=item_artifact_hia",
+      "tags": [
+        "hoshino_item_artifact_hia",
+        "uncreatable",
+        "彩蛋",
+        "彩蛋任务"
+      ]
+    }
+  ]
+}

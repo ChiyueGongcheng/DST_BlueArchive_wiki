@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>委托清单 | 小鸟游星野（葉）</title>
+    <link rel="icon" type="image/png" href="../image/main_logo.png">
+    <link rel="stylesheet" href="../css/wiki-icons.css">
+    <link rel="stylesheet" href="../css/character.css">
+    <link rel="stylesheet" href="../css/utils.css">
+    <link rel="stylesheet" href="../css/ba-theme.css">
+    <link rel="stylesheet" href="./leaf_hoshino_data/leaf.css">
+    <link rel="stylesheet" href="../css/settings.css">
+    <script src="../wiki-settings.js"></script>
+    <script type="module" src="../css/ba/ba-effects-upstream.js"></script>
+</head>
+<body class="ba-theme wiki-article" data-ba-effects="3">
+    <aside class="sidebar">
+        <div class="sidebar-header"><i class="fas fa-book-open"></i><h2>知识库导航</h2></div>
+        <nav class="menu" aria-label="知识库导航">
+            <div class="menu-category">
+                <a href="./leaf_hoshino.html" class="menu-item"><i class="fas fa-user"></i><span>人物<span class="lh-long">详情</span></span></a>
+                <div class="submenu">
+                    <a href="./leaf_hoshino.html#data"><div class="submenu-item">面板数据</div></a>
+                    <a href="./leaf_hoshino.html#ability"><div class="submenu-item">角色被动</div></a>
+                    <a href="./leaf_hoshino.html#info"><div class="submenu-item">信息</div></a>
+                    <a href="./leaf_hoshino.html#skill"><div class="submenu-item">角色技能</div></a>
+                    <a href="./leaf_hoshino.html#item"><div class="submenu-item">物品总览</div></a>
+                </div>
+            </div>
+            <div class="menu-category">
+                <a href="./leaf_hoshino_item.html" class="menu-item"><i class="fas fa-briefcase"></i><span>物品<span class="lh-long">详情</span></span></a>
+            </div>
+            <div class="menu-category">
+                <a href="./leaf_hoshino_cards.html" class="menu-item"><i class="fas fa-book"></i><span>卡牌<span class="lh-long">与套装</span></span></a>
+                <div class="submenu">
+                    <a href="./leaf_hoshino_cards.html#cards"><div class="submenu-item">卡牌图鉴</div></a>
+                    <a href="./leaf_hoshino_cards.html#pack"><div class="submenu-item">神秘核心</div></a>
+                    <a href="./leaf_hoshino_cards.html#sets"><div class="submenu-item">套装</div></a>
+                </div>
+            </div>
+            <div class="menu-category active-category">
+                <a href="./leaf_hoshino_task.html" class="menu-item" aria-current="page"><i class="fas fa-clipboard-check"></i><span>委托<span class="lh-long">清单</span></span></a>
+            </div>
+            <div class="menu-category">
+                <a href="./leaf_hoshino_shop.html" class="menu-item"><i class="fas fa-store"></i><span>商店<span class="lh-long">货架</span></span></a>
+            </div>
+            <div class="menu-category">
+                <a href="./leaf_hoshino_guide.html" class="menu-item"><i class="fas fa-mask"></i><span>玩法<span class="lh-long">指南</span></span></a>
+                <div class="submenu">
+                    <a href="./leaf_hoshino_guide.html#level"><div class="submenu-item">等级</div></a>
+                    <a href="./leaf_hoshino_guide.html#drone"><div class="submenu-item">白子的无人机</div></a>
+                    <a href="./leaf_hoshino_guide.html#fortune"><div class="submenu-item">阿罗娜每日一签</div></a>
+                    <a href="./leaf_hoshino_guide.html#drill"><div class="submenu-item">战术演习</div></a>
+                </div>
+            </div>
+            <div class="menu-category">
+                <a href="./leaf_hoshino_developer.html" class="menu-item"><i class="fas fa-coffee"></i><span>关于<span class="lh-long">作者</span></span></a>
+            </div>
+        </nav>
+    </aside>
+    <main class="main-content">
+        <div class="content-container">
+            <header class="content-header">
+                <h1>委托清单</h1>
+                <a class="guide-owner" href="./leaf_hoshino.html"><img src="../image/ba/faces/swimsuit.webp" alt="">小鸟游星野（葉）</a>
+                <a href="../index.html" id="icon-btn" aria-label="返回首页"><i class="fas fa-home"></i></a>
+            </header>
+            <div class="wiki-content" id="task">
+                <nav class="lh-jumps" aria-label="星野图鉴">
+                    <a href="./leaf_hoshino_cards.html"><img src="../image/hoshino_leaf/hoshino_item_cards_pack.png" alt="">卡牌图鉴</a>
+                    <a href="#task" aria-current="page"><img src="../image/hoshino_leaf/hoshino_building_task_board.png" alt="">委托清单</a>
+                    <a href="./leaf_hoshino_shop.html"><img src="../image/hoshino_leaf/hoshino_building_shop24.png" alt="">商店货架</a>
+                </nav>
+                <details>
+                    <summary><b>接取委托与刷新规则</b></summary>
+                    <p>在 <a href="./leaf_hoshino_item.html?id=building_millennium_tactics_delegate_terminal"><b><u>千年战术委托终端</u></b></a> 旁制作 <a href="./leaf_hoshino_item.html?id=building_task_board_pre"><b><u>阿拜多斯告示牌</u></b></a> 后，就可以在告示牌上接取委托了。<b>其他角色也可以接取委托</b>。</p>
+                    <p>每名玩家最多可以同时接取<b>5个委托</b>，每天有<b>5次刷新机会</b>。打开平板后可以查看委托的完成情况，达成要求后点击<b>提交</b>即可领取奖励。</p>
+                    <p>世界经过<b>30天</b>后可以刷出<b>特殊委托</b>，经过<b>40天</b>后可以刷出<b>彩色委托</b>。特殊委托分为提交物品和击杀生物两种，完成后有机会获得<b>镒、青辉石、遍历之迹</b>等物品。</p>
+                    <p>开启模组设置中的<b>彩蛋任务</b>后，世界经过<b>30天</b>即可刷出彩蛋委托。*领取对应物品时还需要开启<b>彩蛋物品</b>。</p>
+                    <p>*仅列出物品的委托需要<b>提交对应物品</b>。奖励中的百分比经验按<b>当前等级升到下一级所需的经验</b>计算。</p>
+                </details>
+                <section class="lh-index" data-kind="task" aria-label="委托清单">
+                    <div class="lh-grid">
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_01.webp" aria-label="查看抗打击训练的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_01.webp" alt="抗打击训练"></a>
+                            <div><small>白色委托</small><h4>抗打击训练</h4><div>受到5次攻击</div>
+                            <div class="lh-reward"><b>经验 600</b>　大理石豌豆×2</div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_02.webp" aria-label="查看肉类采购-鸡腿的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_02.webp" alt="肉类采购-鸡腿"></a>
+                            <div><small>白色委托</small><h4>肉类采购-鸡腿</h4><div>鸡腿×5</div>
+                            <div class="lh-reward"><b>经验 400</b>　150信用点</div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_03.webp" aria-label="查看宝石收集的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_03.webp" alt="宝石收集"></a>
+                            <div><small>白色委托</small><h4>宝石收集</h4><div>红宝石、蓝宝石、紫宝石各1颗</div>
+                            <div class="lh-reward"><b>经验 200</b>　800信用点</div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_04.webp" aria-label="查看想吃炸肝脏的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_04.webp" alt="想吃炸肝脏"></a>
+                            <div><small>白色委托</small><h4>想吃炸肝脏</h4><div>告密的心×1</div>
+                            <div class="lh-reward"><b>经验 15%</b>　150信用点、潮湿黏糊</div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_05.webp" aria-label="查看校舍修复的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_05.webp" alt="校舍修复"></a>
+                            <div><small>白色委托</small><h4>校舍修复</h4><div>木头×20</div>
+                            <div class="lh-reward"><b>经验 20%</b></div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_06.webp" aria-label="查看肉类采购的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_06.webp" alt="肉类采购"></a>
+                            <div><small>白色委托</small><h4>肉类采购</h4><div>肉×4</div>
+                            <div class="lh-reward"><b>经验 20%</b></div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_07.webp" aria-label="查看登月？的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_07.webp" alt="登月？"></a>
+                            <div><small>白色委托</small><h4>登月？</h4><div>到达月岛，进入启蒙状态</div>
+                            <div class="lh-reward"><b>经验 5%</b>　600信用点</div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_08.webp" aria-label="查看旅途的开始的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_08.webp" alt="旅途的开始"></a>
+                            <div><small>白色委托</small><h4>旅途的开始</h4><div>建造1台科学机器</div>
+                            <div class="lh-reward"><b>经验 300</b>　草、树枝、木头各10个</div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_09.webp" aria-label="查看嗯~有点困了呢~的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_09.webp" alt="嗯~有点困了呢~"></a>
+                            <div><small>白色委托</small><h4>嗯~有点困了呢~</h4><div>睡一觉</div>
+                            <div class="lh-reward"><b>经验 400</b></div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_10.webp" aria-label="查看日常训练的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_10.webp" alt="日常训练"></a>
+                            <div><small>白色委托</small><h4>日常训练</h4><div>攻击任意假人1次</div>
+                            <div class="lh-reward"><b>经验 15%</b></div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_11.webp" aria-label="查看生物数据收集的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_11.webp" alt="生物数据收集"></a>
+                            <div><small>白色委托</small><h4>生物数据收集</h4><div>击杀5只蜘蛛</div>
+                            <div class="lh-reward"><b>经验 15%</b>　蜘蛛卵</div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_12.webp" aria-label="查看参展机会的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_12.webp" alt="参展机会"></a>
+                            <div><small>白色委托</small><h4>参展机会</h4><div>蜘蛛丝×3、针线包×1</div>
+                            <div class="lh-reward"><b>经验 5%</b>　500信用点、月亮碎片×4</div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_13.webp" aria-label="查看抱歉，不够小的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_13.webp" alt="抱歉，不够小"></a>
+                            <div><small>白色委托</small><h4>抱歉，不够小</h4><div>钓起1条淡水鱼</div>
+                            <div class="lh-reward"><b>经验 4%</b>　44信用点、12号霰弹×4</div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_14.webp" aria-label="查看绿化建设的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_14.webp" alt="绿化建设"></a>
+                            <div><small>白色委托</small><h4>绿化建设</h4><div>草丛、小树苗各5个</div>
+                            <div class="lh-reward"><b>经验 40%</b>　150信用点</div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_15.webp" aria-label="查看米开朗星野的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_15.webp" alt="米开朗星野"></a>
+                            <div><small>白色委托</small><h4>米开朗星野</h4><div>提交1个雕塑</div>
+                            <div class="lh-reward"><b>经验 5%</b>　600信用点</div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_16.webp" aria-label="查看真的要吃吗？的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_16.webp" alt="真的要吃吗？"></a>
+                            <div><small>白色委托</small><h4>真的要吃吗？</h4><div>怪物肉×10</div>
+                            <div class="lh-reward"><b>经验 20%</b>　200信用点</div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_17.webp" aria-label="查看机械材料回收的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_17.webp" alt="机械材料回收"></a>
+                            <div><small>白色委托</small><h4>机械材料回收</h4><div>齿轮×2、废料×3</div>
+                            <div class="lh-reward"><b>经验 20%</b>　200信用点</div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_18.webp" aria-label="查看不要虫子！vol1的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_18.webp" alt="不要虫子！vol1"></a>
+                            <div><small>白色委托</small><h4>不要虫子！vol1</h4><div>消灭30只蜘蛛</div>
+                            <div class="lh-reward"><b>经验 400</b>　200信用点</div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_19.webp" aria-label="查看大扫除！的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_19.webp" alt="大扫除！"></a>
+                            <div><small>白色委托</small><h4>大扫除！</h4><div>清洁扫把、铲子各2把</div>
+                            <div class="lh-reward"><b>经验 40%</b></div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_20.webp" aria-label="查看空军了啦的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_20.webp" alt="空军了啦"></a>
+                            <div><small>白色委托</small><h4>空军了啦</h4><div>钓竿×2</div>
+                            <div class="lh-reward"><b>经验 5%</b>　盐晶×5、随机4种鱼</div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_21.webp" aria-label="查看生物数据调查的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_21.webp" alt="生物数据调查"></a>
+                            <div><small>白色委托</small><h4>生物数据调查</h4><div>击杀50个生物</div>
+                            <div class="lh-reward"><b>经验 50%</b>　神秘核心</div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_22.webp" aria-label="查看水果占领高地！的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_22.webp" alt="水果占领高地！"></a>
+                            <div><small>白色委托</small><h4>水果占领高地！</h4><div>浆果×10</div>
+                            <div class="lh-reward"><b>经验 5%</b>　350信用点</div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_23.webp" aria-label="查看打击石器的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_23.webp" alt="打击石器"></a>
+                            <div><small>白色委托</small><h4>打击石器</h4><div>长矛、燧石各2个</div>
+                            <div class="lh-reward"><b>经验 25%</b></div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_24.webp" aria-label="查看启航？的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_24.webp" alt="启航？"></a>
+                            <div><small>白色委托</small><h4>启航？</h4><div>浮木桨、草筏套装各1个</div>
+                            <div class="lh-reward"><b>经验 5%</b>　600信用点</div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_25.webp" aria-label="查看大小姐的象征的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_25.webp" alt="大小姐的象征"></a>
+                            <div><small>白色委托</small><h4>大小姐的象征</h4><div>羽毛笔×2</div>
+                            <div class="lh-reward"><b>经验 5%</b>　600信用点</div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_26.webp" aria-label="查看狩猎计划的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_26.webp" alt="狩猎计划"></a>
+                            <div><small>白色委托</small><h4>狩猎计划</h4><div>捕鸟陷阱×3、陷阱×1</div>
+                            <div class="lh-reward"><b>经验 5%</b>　肉×8、邪天翁羽毛×24</div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_27.webp" aria-label="查看雇佣打手？的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_27.webp" alt="雇佣打手？"></a>
+                            <div><small>白色委托</small><h4>雇佣打手？</h4><div>蜘蛛丝×10、猪皮×5</div>
+                            <div class="lh-reward"><b>经验 25%</b>　橙宝石</div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_28.webp" aria-label="查看蔬菜采购的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_28.webp" alt="蔬菜采购"></a>
+                            <div><small>白色委托</small><h4>蔬菜采购</h4><div>蔬菜×15</div>
+                            <div class="lh-reward"><b>经验 25%</b>　200信用点</div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_29.webp" aria-label="查看水果采购的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_29.webp" alt="水果采购"></a>
+                            <div><small>白色委托</small><h4>水果采购</h4><div>水果×15</div>
+                            <div class="lh-reward"><b>经验 25%</b>　200信用点</div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_30.webp" aria-label="查看野味采购的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_30.webp" alt="野味采购"></a>
+                            <div><small>白色委托</small><h4>野味采购</h4><div>蘑菇×15</div>
+                            <div class="lh-reward"><b>经验 25%</b>　200信用点</div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_31.webp" aria-label="查看不会爆炸吧？的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_31.webp" alt="不会爆炸吧？"></a>
+                            <div><small>白色委托</small><h4>不会爆炸吧？</h4><div>硝石×10</div>
+                            <div class="lh-reward"><b>经验 25%</b>　200信用点</div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_32.webp" aria-label="查看探险小虎队的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_32.webp" alt="探险小虎队"></a>
+                            <div><small>白色委托</small><h4>探险小虎队</h4><div>提灯×2</div>
+                            <div class="lh-reward"><b>经验 5%</b>　200信用点</div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_33.webp" aria-label="查看佩洛洛大人大破！的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_33.webp" alt="佩洛洛大人大破！"></a>
+                            <div><small>白色委托</small><h4>佩洛洛大人大破！</h4><div>针线包×1</div>
+                            <div class="lh-reward"><b>经验 500</b>　200信用点</div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_34.webp" aria-label="查看一次性窗户加固的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_34.webp" alt="一次性窗户加固"></a>
+                            <div><small>白色委托</small><h4>一次性窗户加固</h4><div>船补丁×5</div>
+                            <div class="lh-reward"><b>经验 15%</b>　150信用点、沙之石×3</div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_35.webp" aria-label="查看大理石摆件的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_35.webp" alt="大理石摆件"></a>
+                            <div><small>白色委托</small><h4>大理石摆件</h4><div>大理石豌豆×3</div>
+                            <div class="lh-reward"><b>经验 5%</b>　600信用点</div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_36.webp" aria-label="查看舒缓茶的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_36.webp" alt="舒缓茶"></a>
+                            <div><small>白色委托</small><h4>舒缓茶</h4><div>必忘我×10</div>
+                            <div class="lh-reward"><b>经验 5%</b>　1000信用点</div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_37.webp" aria-label="查看死亡沙漠的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_37.webp" alt="死亡沙漠"></a>
+                            <div><small>白色委托</small><h4>死亡沙漠</h4><div>仙人掌肉×10</div>
+                            <div class="lh-reward"><b>经验 30%</b></div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_38.webp" aria-label="查看过度包装的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_38.webp" alt="过度包装"></a>
+                            <div><small>白色委托</small><h4>过度包装</h4><div>草墙×20</div>
+                            <div class="lh-reward"><b>经验 25%</b>　12号霰弹×4</div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_39.webp" aria-label="查看啊紫一。。。。的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_39.webp" alt="啊紫一。。。。"></a>
+                            <div><small>白色委托</small><h4>啊紫一。。。。</h4><div>草帽×2</div>
+                            <div class="lh-reward"><b>经验 45%</b></div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_40.webp" aria-label="查看必要的伪装的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_40.webp" alt="必要的伪装"></a>
+                            <div><small>白色委托</small><h4>必要的伪装</h4><div>高礼帽、灌木丛帽、养蜂帽各1顶</div>
+                            <div class="lh-reward"><b>经验 5%</b>　神秘核心、12号霰弹×5</div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_41.webp" aria-label="查看土烟花的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_41.webp" alt="土烟花"></a>
+                            <div><small>白色委托</small><h4>土烟花</h4><div>信号弹×5</div>
+                            <div class="lh-reward"><b>经验 5%</b>　600信用点</div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_42.webp" aria-label="查看守夜人的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_42.webp" alt="守夜人"></a>
+                            <div><small>白色委托</small><h4>守夜人</h4><div>夜晚击杀5个生物</div>
+                            <div class="lh-reward"><b>经验 30%</b></div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_43.webp" aria-label="查看路标翻新的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_43.webp" alt="路标翻新"></a>
+                            <div><small>白色委托</small><h4>路标翻新</h4><div>小木牌×5</div>
+                            <div class="lh-reward"><b>经验 20%</b>　废料×3</div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_44.webp" aria-label="查看野营准备的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_44.webp" alt="野营准备"></a>
+                            <div><small>白色委托</small><h4>野营准备</h4><div>毛皮铺盖×4</div>
+                            <div class="lh-reward"><b>经验 5%</b>　1000信用点</div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_45.webp" aria-label="查看Mushroom！的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_45.webp" alt="Mushroom！"></a>
+                            <div><small>白色委托</small><h4>Mushroom！</h4><div>红蘑菇×4</div>
+                            <div class="lh-reward"><b>经验 5%</b>　300信用点、蘑菇蛋糕</div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_46.webp" aria-label="查看强敌！的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_46.webp" alt="强敌！"></a>
+                            <div><small>白色委托</small><h4>强敌！</h4><div>对蝴蝶使用战术镇压</div>
+                            <div class="lh-reward"><b>经验 15%</b>　蝴蝶松饼×2</div></div>
+                        </article>
+                        <article data-grade="白色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/white_47.webp" aria-label="查看起来，不许睡的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/white_47.webp" alt="起来，不许睡"></a>
+                            <div><small>白色委托</small><h4>起来，不许睡</h4><div>夜晚给鸟笼里的鸟喂肉10次</div>
+                            <div class="lh-reward"><b>经验 5%</b>　随机羽毛、12号霰弹×3</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_01.webp" aria-label="查看我全都要！的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_01.webp" alt="我全都要！"></a>
+                            <div><small>蓝色委托</small><h4>我全都要！</h4><div>吃4种不同的食物</div>
+                            <div class="lh-reward"><b>经验 25%</b>　200信用点</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_02.webp" aria-label="查看我要硬硬的！的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_02.webp" alt="我要硬硬的！"></a>
+                            <div><small>蓝色委托</small><h4>我要硬硬的！</h4><div>铥矿×8</div>
+                            <div class="lh-reward"><b>经验 25%</b>　铥矿皇冠、铥矿甲</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_03.webp" aria-label="查看便利宅急送的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_03.webp" alt="便利宅急送"></a>
+                            <div><small>蓝色委托</small><h4>便利宅急送</h4><div>柴关拉面×4</div>
+                            <div class="lh-reward"><b>经验 25%</b>　铥矿×4</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_04.webp" aria-label="查看恍惚的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_04.webp" alt="恍惚"></a>
+                            <div><small>蓝色委托</small><h4>恍惚</h4><div>三维均不超过50点时睡觉</div>
+                            <div class="lh-reward"><b>经验 800</b>　曼德拉草浓缩液、舒缓茶</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_05.webp" aria-label="查看哇！金色传说！的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_05.webp" alt="哇！金色传说！"></a>
+                            <div><small>蓝色委托</small><h4>哇！金色传说！</h4><div>选择1张金色卡牌</div>
+                            <div class="lh-reward"><b>经验 5%</b>　神秘核心</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_06.webp" aria-label="查看追踪脚印的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_06.webp" alt="追踪脚印"></a>
+                            <div><small>蓝色委托</small><h4>追踪脚印</h4><div>追踪脚印直到发现猎物</div>
+                            <div class="lh-reward"><b>经验 600</b>　玻璃刀</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_07.webp" aria-label="查看史莱姆猎人的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_07.webp" alt="史莱姆猎人"></a>
+                            <div><small>蓝色委托</small><h4>史莱姆猎人</h4><div>击杀5只恶液</div>
+                            <div class="lh-reward"><b>经验 30%</b>　镒</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_08.webp" aria-label="查看光！的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_08.webp" alt="光！"></a>
+                            <div><small>蓝色委托</small><h4>光！</h4><div>荧光果×2、绳子×2、树枝×3</div>
+                            <div class="lh-reward"><b>经验 25%</b>　提灯</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_09.webp" aria-label="查看空间学研究的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_09.webp" alt="空间学研究"></a>
+                            <div><small>蓝色委托</small><h4>空间学研究</h4><div>捆绑包装×1</div>
+                            <div class="lh-reward"><b>经验 5%</b>　400信用点、超级打包盒-千年改</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_10.webp" aria-label="查看萤火之森的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_10.webp" alt="萤火之森"></a>
+                            <div><small>蓝色委托</small><h4>萤火之森</h4><div>萤火虫×6</div>
+                            <div class="lh-reward"><b>经验 5%</b>　700信用点、发光器</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_11.webp" aria-label="查看春种一粒粟的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_11.webp" alt="春种一粒粟"></a>
+                            <div><small>蓝色委托</small><h4>春种一粒粟</h4><div>种下1粒种子</div>
+                            <div class="lh-reward"><b>经验 20%</b>　堆肥×5</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_12.webp" aria-label="查看秋收万颗子的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_12.webp" alt="秋收万颗子"></a>
+                            <div><small>蓝色委托</small><h4>秋收万颗子</h4><div>收获1次作物</div>
+                            <div class="lh-reward"><b>经验 500</b>　火龙果种子</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_13.webp" aria-label="查看美食的探寻的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_13.webp" alt="美食的探寻"></a>
+                            <div><small>蓝色委托</small><h4>美食的探寻</h4><div>击杀独眼巨鹿或变异独眼巨鹿</div>
+                            <div class="lh-reward"><b>经验 30%</b>　400信用点</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_14.webp" aria-label="查看鱼，好大的鱼！的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_14.webp" alt="鱼，好大的鱼！"></a>
+                            <div><small>蓝色委托</small><h4>鱼，好大的鱼！</h4><div>钓起1条海鱼</div>
+                            <div class="lh-reward"><b>经验 30%</b>　白子的无人机</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_15.webp" aria-label="查看好看的项链的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_15.webp" alt="好看的项链"></a>
+                            <div><small>蓝色委托</small><h4>好看的项链</h4><div>魔光护符、懒人护符各1个</div>
+                            <div class="lh-reward"><b>经验 5%</b>　1200信用点</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_16.webp" aria-label="查看冰之勇者的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_16.webp" alt="冰之勇者"></a>
+                            <div><small>蓝色委托</small><h4>冰之勇者</h4><div>冰×9</div>
+                            <div class="lh-reward"><b>经验 9%</b>　99信用点、冰魔杖</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_17.webp" aria-label="查看做好冒险准备的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_17.webp" alt="做好冒险准备"></a>
+                            <div><small>蓝色委托</small><h4>做好冒险准备</h4><div>魔光护符、步行手杖各1个，火龙果派×3</div>
+                            <div class="lh-reward"><b>经验 40%</b>　能量饮料×4、藏宝图</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_18.webp" aria-label="查看不要虫子！vol2的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_18.webp" alt="不要虫子！vol2"></a>
+                            <div><small>蓝色委托</small><h4>不要虫子！vol2</h4><div>消灭35只蜘蛛</div>
+                            <div class="lh-reward"><b>经验 40%</b>　蜘蛛卵</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_19.webp" aria-label="查看救救佩洛洛大人！的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_19.webp" alt="救救佩洛洛大人！"></a>
+                            <div><small>蓝色委托</small><h4>救救佩洛洛大人！</h4><div>电子元件×5、齿轮×10</div>
+                            <div class="lh-reward"><b>经验 5%</b>　600信用点、神秘核心</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_20.webp" aria-label="查看利息危机！的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_20.webp" alt="利息危机！"></a>
+                            <div><small>蓝色委托</small><h4>利息危机！</h4><div>提交1000信用点</div>
+                            <div class="lh-reward"><b>经验 5%</b>　神秘核心、镒</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_21.webp" aria-label="查看大雪的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_21.webp" alt="大雪"></a>
+                            <div><small>蓝色委托</small><h4>大雪</h4><div>漂亮花伞×1</div>
+                            <div class="lh-reward"><b>经验 40%</b></div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_22.webp" aria-label="查看打颤开会的众人的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_22.webp" alt="打颤开会的众人"></a>
+                            <div><small>蓝色委托</small><h4>打颤开会的众人</h4><div>暖石×1、寒冬帽×2</div>
+                            <div class="lh-reward"><b>经验 40%</b></div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_23.webp" aria-label="查看贵金属的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_23.webp" alt="贵金属"></a>
+                            <div><small>蓝色委托</small><h4>贵金属</h4><div>金块×20、铥矿×5</div>
+                            <div class="lh-reward"><b>经验 25%</b>　1500信用点</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_24.webp" aria-label="查看宝石佩洛洛！的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_24.webp" alt="宝石佩洛洛！"></a>
+                            <div><small>蓝色委托</small><h4>宝石佩洛洛！</h4><div>橙宝石、绿宝石、黄宝石各1颗</div>
+                            <div class="lh-reward"><b>经验 35%</b>　500信用点、12号霰弹×10、神名文字碎片、神秘核心</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_25.webp" aria-label="查看神社护身符的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_25.webp" alt="神社护身符"></a>
+                            <div><small>蓝色委托</small><h4>神社护身符</h4><div>重生护符×6</div>
+                            <div class="lh-reward"><b>经验 5%</b>　神名文字碎片×2、神秘核心</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_26.webp" aria-label="查看庆典准备的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_26.webp" alt="庆典准备"></a>
+                            <div><small>蓝色委托</small><h4>庆典准备</h4><div>西瓜帽×1、水球×3</div>
+                            <div class="lh-reward"><b>经验 5%</b>　藏宝图</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_27.webp" aria-label="查看土法占星的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_27.webp" alt="土法占星"></a>
+                            <div><small>蓝色委托</small><h4>土法占星</h4><div>星象探测仪、地图卷轴、铥矿徽章各1个</div>
+                            <div class="lh-reward"><b>经验 30%</b>　唤星者魔杖</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_28.webp" aria-label="查看土法占星的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_28.webp" alt="土法占星"></a>
+                            <div><small>蓝色委托</small><h4>土法占星</h4><div>黄金斧头、黄金鹤嘴锄、黄金铲子各1把</div>
+                            <div class="lh-reward"><b>经验 40%</b></div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_29.webp" aria-label="查看传说中的登山杖的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_29.webp" alt="传说中的登山杖"></a>
+                            <div><small>蓝色委托</small><h4>传说中的登山杖</h4><div>步行手杖×1</div>
+                            <div class="lh-reward"><b>经验 5%</b>　神秘核心</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_30.webp" aria-label="查看紧急补救措施的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_30.webp" alt="紧急补救措施"></a>
+                            <div><small>蓝色委托</small><h4>紧急补救措施</h4><div>针线包×2、齿轮×4、自动修理机×2</div>
+                            <div class="lh-reward"><b>经验 5%</b>　玻璃刀、神秘核心</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_31.webp" aria-label="查看负重训练的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_31.webp" alt="负重训练"></a>
+                            <div><small>蓝色委托</small><h4>负重训练</h4><div>大理石甲×2</div>
+                            <div class="lh-reward"><b>经验 40%</b></div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_32.webp" aria-label="查看少女成长的烦恼的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_32.webp" alt="少女成长的烦恼"></a>
+                            <div><small>蓝色委托</small><h4>少女成长的烦恼</h4><div>喝5瓶带电的羊奶</div>
+                            <div class="lh-reward"><b>经验 5%</b>　300信用点、神秘核心</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_33.webp" aria-label="查看兄弟，你好香的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_33.webp" alt="兄弟，你好香"></a>
+                            <div><small>蓝色委托</small><h4>兄弟，你好香</h4><div>在兔人、猪人、皮弗娄牛周围12单位距离内烤肉</div>
+                            <div class="lh-reward"><b>经验 25%</b>　铥矿×4</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_34.webp" aria-label="查看会动的树！的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_34.webp" alt="会动的树！"></a>
+                            <div><small>蓝色委托</small><h4>会动的树！</h4><div>装备斧头击杀1只树精守卫</div>
+                            <div class="lh-reward"><b>经验 5%</b>　400信用点、树精守卫雕像</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_35.webp" aria-label="查看黑色的床？的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_35.webp" alt="黑色的床？"></a>
+                            <div><small>蓝色委托</small><h4>黑色的床？</h4><div>被恶液吞下后脱身1次</div>
+                            <div class="lh-reward"><b>经验 25%</b>　恶液储存箱套装</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_36.webp" aria-label="查看大叔的画的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_36.webp" alt="大叔的画"></a>
+                            <div><small>蓝色委托</small><h4>大叔的画</h4><div>制作画框，用羽毛笔画1幅画</div>
+                            <div class="lh-reward"><b>经验 30%</b>　随机宝石</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_37.webp" aria-label="查看安眠的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_37.webp" alt="安眠"></a>
+                            <div><small>蓝色委托</small><h4>安眠</h4><div>穿着寒冬帽和松软背心睡觉</div>
+                            <div class="lh-reward"><b>经验 30%</b>　在猪王附近生成熊獾</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_38.webp" aria-label="查看完美的下午茶的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_38.webp" alt="完美的下午茶"></a>
+                            <div><small>蓝色委托</small><h4>完美的下午茶</h4><div>黄昏时吃舒缓茶和蝴蝶松饼</div>
+                            <div class="lh-reward"><b>经验 40%</b></div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_39.webp" aria-label="查看这算不算SRT的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_39.webp" alt="这算不算SRT"></a>
+                            <div><small>蓝色委托</small><h4>这算不算SRT</h4><div>同时雇佣4只兔人</div>
+                            <div class="lh-reward"><b>经验 35%</b>　兔耳罩</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_40.webp" aria-label="查看守护后辈的决心的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_40.webp" alt="守护后辈的决心"></a>
+                            <div><small>蓝色委托</small><h4>守护后辈的决心</h4><div>生命值低于20%时击杀传奇生物</div>
+                            <div class="lh-reward"><b>经验 5%</b>　300信用点、神秘核心</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_41.webp" aria-label="查看享受夏日的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_41.webp" alt="享受夏日"></a>
+                            <div><small>蓝色委托</small><h4>享受夏日</h4><div>泳装形态下用水球命中玩家3次</div>
+                            <div class="lh-reward"><b>经验 30%</b>　能量饮料×3</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_42.webp" aria-label="查看这能打总力战吗？的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_42.webp" alt="这能打总力战吗？"></a>
+                            <div><small>蓝色委托</small><h4>这能打总力战吗？</h4><div>手持工具击杀传奇生物</div>
+                            <div class="lh-reward"><b>经验 20%</b>　所用的工具</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_43.webp" aria-label="查看这下更像大叔了的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_43.webp" alt="这下更像大叔了"></a>
+                            <div><small>蓝色委托</small><h4>这下更像大叔了</h4><div>胡须×10</div>
+                            <div class="lh-reward"><b>经验 25%</b>　12号霰弹×10</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_44.webp" aria-label="查看传奇肘击王的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_44.webp" alt="传奇肘击王"></a>
+                            <div><small>蓝色委托</small><h4>传奇肘击王</h4><div>传奇生物死亡时，距离它最近且手中没有武器</div>
+                            <div class="lh-reward"><b>经验 5%</b>　200信用点、镒</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_45.webp" aria-label="查看师傅别刮了的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_45.webp" alt="师傅别刮了"></a>
+                            <div><small>蓝色委托</small><h4>师傅别刮了</h4><div>用长矛或战斗长矛击杀3株致命亮茄</div>
+                            <div class="lh-reward"><b>经验 20%</b>　纯粹辉煌×5</div></div>
+                        </article>
+                        <article data-grade="蓝色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/blue_46.webp" aria-label="查看刷新！刷新！刷的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/blue_46.webp" alt="刷新！刷新！刷"></a>
+                            <div><small>蓝色委托</small><h4>刷新！刷新！刷</h4><div>刷新卡牌10次</div>
+                            <div class="lh-reward"><b>经验 10%</b>　卡牌刷新次数×15</div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_01.webp" aria-label="查看眼看喜的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_01.webp" alt="眼看喜"></a>
+                            <div><small>金色委托</small><h4>眼看喜</h4><div>在商店购买5次物品</div>
+                            <div class="lh-reward"><b>经验 5%</b>　1200信用点</div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_02.webp" aria-label="查看精挑细选的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_02.webp" alt="精挑细选"></a>
+                            <div><small>金色委托</small><h4>精挑细选</h4><div>刷新10次商店</div>
+                            <div class="lh-reward"><b>经验 5%</b>　1500信用点</div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_03.webp" aria-label="查看特殊食材收集的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_03.webp" alt="特殊食材收集"></a>
+                            <div><small>金色委托</small><h4>特殊食材收集</h4><div>猪皮、啜食者皮、熊皮各1个</div>
+                            <div class="lh-reward"><b>经验 40%</b>　500信用点、纯粹恐惧×5</div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_04.webp" aria-label="查看清扫周围垃圾的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_04.webp" alt="清扫周围垃圾"></a>
+                            <div><small>金色委托</small><h4>清扫周围垃圾</h4><div>击杀委托召唤的坎普斯</div>
+                            <div class="lh-reward"><b>经验 80%</b></div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_05.webp" aria-label="查看珊瑚礁？的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_05.webp" alt="珊瑚礁？"></a>
+                            <div><small>金色委托</small><h4>珊瑚礁？</h4><div>击杀帝王蟹</div>
+                            <div class="lh-reward"><b>经验 30%</b>　500信用点、能量饮料×5、藏宝图、神名文字碎片</div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_06.webp" aria-label="查看阿紫一哟！的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_06.webp" alt="阿紫一哟！"></a>
+                            <div><small>金色委托</small><h4>阿紫一哟！</h4><div>体温超过60℃</div>
+                            <div class="lh-reward"><b>经验 5%</b>　700信用点、寒冰护符</div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_07.webp" aria-label="查看这不是白子！的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_07.webp" alt="这不是白子！"></a>
+                            <div><small>金色委托</small><h4>这不是白子！</h4><div>击杀委托召唤的附身座狼</div>
+                            <div class="lh-reward"><b>经验 30%</b>　700信用点、镒</div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_08.webp" aria-label="查看排序分析的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_08.webp" alt="排序分析"></a>
+                            <div><small>金色委托</small><h4>排序分析</h4><div>依次用4把攻击力递增的武器攻击假人</div>
+                            <div class="lh-reward"><b>经验 80%</b></div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_09.webp" aria-label="查看？？？的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_09.webp" alt="？？？"></a>
+                            <div><small>金色委托</small><h4>？？？</h4><div>接取后即可提交。提交后饱食度和理智值清零，接下来10分钟内每秒失去3点生命值</div>
+                            <div class="lh-reward"><b>经验 5%</b>　1000信用点、神名文字碎片</div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_10.webp" aria-label="查看传送门的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_10.webp" alt="传送门"></a>
+                            <div><small>金色委托</small><h4>传送门</h4><div>跳虫洞2次</div>
+                            <div class="lh-reward"><b>经验 10%</b>　500信用点、12号霰弹×10</div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_11.webp" aria-label="查看阿拜多斯危机？！的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_11.webp" alt="阿拜多斯危机？！"></a>
+                            <div><small>金色委托</small><h4>阿拜多斯危机？！</h4><div>世界经过40天后，持有的信用点少于100</div>
+                            <div class="lh-reward"><b>经验 5%</b>　1000信用点、白子的无人机</div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_12.webp" aria-label="查看机械双子的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_12.webp" alt="机械双子"></a>
+                            <div><small>金色委托</small><h4>机械双子</h4><div>击杀双子魔眼</div>
+                            <div class="lh-reward"><b>经验 30%</b>　600信用点、镒</div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_13.webp" aria-label="查看真菌共生体的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_13.webp" alt="真菌共生体"></a>
+                            <div><small>金色委托</small><h4>真菌共生体</h4><div>击杀委托召唤的悲惨的毒菌蟾蜍</div>
+                            <div class="lh-reward"><b>经验 5%</b>　800信用点、曼德拉草浓缩液、镒×2</div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_14.webp" aria-label="查看鱼翅烹熊掌的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_14.webp" alt="鱼翅烹熊掌"></a>
+                            <div><small>金色委托</small><h4>鱼翅烹熊掌</h4><div>击杀委托召唤的冰鲨和熊獾</div>
+                            <div class="lh-reward"><b>经验 5%</b>　400信用点、唤月者魔杖</div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_15.webp" aria-label="查看披甲战士的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_15.webp" alt="披甲战士"></a>
+                            <div><small>金色委托</small><h4>披甲战士</h4><div>击杀委托召唤的装甲熊獾</div>
+                            <div class="lh-reward"><b>经验 5%</b>　300信用点、青辉石</div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_16.webp" aria-label="查看羽毛收集计划的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_16.webp" alt="羽毛收集计划"></a>
+                            <div><small>金色委托</small><h4>羽毛收集计划</h4><div>麋鹿鹅羽毛、羽毛帽、黄色羽毛各1个</div>
+                            <div class="lh-reward"><b>经验 5%</b>　1500信用点、镒</div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_17.webp" aria-label="查看斩首计划的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_17.webp" alt="斩首计划"></a>
+                            <div><small>金色委托</small><h4>斩首计划</h4><div>击杀3只传奇生物</div>
+                            <div class="lh-reward"><b>经验 5%</b>　1000信用点、彩虹宝石</div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_18.webp" aria-label="查看不要虫子！vol3的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_18.webp" alt="不要虫子！vol3"></a>
+                            <div><small>金色委托</small><h4>不要虫子！vol3</h4><div>消灭28只复仇蜘蛛</div>
+                            <div class="lh-reward"><b>经验 5%</b>　窥秘权柄</div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_19.webp" aria-label="查看百夜堂流动摊！的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_19.webp" alt="百夜堂流动摊！"></a>
+                            <div><small>金色委托</small><h4>百夜堂流动摊！</h4><div>木板×40、绳子×10</div>
+                            <div class="lh-reward"><b>经验 5%</b>　500信用点、纯粹辉煌×3、窥秘权柄</div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_20.webp" aria-label="查看商周的？上周的！的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_20.webp" alt="商周的？上周的！"></a>
+                            <div><small>金色委托</small><h4>商周的？上周的！</h4><div>玩具×10</div>
+                            <div class="lh-reward"><b>经验 5%</b>　2000信用点</div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_21.webp" aria-label="查看铁路的铺设的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_21.webp" alt="铁路的铺设"></a>
+                            <div><small>金色委托</small><h4>铁路的铺设</h4><div>石砖×20、木板×20、月岩×5</div>
+                            <div class="lh-reward"><b>经验 5%</b>　1400信用点、窥秘权柄</div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_22.webp" aria-label="查看清剿计划的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_22.webp" alt="清剿计划"></a>
+                            <div><small>金色委托</small><h4>清剿计划</h4><div>击杀400个生物</div>
+                            <div class="lh-reward"><b>经验 5%</b>　青辉石</div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_23.webp" aria-label="查看曼巴！OUT！的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_23.webp" alt="曼巴！OUT！"></a>
+                            <div><small>金色委托</small><h4>曼巴！OUT！</h4><div>烂电线×10、白子的无人机×3、自动修理机×5</div>
+                            <div class="lh-reward"><b>经验 24%</b>　240信用点、以太精髓</div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_24.webp" aria-label="查看电波干扰？的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_24.webp" alt="电波干扰？"></a>
+                            <div><small>金色委托</small><h4>电波干扰？</h4><div>红色、绿色、蓝色月眼各1个</div>
+                            <div class="lh-reward"><b>经验 5%</b>　240信用点、藏宝图</div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_25.webp" aria-label="查看烟雾弹的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_25.webp" alt="烟雾弹"></a>
+                            <div><small>金色委托</small><h4>烟雾弹</h4><div>12号霰弹×10、以太精髓×1、火药×5</div>
+                            <div class="lh-reward"><b>经验 5%</b>　阿拜多斯高纯度合金、镒</div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_26.webp" aria-label="查看睡前故事的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_26.webp" alt="睡前故事"></a>
+                            <div><small>金色委托</small><h4>睡前故事</h4><div>用排箫催眠5个生物</div>
+                            <div class="lh-reward"><b>经验 40%</b>　能量饮料</div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_27.webp" aria-label="查看土法爆炸的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_27.webp" alt="土法爆炸"></a>
+                            <div><small>金色委托</small><h4>土法爆炸</h4><div>引爆20个火药</div>
+                            <div class="lh-reward"><b>经验 30%</b>　400信用点、12号霰弹×15</div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_28.webp" aria-label="查看朋友组合技！的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_28.webp" alt="朋友组合技！"></a>
+                            <div><small>金色委托</small><h4>朋友组合技！</h4><div>与兔人或猪人一起攻击传奇生物，由兔人或猪人完成最后一击</div>
+                            <div class="lh-reward"><b>经验 30%</b>　镒、铥矿皇冠×3</div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_29.webp" aria-label="查看完美表现！S！的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_29.webp" alt="完美表现！S！"></a>
+                            <div><small>金色委托</small><h4>完美表现！S！</h4><div>击杀1只传奇生物且未受到它的伤害</div>
+                            <div class="lh-reward"><b>经验 10%</b>　窥秘权柄</div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_30.webp" aria-label="查看你无敌了的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_30.webp" alt="你无敌了"></a>
+                            <div><small>金色委托</small><h4>你无敌了</h4><div>同时拥有带电攻击、攻击、防御、工作效率和持续回血效果</div>
+                            <div class="lh-reward"><b>经验 30%</b>　神秘核心</div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_31.webp" aria-label="查看试胆大会的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_31.webp" alt="试胆大会"></a>
+                            <div><small>金色委托</small><h4>试胆大会</h4><div>在鬼魂周围10单位距离内停留60秒</div>
+                            <div class="lh-reward"><b>经验 10%</b>　神秘核心、镒</div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_32.webp" aria-label="查看这就是暗影？的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_32.webp" alt="这就是暗影？"></a>
+                            <div><small>金色委托</small><h4>这就是暗影？</h4><div>击杀40个暗影阵营的生物</div>
+                            <div class="lh-reward"><b>经验 15%</b>　800信用点、暗影心房</div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_33.webp" aria-label="查看站我身后！的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_33.webp" alt="站我身后！"></a>
+                            <div><small>金色委托</small><h4>站我身后！</h4><div>为队友累计分摊600点伤害</div>
+                            <div class="lh-reward"><b>经验 15%</b>　青辉石</div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_34.webp" aria-label="查看猎杀时刻的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_34.webp" alt="猎杀时刻"></a>
+                            <div><small>金色委托</small><h4>猎杀时刻</h4><div>月圆之夜击杀20只疯猪</div>
+                            <div class="lh-reward"><b>经验 5%</b>　800信用点、窥秘权柄</div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_35.webp" aria-label="查看开核桃的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_35.webp" alt="开核桃"></a>
+                            <div><small>金色委托</small><h4>开核桃</h4><div>开采石果30次</div>
+                            <div class="lh-reward"><b>经验 25%</b>　200信用点</div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_36.webp" aria-label="查看“探寻”的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_36.webp" alt="“探寻”"></a>
+                            <div><small>金色委托</small><h4>“探寻”</h4><div>在沙漠中移动，累计触发150次地块变化</div>
+                            <div class="lh-reward"><b>经验 25%</b>　藏宝图、沙之石×3</div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_37.webp" aria-label="查看寻宝时间！的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_37.webp" alt="寻宝时间！"></a>
+                            <div><small>金色委托</small><h4>寻宝时间！</h4><div>挖开藏宝图标记的土堆1次</div>
+                            <div class="lh-reward"><b>经验 25%</b>　窥秘权柄</div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_38.webp" aria-label="查看供货商的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_38.webp" alt="供货商"></a>
+                            <div><small>金色委托</small><h4>供货商</h4><div>在商店累计回收价值10000信用点的物品</div>
+                            <div class="lh-reward"><b>经验 25%</b>　青辉石、藏宝图、卡牌刷新次数×25</div></div>
+                        </article>
+                        <article data-grade="金色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/golden_39.webp" aria-label="查看“生命收割”的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/golden_39.webp" alt="“生命收割”"></a>
+                            <div><small>金色委托</small><h4>“生命收割”</h4><div>一次恢复150点生命值</div>
+                            <div class="lh-reward"><b>经验 10%</b>　卡牌刷新次数×15</div></div>
+                        </article>
+                        <article data-grade="彩色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/colourful_01.webp" aria-label="查看赞美愚者的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/colourful_01.webp" alt="赞美愚者"></a>
+                            <div><small>彩色委托</small><h4>赞美愚者</h4><div>金块×340</div>
+                            <div class="lh-reward"><b>经验 20000</b>　青辉石、窥秘权柄</div></div>
+                        </article>
+                        <article data-grade="彩色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/colourful_02.webp" aria-label="查看斩绝恶的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/colourful_02.webp" alt="斩绝恶"></a>
+                            <div><small>彩色委托</small><h4>斩绝恶</h4><div>击杀委托召唤的3种墨荒各1只</div>
+                            <div class="lh-reward"><b>经验 20%</b>　青辉石、镒、阿拜多斯高纯度合金×3</div></div>
+                        </article>
+                        <article data-grade="彩色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/colourful_03.webp" aria-label="查看总力战的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/colourful_03.webp" alt="总力战"></a>
+                            <div><small>彩色委托</small><h4>总力战</h4><div>击杀委托召唤的BOSS</div>
+                            <div class="lh-reward"><b>经验 20%</b>　青辉石、阿拜多斯高纯度合金</div></div>
+                        </article>
+                        <article data-grade="彩色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/colourful_04.webp" aria-label="查看旅途的终点的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/colourful_04.webp" alt="旅途的终点"></a>
+                            <div><small>彩色委托</small><h4>旅途的终点</h4><div>击杀天体英雄和远古织影者，提交启迪之冠、暗影香炉各1个</div>
+                            <div class="lh-reward"><b>经验 20%</b>　以太精髓、青辉石</div></div>
+                        </article>
+                        <article data-grade="彩色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/colourful_05.webp" aria-label="查看永不败北的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/colourful_05.webp" alt="永不败北"></a>
+                            <div><small>彩色委托</small><h4>永不败北</h4><div>连续完成20个委托，中途不放弃</div>
+                            <div class="lh-reward"><b>经验 20%</b>　最高神秘、青辉石</div></div>
+                        </article>
+                        <article data-grade="彩色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/colourful_06.webp" aria-label="查看没有利息的日子的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/colourful_06.webp" alt="没有利息的日子"></a>
+                            <div><small>彩色委托</small><h4>没有利息的日子</h4><div>持有30000信用点</div>
+                            <div class="lh-reward"><b>经验 20%</b>　窥秘权柄、青辉石、以太精髓</div></div>
+                        </article>
+                        <article data-grade="彩色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/colourful_07.webp" aria-label="查看重逢之日的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/colourful_07.webp" alt="重逢之日"></a>
+                            <div><small>彩色委托</small><h4>重逢之日</h4><div>使用急援传送到队友身边</div>
+                            <div class="lh-reward"><b>经验 20%</b>　青辉石</div></div>
+                        </article>
+                        <article data-grade="彩色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/colourful_08.webp" aria-label="查看不要虫子！vol4的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/colourful_08.webp" alt="不要虫子！vol4"></a>
+                            <div><small>彩色委托</small><h4>不要虫子！vol4</h4><div>击杀25只委托召唤的蜘蛛</div>
+                            <div class="lh-reward"><b>经验 60%</b>　青辉石</div></div>
+                        </article>
+                        <article data-grade="彩色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/colourful_09.webp" aria-label="查看沙尘暴的走向的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/colourful_09.webp" alt="沙尘暴的走向"></a>
+                            <div><small>彩色委托</small><h4>沙尘暴的走向</h4><div>天气风向标×1、旋转风扇×5、青辉石×1</div>
+                            <div class="lh-reward"><b>经验 20%</b>　沙暴核心</div></div>
+                        </article>
+                        <article data-grade="彩色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/colourful_10.webp" aria-label="查看异世界的监视者的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/colourful_10.webp" alt="异世界的监视者"></a>
+                            <div><small>彩色委托</small><h4>异世界的监视者</h4><div>独眼巨鹿眼球×1</div>
+                            <div class="lh-reward"><b>经验 20%</b>　窥秘权柄、青辉石</div></div>
+                        </article>
+                        <article data-grade="彩色">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/colourful_11.webp" aria-label="查看归于门？的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/colourful_11.webp" alt="归于门？"></a>
+                            <div><small>彩色委托</small><h4>归于门？</h4><div>在试炼中存活3分钟</div>
+                            <div class="lh-reward"><b>经验 5%</b>　3000信用点、青辉石×5、复活石</div></div>
+                        </article>
+                        <article data-grade="彩蛋">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/colourful_12.webp" aria-label="查看斩灵的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/colourful_12.webp" alt="斩灵"></a>
+                            <div><small>彩蛋委托</small><h4>斩灵</h4><div>阿拜多斯高纯度合金×3、镒×1、青辉石×1</div>
+                            <div class="lh-reward"><b>经验 5%</b>　斩灵唐刀</div></div>
+                        </article>
+                        <article data-grade="彩蛋">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/colourful_13.webp" aria-label="查看九次九日九重色的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/colourful_13.webp" alt="九次九日九重色"></a>
+                            <div><small>彩蛋委托</small><h4>九次九日九重色</h4><div>九、奈因各1个</div>
+                            <div class="lh-reward"><b>经验 5%</b>　Artifact · 都</div></div>
+                        </article>
+                        <article data-grade="彩蛋">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/colourful_14.webp" aria-label="查看天色天歌天籁音的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/colourful_14.webp" alt="天色天歌天籁音"></a>
+                            <div><small>彩蛋委托</small><h4>天色天歌天籁音</h4><div>天、奈因各1个</div>
+                            <div class="lh-reward"><b>经验 5%</b>　Artifact · 天</div></div>
+                        </article>
+                        <article data-grade="彩蛋">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/colourful_15.webp" aria-label="查看春色春恋春熙风的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/colourful_15.webp" alt="春色春恋春熙风"></a>
+                            <div><small>彩蛋委托</small><h4>春色春恋春熙风</h4><div>春、奈因各1个</div>
+                            <div class="lh-reward"><b>经验 5%</b>　Artifact · 春风</div></div>
+                        </article>
+                        <article data-grade="彩蛋">
+                            <a class="lh-notice" href="../image/hoshino_leaf/board/colourful_16.webp" aria-label="查看雪色雪花雪余痕的委托原图"><img loading="lazy" src="../image/hoshino_leaf/board/colourful_16.webp" alt="雪色雪花雪余痕"></a>
+                            <div><small>彩蛋委托</small><h4>雪色雪花雪余痕</h4><div>雪、奈因各1个</div>
+                            <div class="lh-reward"><b>经验 5%</b>　Artifact · 希亚</div></div>
+                        </article>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+    <dialog class="lh-viewer" aria-labelledby="notice-title">
+        <div>
+            <header>
+                <h3 id="notice-title"></h3>
+                <button type="button" aria-label="关闭委托原图">×</button>
+            </header>
+            <img alt="游戏内委托告示原图">
+            <footer>部分告示与当前版本有出入，实际要求与奖励请参阅清单。</footer>
+        </div>
+    </dialog>
+    <script src="./nav.js"></script>
+    <script src="./leaf_hoshino_data/lists.js"></script>
+</body>
+</html>

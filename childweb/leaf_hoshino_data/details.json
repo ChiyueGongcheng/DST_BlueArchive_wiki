@@ -1,0 +1,2220 @@
+{
+  "items": {
+    "basic": {
+      "name": "基础之理",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_cards_pack.png",
+      "prefab": "hoshino_item_cards_pack",
+      "text": [
+        "星野第一次出生时会获得<b>1个基础之理</b>。",
+        "右键使用后，从<b>3张白色卡牌</b>中选择<b>1张</b>。",
+        "*可以在模组设置中更改星野的初始礼物。",
+        "<a href=\"./leaf_hoshino_cards.html#white\"><u><b>点击查看白色卡牌详情</b></u></a>"
+      ],
+      "stats": []
+    },
+    "item_cards_pack": {
+      "name": "神秘核心",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_cards_pack.png",
+      "prefab": "hoshino_item_cards_pack",
+      "text": [
+        "星野从<b>2级</b>开始，每升一级都会获得<b>1个神秘核心</b>。",
+        "右键使用后，随机出现<b>3张卡牌</b>，星野可以选择其中的<b>1张</b>。",
+        "神秘核心也可以用来<b>解锁技能</b>。",
+        "<a href=\"./leaf_hoshino_cards.html#pack\"><u><b>点击查看神秘核心详情</b></u></a>",
+        "<a href=\"./leaf_hoshino.html#skill\"><u><b>点击查看角色技能</b></u></a>"
+      ],
+      "stats": []
+    },
+    "item_cards_pack_authority_to_unveil_secrets": {
+      "name": "窥秘权柄",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_cards_pack_authority_to_unveil_secrets.png",
+      "prefab": "hoshino_item_cards_pack_authority_to_unveil_secrets",
+      "text": [
+        "右键使用后，从<b>3张金色卡牌</b>中选择<b>1张</b>。",
+        "挖开藏宝图标记的<b>可疑的土堆</b>有概率获得。",
+        "<a href=\"./leaf_hoshino_cards.html#golden\"><u><b>点击查看金色卡牌详情</b></u></a>"
+      ],
+      "stats": []
+    },
+    "item_cards_pack_supreme_mystery": {
+      "name": "最高神秘",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_cards_pack_supreme_mystery.png",
+      "prefab": "hoshino_item_cards_pack_supreme_mystery",
+      "text": [
+        "右键使用后，从<b>3张彩色卡牌</b>中选择<b>1张</b>。",
+        "挖开藏宝图标记的<b>可疑的土堆</b>有概率获得。",
+        "可以在<b>3级</b>及以上的天使24自动售货机中买到，原价为<b>2个青辉石</b>。",
+        "<a href=\"./leaf_hoshino_cards.html#colourful\"><u><b>点击查看彩色卡牌详情</b></u></a>"
+      ],
+      "stats": []
+    },
+    "weapon_gun_eye_of_horus": {
+      "name": "荷鲁斯之眼",
+      "imageUrl": "../image/hoshino_leaf/hoshino_weapon_gun_eye_of_horus.png",
+      "prefab": "hoshino_weapon_gun_eye_of_horus",
+      "text": [
+        "<b>仅限星野使用</b>，装备时占据手部装备栏。",
+        "荷鲁斯之眼会对前方<b>扇形范围</b>内的生物造成伤害。升到<b>2级</b>时，每次攻击会造成<b>2段伤害</b>。升到<b>3级</b>时，每次攻击会造成<b>3段伤害</b>，且附带<b>真实伤害</b>。",
+        "耐久耗尽后<b>不会消失</b>，可以使用 <a href=\"./leaf_hoshino_item.html?id=item_12mm_shotgun_shells\"><u><b>12号霰弹</b></u></a> 恢复耐久。",
+        "普通形态下，解锁<b>战术镇压</b>后，装备荷鲁斯之眼时<b>右键</b>即可使用。"
+      ],
+      "stats": [
+        "装备栏：手部装备",
+        "攻击距离：6 / 7 / 9",
+        "每段物理伤害：45 / 45 / 22.5",
+        "每段真实伤害：0 / 0 / 22.5",
+        "耐久度：20次",
+        "堆叠上限：不可堆叠"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "gears": 2,
+        "transistor": 5,
+        "wagpunk_bits": 4,
+        "nitre": 10
+      },
+      "upgrades": [
+        {
+          "orangegem": 2,
+          "bluegem": 2,
+          "thulecite": 5,
+          "moonrocknugget": 5,
+          "dreadstone": 5
+        },
+        {
+          "hoshino_item_yi": 2,
+          "hoshino_item_abydos_high_purity_alloy": 3,
+          "hoshino_item_blue_schist": 2
+        }
+      ]
+    },
+    "item_12mm_shotgun_shells": {
+      "name": "12号霰弹",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_12mm_shotgun_shells.png",
+      "prefab": "hoshino_item_12mm_shotgun_shells",
+      "text": [
+        "星野装备 <a href=\"./leaf_hoshino_item.html?id=weapon_gun_eye_of_horus\"><u><b>荷鲁斯之眼</b></u></a> 时，按下<b>V键</b>即可使用物品栏中的12号霰弹。",
+        "每个12号霰弹可以恢复荷鲁斯之眼<b>40%的耐久</b>（可以攻击<b>8次</b>）。",
+        "可以在<b>0级</b>及以上的天使24自动售货机中买到，原价为<b>30信用点</b>。"
+      ],
+      "stats": [
+        "每次制作：4个"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "gunpowder": 1,
+        "goldnugget": 1
+      }
+    },
+    "building_millennium_tactics_delegate_terminal": {
+      "name": "千年战术委托终端",
+      "imageUrl": "../image/hoshino_leaf/hoshino_building_millennium_tactics_delegate_terminal.png",
+      "prefab": "hoshino_building_millennium_tactics_delegate_terminal",
+      "text": [
+        "<b>所有角色均可制作</b>。",
+        "靠近千年战术委托终端时，可以在<b>战术终端</b>制作栏中制作物品。",
+        "星野可以在这里使用 <a href=\"./leaf_hoshino_item.html?id=item_cards_pack\"><u><b>神秘核心</b></u></a> <b>解锁技能</b>，也可以升级 荷鲁斯之眼 和<b>特殊装备</b>。"
+      ],
+      "stats": [],
+      "unlock": "无需解锁",
+      "recipe": {
+        "gears": 1,
+        "boards": 4,
+        "papyrus": 4
+      }
+    },
+    "building_task_board_pre": {
+      "name": "阿拜多斯告示牌",
+      "imageUrl": "../image/hoshino_leaf/hoshino_building_task_board.png",
+      "prefab": "hoshino_building_task_board_pre",
+      "text": [
+        "打开告示牌后可以<b>接取、刷新委托</b>。",
+        "每名玩家最多同时接取<b>5个委托</b>，每天有<b>5次</b>刷新机会。",
+        "达成要求后，在任务栏内点击<b>提交</b>即可领取奖励。",
+        "<a href=\"./leaf_hoshino_task.html\"><u><b>点击查看委托详情</b></u></a>"
+      ],
+      "stats": [],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "cutstone": 2,
+        "boards": 3,
+        "rope": 2
+      }
+    },
+    "building_shop24_pre": {
+      "name": "天使24自动售货机",
+      "imageUrl": "../image/hoshino_leaf/hoshino_building_shop24.png",
+      "prefab": "hoshino_building_shop24_pre",
+      "text": [
+        "在天使24自动售货机中可以使用<b>信用点</b>或 <a href=\"./leaf_hoshino_item.html?id=item_blue_schist\"><u><b>青辉石</b></u></a> 购买物品，也可以<b>回收物品</b>获得信用点。",
+        "每天可以<b>免费刷新1次</b>，之后每次刷新的费用增加<b>50信用点</b>，最高为<b>500信用点</b>。",
+        "对售货机使用<b>商店升级芯片</b>可以提高商店等级。",
+        "*关闭模组设置中的<b>允许创建24H商店</b>后，无法制作该建筑。",
+        "<a href=\"./leaf_hoshino_shop.html\"><u><b>点击查看天使24自动售货机详情</b></u></a>"
+      ],
+      "stats": [
+        "初始等级：0",
+        "最高等级：3"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "boards": 5,
+        "cutstone": 5,
+        "gears": 1
+      }
+    },
+    "item_shop_level_up_chip_1": {
+      "name": "商店升级芯片 lv 1",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_shop_level_up_chip_1.png",
+      "prefab": "hoshino_item_shop_level_up_chip_1",
+      "text": [
+        "对<b>0级</b>的 <a href=\"./leaf_hoshino_item.html?id=building_shop24_pre\"><u><b>天使24自动售货机</b></u></a> 使用后，商店等级提升至<b>1级</b>。",
+        "商店等级越高，可以购买的物品种类越多。",
+        "*同一世界的自动售货机<b>共用商店等级</b>。"
+      ],
+      "stats": [],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "goldnugget": 6,
+        "gears": 2,
+        "moonglass": 6
+      }
+    },
+    "item_shop_level_up_chip_2": {
+      "name": "商店升级芯片 lv 2",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_shop_level_up_chip_2.png",
+      "prefab": "hoshino_item_shop_level_up_chip_2",
+      "text": [
+        "对<b>1级</b>的 <a href=\"./leaf_hoshino_item.html?id=building_shop24_pre\"><u><b>天使24自动售货机</b></u></a> 使用后，商店等级提升至<b>2级</b>。",
+        "商店等级越高，可以购买的物品种类越多。",
+        "*同一世界的自动售货机<b>共用商店等级</b>。"
+      ],
+      "stats": [],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "thulecite": 6,
+        "greengem": 3,
+        "dreadstone": 3
+      }
+    },
+    "item_shop_level_up_chip_3": {
+      "name": "商店升级芯片 lv 3",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_shop_level_up_chip_3.png",
+      "prefab": "hoshino_item_shop_level_up_chip_3",
+      "text": [
+        "对<b>2级</b>的 <a href=\"./leaf_hoshino_item.html?id=building_shop24_pre\"><u><b>天使24自动售货机</b></u></a> 使用后，商店等级提升至<b>3级</b>。",
+        "商店等级越高，可以购买的物品种类越多。",
+        "*同一世界的自动售货机<b>共用商店等级</b>。"
+      ],
+      "stats": [],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "opalpreciousgem": 1,
+        "glommerwings": 1,
+        "alterguardianhatshard": 1
+      }
+    },
+    "building_shiba_seki_ramen_cart": {
+      "name": "柴关拉面店",
+      "imageUrl": "../image/hoshino_leaf/hoshino_building_shiba_seki_ramen_cart.png",
+      "prefab": "hoshino_building_shiba_seki_ramen_cart",
+      "text": [
+        "在柴关拉面店可以购买 <a href=\"./leaf_hoshino_item.html?id=food_shiba_seki_ramen\"><u><b>柴关拉面</b></u></a> 等食物。",
+        "每次刷新会随机出售<b>3种不同的物品</b>，其中一种物品<b>打八折</b>。"
+      ],
+      "stats": [],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "boards": 5,
+        "cutstone": 5,
+        "charcoal": 5
+      }
+    },
+    "food_shiba_seki_ramen": {
+      "name": "柴关拉面",
+      "imageUrl": "../image/hoshino_leaf/hoshino_food_shiba_seki_ramen.png",
+      "prefab": "hoshino_food_shiba_seki_ramen",
+      "text": [
+        "可以在 <a href=\"./leaf_hoshino_item.html?id=building_shiba_seki_ramen_cart\"><u><b>柴关拉面店</b></u></a> 购买，原价为<b>80信用点</b>，调味后的柴关拉面原价为<b>110信用点</b>。",
+        "柴关拉面可以使用<b>蜂蜜水晶、调味盐、蒜粉、辣椒面</b>进行调味。"
+      ],
+      "stats": [
+        "生命：+30",
+        "饱食度：+150",
+        "理智：+80",
+        "保质期：2天"
+      ]
+    },
+    "food_mandrake_concentrate": {
+      "name": "曼德拉草浓缩液",
+      "imageUrl": "../image/hoshino_leaf/hoshino_food_mandrake_concentrate.png",
+      "prefab": "hoshino_food_mandrake_concentrate",
+      "text": [
+        "食用后恢复<b>150点生命值、150点饱食度和150点理智值</b>。",
+        "可以在<b>2级</b>及以上的天使24自动售货机中买到，原价为<b>1000信用点</b>。",
+        "也可以在 <a href=\"./leaf_hoshino_item.html?id=building_shiba_seki_ramen_cart\"><u><b>柴关拉面店</b></u></a> 花费<b>700信用点</b>购买。"
+      ],
+      "stats": [
+        "生命：+150",
+        "饱食度：+150",
+        "理智：+150",
+        "保质期：80天"
+      ]
+    },
+    "food_energy_drink": {
+      "name": "能量饮料",
+      "imageUrl": "../image/hoshino_leaf/hoshino_food_energy_drink.png",
+      "prefab": "hoshino_food_energy_drink",
+      "text": [
+        "星野食用后额外恢复<b>3点COST</b>。",
+        "可以在 <a href=\"./leaf_hoshino_item.html?id=building_shiba_seki_ramen_cart\"><u><b>柴关拉面店</b></u></a> 花费<b>80信用点</b>购买。"
+      ],
+      "stats": [
+        "生命：+30",
+        "饱食度：+20",
+        "理智：+40"
+      ]
+    },
+    "item_yi": {
+      "name": "镒",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_yi.png",
+      "prefab": "hoshino_item_yi",
+      "text": [
+        "完成<b>特殊委托</b>或在 <a href=\"./leaf_hoshino_item.html?id=building_ether_pool\"><u><b>以太池</b></u></a> 中钓鱼有概率获得。",
+        "拥有<b>精华提取</b>后，每挖完一块岩石都有<b>3%</b>的概率获得1个镒（最高<b>30%</b>）。"
+      ],
+      "stats": []
+    },
+    "item_blue_schist": {
+      "name": "青辉石",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_blue_schist.png",
+      "prefab": "hoshino_item_blue_schist",
+      "text": [
+        "完成部分<b>彩色委托</b>或<b>特殊委托</b>可以获得。",
+        "右键点击物品栏中的青辉石可以将其<b>存入商店</b>。",
+        "*制作物品时需要使用<b>物品栏中的青辉石</b>。"
+      ],
+      "stats": []
+    },
+    "item_abydos_high_purity_alloy": {
+      "name": "阿拜多斯高纯度合金",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_abydos_high_purity_alloy.png",
+      "prefab": "hoshino_item_abydos_high_purity_alloy",
+      "text": [
+        "可以用来将 <a href=\"./leaf_hoshino_item.html?id=weapon_gun_eye_of_horus\"><u><b>荷鲁斯之眼</b></u></a> 升到<b>3级</b>。",
+        "完成部分<b>彩色委托</b>或<b>特殊委托</b>也可以获得。",
+        "可以在<b>3级</b>及以上的天使24自动售货机中买到，原价为<b>4000信用点</b>。"
+      ],
+      "stats": [],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "hoshino_item_yi": 2,
+        "lunarplant_husk": 15,
+        "thulecite": 15,
+        "goldnugget": 15
+      }
+    },
+    "item_fragments_of_divine_script": {
+      "name": "神名文字碎片",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_fragments_of_divine_script.png",
+      "prefab": "hoshino_item_fragments_of_divine_script",
+      "text": [
+        "星野右键使用后，<b>金色卡牌的权重+0.8，彩色卡牌的权重+0.05</b>。",
+        "每名星野最多可以使用<b>5次</b>。",
+        "*使用后不会开启模组设置中已关闭的卡池。",
+        "可以在<b>2级</b>及以上的天使24自动售货机中买到，原价为<b>2400信用点</b>。"
+      ],
+      "stats": [],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "hoshino_item_yi": 2,
+        "glommerwings": 1
+      }
+    },
+    "item_travel_traces": {
+      "name": "遍历之迹",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_travel_traces.png",
+      "prefab": "hoshino_item_travel_traces",
+      "text": [
+        "星野击杀过<b>天体英雄和远古织影者</b>后，每完成<b>10个金色委托</b>即可获得<b>1个遍历之迹</b>。",
+        "完成<b>特殊委托</b>也有概率获得。"
+      ],
+      "stats": []
+    },
+    "item_ether_essence": {
+      "name": "以太精髓",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_ether_essence.png",
+      "prefab": "hoshino_item_ether_essence",
+      "text": [
+        "将以太精髓放置在地面上可以生成<b>1个</b> <a href=\"./leaf_hoshino_item.html?id=building_ether_pool\"><u><b>以太池</b></u></a> 。",
+        "半径<b>4.5单位距离</b>内已有以太池时无法放置。",
+        "可以在<b>2级</b>及以上的天使24自动售货机中买到，原价为<b>1个青辉石</b>。"
+      ],
+      "stats": []
+    },
+    "building_ether_pool": {
+      "name": "以太池",
+      "imageUrl": "../image/hoshino_leaf/hoshino_building_ether_pool.png",
+      "prefab": "hoshino_building_ether_pool",
+      "text": [
+        "将 <a href=\"./leaf_hoshino_item.html?id=item_ether_essence\"><u><b>以太精髓</b></u></a> 放置在地面上后生成。",
+        "向以太池中投入可以拆解的物品，可以获得该物品的<b>制作材料</b>。",
+        "使用<b>钓竿</b>在以太池中钓鱼，有概率钓到 <a href=\"./leaf_hoshino_item.html?id=item_pillow\"><u><b>随地入场券</b></u></a> 、反熵水晶殖轮、镒、藏宝图和神名文字碎片。"
+      ],
+      "stats": []
+    },
+    "item_pillow": {
+      "name": "随地入场券",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_pillow.png",
+      "prefab": "hoshino_item_pillow",
+      "text": [
+        "在 <a href=\"./leaf_hoshino_item.html?id=building_ether_pool\"><u><b>以太池</b></u></a> 中钓鱼有概率获得。",
+        "使用后可以<b>随时入睡</b>，睡觉时星野每秒额外恢复<b>0.2点COST</b>。"
+      ],
+      "stats": [
+        "耐久度：无限"
+      ]
+    },
+    "item_treasure_map": {
+      "name": "藏宝图",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_treasure_map.png",
+      "prefab": "hoshino_item_treasure_map",
+      "text": [
+        "打开<b>风滚草</b>时有<b>0.4%</b>的概率获得。",
+        "右键查看藏宝图后，地图上会出现<b>可疑的土堆</b>。",
+        "使用<b>铲子</b>挖开土堆，有概率获得金块、宝石、铥矿和卡包等物品，也有可能挖出<b>怪物</b>。",
+        "可以在<b>2级</b>及以上的天使24自动售货机中买到，原价为<b>4500信用点</b>。"
+      ],
+      "stats": []
+    },
+    "item_special_packer": {
+      "name": "超级打包盒-千年改",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_special_packer.png",
+      "prefab": "hoshino_item_special_packer",
+      "text": [
+        "对可以打包的目标使用后，目标会被装进<b>超级打包盒-千年改（已经打包）</b>中。",
+        "将打包盒带到其它地方拆开，即可将目标放出来。",
+        "*无法打包<b>绚丽之门、虫洞</b>等。",
+        "可以在<b>1级</b>及以上的天使24自动售货机中买到，原价为<b>900信用点</b>。"
+      ],
+      "stats": [
+        "耐久度：1次"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "bundlewrap": 3,
+        "hoshino_item_yi": 1
+      }
+    },
+    "item_anti_entropy_crystal_wheel": {
+      "name": "反熵水晶殖轮",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_anti_entropy_crystal_wheel.png",
+      "prefab": "hoshino_item_anti_entropy_crystal_wheel",
+      "text": [
+        "对容器使用后，放入该容器内的物品会以<b>正常腐烂速度的100%</b>恢复新鲜度。",
+        "*也就是俗称的<b>反鲜</b>。",
+        "可以在<b>2级</b>及以上的天使24自动售货机中买到，原价为<b>3000信用点</b>。"
+      ],
+      "stats": [],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "hoshino_item_yi": 1,
+        "moonglass": 4,
+        "slurtleslime": 3
+      }
+    },
+    "item_sp_container_unlocker": {
+      "name": "超弦压缩模块",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_sp_container_unlocker.png",
+      "prefab": "hoshino_item_sp_container_unlocker",
+      "text": [
+        "<b>仅限星野使用</b>。",
+        "使用后按下<b>F5键</b>可以打开或关闭超弦压缩模块。",
+        "每页提供<b>55个物品栏</b>，默认有<b>15页</b>，共<b>825个物品栏</b>。",
+        "*可以在模组设置中更改页数和快捷键。"
+      ],
+      "stats": [],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "hoshino_item_yi": 3,
+        "purplemooneye": 2,
+        "moonglass": 6
+      }
+    },
+    "item_microwave_oven_kit": {
+      "name": "千年工程微波炉",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_microwave_oven_kit.png",
+      "prefab": "hoshino_item_microwave_oven_kit",
+      "text": [
+        "放置后可以<b>批量烹饪</b>，使用<b>便携烹饪锅</b>的食谱。",
+        "烹饪次数取决于<b>数量最少的那一格食材</b>，每次需要<b>2.5秒</b>。",
+        "*当各格食材的数量不同时，还会获得<b>腐烂食物</b>。"
+      ],
+      "stats": [],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "gears": 2,
+        "redgem": 1
+      }
+    },
+    "animal_mole": {
+      "name": "“小帮手”",
+      "imageUrl": "../image/hoshino_leaf/hoshino_animal_mole.png",
+      "prefab": "hoshino_animal_mole",
+      "text": [
+        "将“小帮手”放在农田附近，它会帮忙在空着的农田上<b>耕地</b>。",
+        "可以使用<b>废料</b>或<b>齿轮</b>喂养“小帮手”，每个恢复<b>660点耐久</b>。"
+      ],
+      "stats": [
+        "耐久度：1000"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "trinket_6": 1,
+        "wagpunk_bits": 3,
+        "thulecite_pieces": 2
+      }
+    },
+    "building_nilou_fire": {
+      "name": "尼卢火",
+      "imageUrl": "../image/hoshino_leaf/hoshino_building_nilou_fire.png",
+      "prefab": "hoshino_building_nilou_fire",
+      "text": [
+        "<b>仅限星野制作</b>。",
+        "尼卢火会为周围提供<b>半径5单位距离的光照</b>。",
+        "以尼卢火为中心，<b>半径30单位距离</b>内的物品不会自燃。",
+        "建造尼卢火的星野在此范围内攻击时，会对自身周围<b>5单位距离</b>内的敌人额外造成<b>150点真实伤害</b>。"
+      ],
+      "stats": [],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "opalstaff": 1,
+        "hoshino_item_yi": 3
+      }
+    },
+    "mini_aquarium": {
+      "name": "阿拜多斯迷你水族箱",
+      "imageUrl": "../image/hoshino_leaf/hoshino_mini_aquarium.png",
+      "prefab": "hoshino_mini_aquarium",
+      "text": [
+        "<b>仅限星野制作</b>。",
+        "可以将捕获的鱼放入水族箱中，最多可以存放<b>12条鱼</b>。",
+        "放入水族箱中的鱼会<b>停止腐烂</b>，取出后继续腐烂。"
+      ],
+      "stats": [],
+      "unlock": "炼金引擎",
+      "recipe": {
+        "moonglass": 4,
+        "boards": 2,
+        "goldnugget": 2
+      }
+    },
+    "tactical_drill_terminal": {
+      "name": "阿拜多斯战术演习终端",
+      "imageUrl": "../image/hoshino_leaf/hoshino_tactical_drill_terminal.png",
+      "prefab": "hoshino_tactical_drill_terminal",
+      "text": [
+        "<b>仅限星野制作</b>。",
+        "打开终端后可以选择<b>常规波次演习、传奇车轮战、无限生存演习</b>。",
+        "进入演习场后，使用<b>战术撤离信标</b>可以离开演习场。",
+        "<a href=\"./leaf_hoshino_guide.html#drill\"><u><b>点击查看战术演习详情</b></u></a>"
+      ],
+      "stats": [],
+      "unlock": "炼金引擎",
+      "recipe": {
+        "cutstone": 4,
+        "transistor": 2,
+        "goldnugget": 2
+      }
+    },
+    "equipment_holiday_glasses": {
+      "name": "假日眼镜",
+      "imageUrl": "../image/hoshino_leaf/hoshino_equipment_holiday_glasses.png",
+      "prefab": "hoshino_equipment_holiday_glasses",
+      "text": [
+        "<b>仅限星野使用</b>，装备时占据头部装备栏。",
+        "装备后可以看清黑暗中的物体，<b>免疫查理的攻击</b>，同时具有<b>护目镜</b>的效果。",
+        "耐久耗尽后<b>不会消失</b>，可以使用<b>噩梦燃料</b>恢复耐久，每个恢复<b>15%</b>。"
+      ],
+      "stats": [
+        "装备栏：头部装备",
+        "耐久度：18分钟"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "nightmarefuel": 5,
+        "purplegem": 2,
+        "livinglog": 2
+      }
+    },
+    "equipment_sandstorm_core": {
+      "name": "沙暴核心",
+      "imageUrl": "../image/hoshino_leaf/hoshino_equipment_sandstorm_core.png",
+      "prefab": "hoshino_equipment_sandstorm_core",
+      "text": [
+        "攻击时有<b>15%</b>的概率生成龙卷风，每次命中造成<b>15点伤害</b>，并使目标额外失去<b>生命上限0.2%</b>的生命值。"
+      ],
+      "stats": [
+        "装备栏：饰品",
+        "耐久度：无限"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "hoshino_item_ether_essence": 1,
+        "hoshino_item_fragments_of_divine_script": 1,
+        "hoshino_item_abydos_high_purity_alloy": 1,
+        "hoshino_item_blue_schist": 1
+      }
+    },
+    "equipment_cacti_core": {
+      "name": "仙人掌核心",
+      "imageUrl": "../image/hoshino_leaf/hoshino_equipment_cacti_core.png",
+      "prefab": "hoshino_equipment_cacti_core",
+      "text": [
+        "被攻击时会向四周发射尖刺，对周围的生物造成<b>12点范围伤害</b>，夏季提高至<b>40点</b>。",
+        "可以免疫采摘仙人掌时受到的伤害。"
+      ],
+      "stats": [
+        "装备栏：饰品",
+        "耐久度：24分钟"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "cactus_meat": 6,
+        "cactus_meat_cooked": 6,
+        "twigs": 6
+      }
+    },
+    "equipment_oasis_core": {
+      "name": "绿洲核心",
+      "imageUrl": "../image/hoshino_leaf/hoshino_equipment_oasis_core.png",
+      "prefab": "hoshino_equipment_oasis_core",
+      "text": [
+        "使用<b>钓竿</b>钓鱼时，可以更快地钓到鱼。",
+        "收竿时会尝试从附近的池塘里<b>额外钓3次鱼</b>。"
+      ],
+      "stats": [
+        "装备栏：饰品",
+        "耐久度：无限"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "succulent_picked": 9,
+        "wetpouch": 4
+      }
+    },
+    "equipment_desert_core": {
+      "name": "沙漠核心",
+      "imageUrl": "../image/hoshino_leaf/hoshino_equipment_desert_core.png",
+      "prefab": "hoshino_equipment_desert_core",
+      "text": [
+        "同时具有 <a href=\"./leaf_hoshino_item.html?id=equipment_sandstorm_core\"><u><b>沙暴核心</b></u></a> 、仙人掌核心 和 绿洲核心 的效果。",
+        "攻击时有<b>15%</b>的概率生成龙卷风，每次命中造成<b>40点伤害</b>，并使目标额外失去<b>生命上限0.3%</b>的生命值。",
+        "受到攻击时，尖刺在<b>所有季节</b>均造成<b>40点范围伤害</b>。",
+        "收竿时会尝试从附近的池塘里<b>额外钓9次鱼</b>。"
+      ],
+      "stats": [
+        "装备栏：饰品",
+        "耐久度：无限"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "hoshino_equipment_sandstorm_core": 1,
+        "hoshino_equipment_cacti_core": 1,
+        "hoshino_equipment_oasis_core": 1
+      }
+    },
+    "equipment_rune_core": {
+      "name": "符章核心",
+      "imageUrl": "../image/hoshino_leaf/hoshino_equipment_rune_core.png",
+      "prefab": "hoshino_equipment_rune_core",
+      "text": [
+        "同时具有<b>魔光护符、懒人护符和建造护符</b>的效果。",
+        "每次使用建造护符的效果时消耗<b>1次耐久</b>。"
+      ],
+      "stats": [
+        "装备栏：饰品",
+        "耐久度：10次"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "yellowamulet": 1,
+        "orangeamulet": 1,
+        "greenamulet": 1
+      }
+    },
+    "equipment_guardian_core": {
+      "name": "守护者核心",
+      "imageUrl": "../image/hoshino_leaf/hoshino_equipment_guardian_core.png",
+      "prefab": "hoshino_equipment_guardian_core",
+      "text": [
+        "击杀<b>远古守护者</b>后掉落。",
+        "每次攻击有<b>40%</b>的概率召唤<b>暗影触手</b>攻击目标。"
+      ],
+      "stats": [
+        "装备栏：饰品",
+        "耐久度：无限"
+      ]
+    },
+    "equipment_tree_core": {
+      "name": "树精之心",
+      "imageUrl": "../image/hoshino_leaf/hoshino_equipment_tree_core.png",
+      "prefab": "hoshino_equipment_tree_core",
+      "text": [
+        "击杀<b>树精守卫</b>后有<b>10%</b>的概率掉落。",
+        "受到攻击时，恢复相当于本次伤害<b>40%</b>的生命值，此效果有<b>3秒</b>的冷却时间。",
+        "白天每10秒恢复<b>1点生命值</b>，黄昏减半，夜晚不恢复。"
+      ],
+      "stats": [
+        "装备栏：饰品",
+        "耐久度：无限"
+      ]
+    },
+    "equipment_spider_core": {
+      "name": "蛛后之心",
+      "imageUrl": "../image/hoshino_leaf/hoshino_equipment_spider_core.png",
+      "prefab": "hoshino_equipment_spider_core",
+      "text": [
+        "击杀<b>蜘蛛女王</b>后有<b>10%</b>的概率掉落。",
+        "装备时蜘蛛不会主动攻击自己，在蜘蛛网上行走时<b>不会减速</b>。",
+        "每次攻击使目标<b>移动速度降低15%</b>，且每秒失去<b>10点生命值</b>，持续<b>5秒</b>。"
+      ],
+      "stats": [
+        "装备栏：饰品",
+        "耐久度：无限"
+      ]
+    },
+    "equipment_proof_of_harmony": {
+      "name": "和谐之证",
+      "imageUrl": "../image/hoshino_leaf/hoshino_equipment_proof_of_harmony.png",
+      "prefab": "hoshino_equipment_proof_of_harmony",
+      "text": [
+        "雇佣猪人、兔人、鱼人或鱼人守卫时，有<b>1%</b>的概率获得。",
+        "装备后雇佣上述生物时，可以<b>永久雇佣</b>该生物及其周围<b>8单位距离</b>内的同类。"
+      ],
+      "stats": [
+        "装备栏：饰品",
+        "耐久度：无限"
+      ]
+    },
+    "equipment_shadow_core": {
+      "name": "暗影核心",
+      "imageUrl": "../image/hoshino_leaf/hoshino_equipment_shadow_core.png",
+      "prefab": "hoshino_equipment_shadow_core",
+      "text": [
+        "装备时具有<b>骨头盔甲</b>的效果，且<b>免疫精神控制</b>。",
+        "暗影生物不会主动攻击自己。"
+      ],
+      "stats": [
+        "装备栏：饰品",
+        "耐久度：无限"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "nightmarefuel": 50,
+        "horrorfuel": 15,
+        "thurible": 1,
+        "skeletonhat": 1,
+        "armorskeleton": 1
+      }
+    },
+    "equipment_giant_crab_claw": {
+      "name": "巨蟹之眼",
+      "imageUrl": "../image/hoshino_leaf/hoshino_equipment_giant_crab_claw.png",
+      "prefab": "hoshino_equipment_giant_crab_claw",
+      "text": [
+        "击杀<b>帝王蟹</b>后掉落。",
+        "装备后可以<b>在水面上行走</b>，在水面上行走时自身<b>移动速度+50%</b>。"
+      ],
+      "stats": [
+        "装备栏：饰品",
+        "耐久度：无限"
+      ]
+    },
+    "equipment_ruins_core": {
+      "name": "至纯铥矿",
+      "imageUrl": "../image/hoshino_leaf/hoshino_equipment_ruins_core.png",
+      "prefab": "hoshino_equipment_ruins_core",
+      "text": [
+        "受到攻击时有<b>33%</b>的概率生成一个持续<b>4秒</b>的护盾，护盾存在时可以抵挡<b>物理伤害和位面伤害</b>。",
+        "*护盾抵挡伤害时会消耗<b>理智值</b>。"
+      ],
+      "stats": [
+        "装备栏：饰品",
+        "耐久度：无限"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "armorruins": 1,
+        "ruinshat": 1,
+        "ruins_bat": 1,
+        "nightmare_timepiece": 3
+      }
+    },
+    "equipment_used_mechanical_sheets": {
+      "name": "废旧机械板材",
+      "imageUrl": "../image/hoshino_leaf/hoshino_equipment_used_mechanical_sheets.png",
+      "prefab": "hoshino_equipment_used_mechanical_sheets",
+      "text": [
+        "装备时具有<b>绝缘</b>特性，且自身的攻击附带<b>电击</b>效果。"
+      ],
+      "stats": [
+        "装备栏：饰品",
+        "耐久度：无限"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "trinket_6": 15,
+        "trinket_1": 10,
+        "gears": 10
+      }
+    },
+    "equipment_worm_core": {
+      "name": "蠕虫之口",
+      "imageUrl": "../image/hoshino_leaf/hoshino_equipment_worm_core.png",
+      "prefab": "hoshino_equipment_worm_core",
+      "text": [
+        "击杀<b>大洞穴蠕虫</b>后掉落。",
+        "装备时每次进食额外恢复<b>2点生命值、5点饱食度和2点理智值</b>。"
+      ],
+      "stats": [
+        "装备栏：饰品",
+        "耐久度：无限"
+      ]
+    },
+    "special_equipment_shoes_t1": {
+      "name": "T1 粉色休闲鞋",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_shoes_t1.png",
+      "prefab": "hoshino_special_equipment_shoes_t1",
+      "text": [
+        "<b>仅限星野使用</b>，占据特殊装备栏中的<b>鞋子栏</b>。",
+        "自身<b>移动速度+5%</b>。",
+        "可以继续升级为 <a href=\"./leaf_hoshino_item.html?id=special_equipment_shoes_t2\"><u><b>T2 雪地靴</b></u></a> 。"
+      ],
+      "stats": [
+        "特殊装备：鞋子",
+        "等级：T1",
+        "移动速度：+5%"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "feather_robin": 2,
+        "rope": 2,
+        "froglegs": 5
+      }
+    },
+    "special_equipment_shoes_t2": {
+      "name": "T2 雪地靴",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_shoes_t2.png",
+      "prefab": "hoshino_special_equipment_shoes_t2",
+      "text": [
+        "<b>仅限星野使用</b>，占据特殊装备栏中的<b>鞋子栏</b>。",
+        "由 <a href=\"./leaf_hoshino_item.html?id=special_equipment_shoes_t1\"><u><b>T1 粉色休闲鞋</b></u></a> 升级获得，<b>保留上一级装备的效果</b>。",
+        "体温低于<b>20℃</b>时提供<b>90点保暖</b>，高于<b>40℃</b>时提供<b>90点隔热</b>。",
+        "装备时可以持续恢复<b>理智值</b>。",
+        "可以继续升级为 <a href=\"./leaf_hoshino_item.html?id=special_equipment_shoes_t3\"><u><b>T3 粉色羊驼拖鞋</b></u></a> 。"
+      ],
+      "stats": [
+        "特殊装备：鞋子",
+        "等级：T2",
+        "移动速度：+5%"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "beefalowool": 6,
+        "pigskin": 3,
+        "coontail": 3
+      }
+    },
+    "special_equipment_shoes_t3": {
+      "name": "T3 粉色羊驼拖鞋",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_shoes_t3.png",
+      "prefab": "hoshino_special_equipment_shoes_t3",
+      "text": [
+        "<b>仅限星野使用</b>，占据特殊装备栏中的<b>鞋子栏</b>。",
+        "由 <a href=\"./leaf_hoshino_item.html?id=special_equipment_shoes_t2\"><u><b>T2 雪地靴</b></u></a> 升级获得，<b>保留上一级装备的效果</b>。",
+        "免疫<b>雷击和麻痹</b>，自身<b>攻击伤害+10%</b>。",
+        "可以继续升级为 <a href=\"./leaf_hoshino_item.html?id=special_equipment_shoes_t4\"><u><b>T4 中古漆制学生鞋</b></u></a> 。"
+      ],
+      "stats": [
+        "特殊装备：鞋子",
+        "等级：T3",
+        "移动速度：+5%"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "lightninggoathorn": 2,
+        "tentaclespots": 3,
+        "redgem": 2
+      }
+    },
+    "special_equipment_shoes_t4": {
+      "name": "T4 中古漆制学生鞋",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_shoes_t4.png",
+      "prefab": "hoshino_special_equipment_shoes_t4",
+      "text": [
+        "<b>仅限星野使用</b>，占据特殊装备栏中的<b>鞋子栏</b>。",
+        "由 <a href=\"./leaf_hoshino_item.html?id=special_equipment_shoes_t3\"><u><b>T3 粉色羊驼拖鞋</b></u></a> 升级获得，<b>保留上一级装备的效果</b>。",
+        "免疫<b>火焰伤害</b>，移动速度额外提高<b>10%</b>。",
+        "可以继续升级为 <a href=\"./leaf_hoshino_item.html?id=special_equipment_shoes_t5\"><u><b>T5 战术长靴</b></u></a> 。"
+      ],
+      "stats": [
+        "特殊装备：鞋子",
+        "等级：T4",
+        "移动速度：+15%"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "pigskin": 3,
+        "orangegem": 2,
+        "dragon_scales": 1
+      }
+    },
+    "special_equipment_shoes_t5": {
+      "name": "T5 战术长靴",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_shoes_t5.png",
+      "prefab": "hoshino_special_equipment_shoes_t5",
+      "text": [
+        "<b>仅限星野使用</b>，占据特殊装备栏中的<b>鞋子栏</b>。",
+        "由 <a href=\"./leaf_hoshino_item.html?id=special_equipment_shoes_t4\"><u><b>T4 中古漆制学生鞋</b></u></a> 升级获得，<b>保留上一级装备的效果</b>。",
+        "被攻击时，使攻击自己的生物<b>移动速度降低70%</b>，持续<b>10秒</b>。",
+        "可以继续升级为 <a href=\"./leaf_hoshino_item.html?id=special_equipment_shoes_t6\"><u><b>T6 高跟鞋</b></u></a> 。"
+      ],
+      "stats": [
+        "特殊装备：鞋子",
+        "等级：T5",
+        "移动速度：+15%"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "opalpreciousgem": 1,
+        "nightmare_timepiece": 1,
+        "nightmarefuel": 20
+      }
+    },
+    "special_equipment_shoes_t6": {
+      "name": "T6 高跟鞋",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_shoes_t6.png",
+      "prefab": "hoshino_special_equipment_shoes_t6",
+      "text": [
+        "<b>仅限星野使用</b>，占据特殊装备栏中的<b>鞋子栏</b>。",
+        "由 <a href=\"./leaf_hoshino_item.html?id=special_equipment_shoes_t5\"><u><b>T5 战术长靴</b></u></a> 升级获得，<b>保留上一级装备的效果</b>。",
+        "可以在<b>水面和虚空</b>上行走，移动速度额外提高<b>10%</b>。",
+        "可以继续升级为 <a href=\"./leaf_hoshino_item.html?id=special_equipment_shoes_t7\"><u><b>T7 休闲运动鞋</b></u></a> 。"
+      ],
+      "stats": [
+        "特殊装备：鞋子",
+        "等级：T6",
+        "移动速度：+25%"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "dreadstone": 4,
+        "papyrus": 3,
+        "nightmarefuel": 15
+      }
+    },
+    "special_equipment_shoes_t7": {
+      "name": "T7 休闲运动鞋",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_shoes_t7.png",
+      "prefab": "hoshino_special_equipment_shoes_t7",
+      "text": [
+        "<b>仅限星野使用</b>，占据特殊装备栏中的<b>鞋子栏</b>。",
+        "由 <a href=\"./leaf_hoshino_item.html?id=special_equipment_shoes_t6\"><u><b>T6 高跟鞋</b></u></a> 升级获得，<b>保留上一级装备的效果</b>。",
+        "可以直接穿过<b>墙壁</b>等障碍物。",
+        "可以继续升级为 <a href=\"./leaf_hoshino_item.html?id=special_equipment_shoes_t8\"><u><b>T8 防水登山靴</b></u></a> 。"
+      ],
+      "stats": [
+        "特殊装备：鞋子",
+        "等级：T7",
+        "移动速度：+25%"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "hoshino_item_blue_schist": 1,
+        "bearger_fur": 1,
+        "shadowheart": 2
+      }
+    },
+    "special_equipment_shoes_t8": {
+      "name": "T8 防水登山靴",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_shoes_t8.png",
+      "prefab": "hoshino_special_equipment_shoes_t8",
+      "text": [
+        "<b>仅限星野使用</b>，占据特殊装备栏中的<b>鞋子栏</b>。",
+        "由 <a href=\"./leaf_hoshino_item.html?id=special_equipment_shoes_t7\"><u><b>T7 休闲运动鞋</b></u></a> 升级获得，<b>保留上一级装备的效果</b>。",
+        "获得<b>防水</b>效果，<b>不会滑倒</b>，移动速度额外提高<b>10%</b>。",
+        "可以继续升级为 <a href=\"./leaf_hoshino_item.html?id=special_equipment_shoes_t9\"><u><b>T9 水上专用运动鞋</b></u></a> 。"
+      ],
+      "stats": [
+        "特殊装备：鞋子",
+        "等级：T8",
+        "移动速度：+35%"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "hoshino_item_travel_traces": 1,
+        "alterguardianhatshard": 1,
+        "deerclops_eyeball": 1
+      }
+    },
+    "special_equipment_shoes_t9": {
+      "name": "T9 水上专用运动鞋",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_shoes_t9.png",
+      "prefab": "hoshino_special_equipment_shoes_t9",
+      "text": [
+        "<b>仅限星野使用</b>，占据特殊装备栏中的<b>鞋子栏</b>。",
+        "由 <a href=\"./leaf_hoshino_item.html?id=special_equipment_shoes_t8\"><u><b>T8 防水登山靴</b></u></a> 升级获得，<b>保留上一级装备的效果</b>。",
+        "按下<b>Z键</b>可以跳到鼠标所指的位置，此效果有<b>2秒</b>的冷却时间。",
+        "移动速度额外提高<b>20%</b>。"
+      ],
+      "stats": [
+        "特殊装备：鞋子",
+        "等级：T9",
+        "移动速度：+55%"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "hoshino_item_blue_schist": 3,
+        "purebrilliance": 9,
+        "alterguardianhatshard": 1
+      }
+    },
+    "special_equipment_backpack_t1": {
+      "name": "T1 防水运动包",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_backpack_t1.png",
+      "prefab": "hoshino_special_equipment_backpack_t1",
+      "text": [
+        "<b>仅限星野使用</b>，占据特殊装备栏中的<b>背包栏</b>。",
+        "提供<b>50%的防水</b>，自身<b>生命上限+20</b>。",
+        "可以继续升级为 <a href=\"./leaf_hoshino_item.html?id=special_equipment_backpack_t2\"><u><b>T2 防寒斜挎包</b></u></a> 。"
+      ],
+      "stats": [
+        "特殊装备：背包",
+        "等级：T1"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "tentaclespots": 1,
+        "rope": 2,
+        "boards": 2
+      }
+    },
+    "special_equipment_backpack_t2": {
+      "name": "T2 防寒斜挎包",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_backpack_t2.png",
+      "prefab": "hoshino_special_equipment_backpack_t2",
+      "text": [
+        "<b>仅限星野使用</b>，占据特殊装备栏中的<b>背包栏</b>。",
+        "由 <a href=\"./leaf_hoshino_item.html?id=special_equipment_backpack_t1\"><u><b>T1 防水运动包</b></u></a> 升级获得，<b>保留上一级装备的效果</b>。",
+        "自身<b>生命上限+30</b>，每秒额外恢复<b>0.01点COST</b>。",
+        "可以继续升级为 <a href=\"./leaf_hoshino_item.html?id=special_equipment_backpack_t3\"><u><b>T3 佩洛洛书包</b></u></a> 。"
+      ],
+      "stats": [
+        "特殊装备：背包",
+        "等级：T2"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "livinglog": 3,
+        "boards": 3,
+        "reviver": 1
+      }
+    },
+    "special_equipment_backpack_t3": {
+      "name": "T3 佩洛洛书包",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_backpack_t3.png",
+      "prefab": "hoshino_special_equipment_backpack_t3",
+      "text": [
+        "<b>仅限星野使用</b>，占据特殊装备栏中的<b>背包栏</b>。",
+        "由 <a href=\"./leaf_hoshino_item.html?id=special_equipment_backpack_t2\"><u><b>T2 防寒斜挎包</b></u></a> 升级获得，<b>保留上一级装备的效果</b>。",
+        "星野身上物品的腐烂速度变为原来的<b>25%</b>，每秒额外恢复<b>0.01点COST</b>。",
+        "可以继续升级为 <a href=\"./leaf_hoshino_item.html?id=special_equipment_backpack_t4\"><u><b>T4 藏蓝书包</b></u></a> 。"
+      ],
+      "stats": [
+        "特殊装备：背包",
+        "等级：T3"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "feather_robin_winter": 6,
+        "driftwood_log": 3,
+        "silk": 10
+      }
+    },
+    "special_equipment_backpack_t4": {
+      "name": "T4 藏蓝书包",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_backpack_t4.png",
+      "prefab": "hoshino_special_equipment_backpack_t4",
+      "text": [
+        "<b>仅限星野使用</b>，占据特殊装备栏中的<b>背包栏</b>。",
+        "由 <a href=\"./leaf_hoshino_item.html?id=special_equipment_backpack_t3\"><u><b>T3 佩洛洛书包</b></u></a> 升级获得，<b>保留上一级装备的效果</b>。",
+        "提供<b>20%的基础减伤</b>，且<b>免疫击飞</b>。",
+        "可以继续升级为 <a href=\"./leaf_hoshino_item.html?id=special_equipment_backpack_t5\"><u><b>T5 战术双肩包</b></u></a> 。"
+      ],
+      "stats": [
+        "特殊装备：背包",
+        "等级：T4"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "armorruins": 1,
+        "armormarble": 1,
+        "armor_sanity": 1
+      }
+    },
+    "special_equipment_backpack_t5": {
+      "name": "T5 战术双肩包",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_backpack_t5.png",
+      "prefab": "hoshino_special_equipment_backpack_t5",
+      "text": [
+        "<b>仅限星野使用</b>，占据特殊装备栏中的<b>背包栏</b>。",
+        "由 <a href=\"./leaf_hoshino_item.html?id=special_equipment_backpack_t4\"><u><b>T4 藏蓝书包</b></u></a> 升级获得，<b>保留上一级装备的效果</b>。",
+        "提供<b>10点位面防御</b>，获得的经验变为原来的<b>2倍</b>。",
+        "可以继续升级为 <a href=\"./leaf_hoshino_item.html?id=special_equipment_backpack_t6\"><u><b>T6 恶魔之翼挎包</b></u></a> 。"
+      ],
+      "stats": [
+        "特殊装备：背包",
+        "等级：T5"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "shroom_skin": 3,
+        "eyemaskhat": 1,
+        "moonglass": 10
+      }
+    },
+    "special_equipment_backpack_t6": {
+      "name": "T6 恶魔之翼挎包",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_backpack_t6.png",
+      "prefab": "hoshino_special_equipment_backpack_t6",
+      "text": [
+        "<b>仅限星野使用</b>，占据特殊装备栏中的<b>背包栏</b>。",
+        "由 <a href=\"./leaf_hoshino_item.html?id=special_equipment_backpack_t5\"><u><b>T5 战术双肩包</b></u></a> 升级获得，<b>保留上一级装备的效果</b>。",
+        "星野会为周围<b>30单位距离</b>内的其他玩家分摊<b>60%的伤害</b>。",
+        "每秒额外恢复<b>0.02点COST</b>。",
+        "可以继续升级为 <a href=\"./leaf_hoshino_item.html?id=special_equipment_backpack_t7\"><u><b>T7 街头包</b></u></a> 。"
+      ],
+      "stats": [
+        "特殊装备：背包",
+        "等级：T6"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "shadowheart": 1,
+        "armorskeleton": 1,
+        "nightmarefuel": 30
+      }
+    },
+    "special_equipment_backpack_t7": {
+      "name": "T7 街头包",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_backpack_t7.png",
+      "prefab": "hoshino_special_equipment_backpack_t7",
+      "text": [
+        "<b>仅限星野使用</b>，占据特殊装备栏中的<b>背包栏</b>。",
+        "由 <a href=\"./leaf_hoshino_item.html?id=special_equipment_backpack_t6\"><u><b>T6 恶魔之翼挎包</b></u></a> 升级获得，<b>保留上一级装备的效果</b>。",
+        "商店中的物品一律<b>打八折</b>。",
+        "击杀生物可以获得<b>3信用点</b>，击杀传奇生物可以获得<b>300信用点</b>。",
+        "可以继续升级为 <a href=\"./leaf_hoshino_item.html?id=special_equipment_backpack_t8\"><u><b>T8 蝴蝶单肩包</b></u></a> 。"
+      ],
+      "stats": [
+        "特殊装备：背包",
+        "等级：T7"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "minotaurhorn": 2,
+        "hoshino_item_blue_schist": 1,
+        "hermit_cracked_pearl": 1
+      }
+    },
+    "special_equipment_backpack_t8": {
+      "name": "T8 蝴蝶单肩包",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_backpack_t8.png",
+      "prefab": "hoshino_special_equipment_backpack_t8",
+      "text": [
+        "<b>仅限星野使用</b>，占据特殊装备栏中的<b>背包栏</b>。",
+        "由 <a href=\"./leaf_hoshino_item.html?id=special_equipment_backpack_t7\"><u><b>T7 街头包</b></u></a> 升级获得，<b>保留上一级装备的效果</b>。",
+        "自身<b>攻击伤害+30%</b>，每秒额外恢复<b>0.05点COST</b>。",
+        "可以继续升级为 <a href=\"./leaf_hoshino_item.html?id=special_equipment_backpack_t9\"><u><b>T9 斜挎式防水袋</b></u></a> 。"
+      ],
+      "stats": [
+        "特殊装备：背包",
+        "等级：T8"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "butterflywings": 99,
+        "moonbutterflywings": 99,
+        "hoshino_item_travel_traces": 1
+      }
+    },
+    "special_equipment_backpack_t9": {
+      "name": "T9 斜挎式防水袋",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_backpack_t9.png",
+      "prefab": "hoshino_special_equipment_backpack_t9",
+      "text": [
+        "<b>仅限星野使用</b>，占据特殊装备栏中的<b>背包栏</b>。",
+        "由 <a href=\"./leaf_hoshino_item.html?id=special_equipment_backpack_t8\"><u><b>T8 蝴蝶单肩包</b></u></a> 升级获得，<b>保留上一级装备的效果</b>。",
+        "每<b>15秒</b>为周围<b>30单位距离</b>内没有该护盾的其他玩家提供一个可以抵挡<b>75点伤害</b>的护盾。"
+      ],
+      "stats": [
+        "特殊装备：背包",
+        "等级：T9"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "hoshino_item_blue_schist": 3,
+        "slurtle_shellpieces": 30,
+        "waxpaper": 3
+      }
+    },
+    "special_equipment_amulet_t1": {
+      "name": "T1 交通安全护符",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_amulet_t1.png",
+      "prefab": "hoshino_special_equipment_amulet_t1",
+      "text": [
+        "<b>仅限星野使用</b>，占据特殊装备栏中的<b>护符栏</b>。",
+        "自身<b>生命上限+20</b>。",
+        "可以继续升级为 <a href=\"./leaf_hoshino_item.html?id=special_equipment_amulet_t2\"><u><b>T2 暖手贴</b></u></a> 。"
+      ],
+      "stats": [
+        "特殊装备：护符",
+        "等级：T1"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "papyrus": 3,
+        "goldnugget": 1,
+        "feather_robin": 2
+      }
+    },
+    "special_equipment_amulet_t2": {
+      "name": "T2 暖手贴",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_amulet_t2.png",
+      "prefab": "hoshino_special_equipment_amulet_t2",
+      "text": [
+        "<b>仅限星野使用</b>，占据特殊装备栏中的<b>护符栏</b>。",
+        "由 <a href=\"./leaf_hoshino_item.html?id=special_equipment_amulet_t1\"><u><b>T1 交通安全护符</b></u></a> 升级获得，<b>保留上一级装备的效果</b>。",
+        "自身<b>免疫冰冻</b>。",
+        "为周围<b>30单位距离</b>内的玩家提供<b>15%的基础减伤</b>。",
+        "可以继续升级为 <a href=\"./leaf_hoshino_item.html?id=special_equipment_amulet_t3\"><u><b>T3 佩洛洛羽毛</b></u></a> 。"
+      ],
+      "stats": [
+        "特殊装备：护符",
+        "等级：T2"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "heatrock": 1,
+        "manrabbit_tail": 2,
+        "ice": 12
+      }
+    },
+    "special_equipment_amulet_t3": {
+      "name": "T3 佩洛洛羽毛",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_amulet_t3.png",
+      "prefab": "hoshino_special_equipment_amulet_t3",
+      "text": [
+        "<b>仅限星野使用</b>，占据特殊装备栏中的<b>护符栏</b>。",
+        "由 <a href=\"./leaf_hoshino_item.html?id=special_equipment_amulet_t2\"><u><b>T2 暖手贴</b></u></a> 升级获得，<b>保留上一级装备的效果</b>。",
+        "自身<b>移动速度+15%</b>，金色卡牌的权重<b>+2</b>，彩色卡牌的权重<b>+0.2</b>。",
+        "可以继续升级为 <a href=\"./leaf_hoshino_item.html?id=special_equipment_amulet_t4\"><u><b>T4 十字架</b></u></a> 。"
+      ],
+      "stats": [
+        "特殊装备：护符",
+        "等级：T3"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "goose_feather": 5,
+        "malbatross_feather": 5,
+        "moon_tree_blossom": 6
+      }
+    },
+    "special_equipment_amulet_t4": {
+      "name": "T4 十字架",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_amulet_t4.png",
+      "prefab": "hoshino_special_equipment_amulet_t4",
+      "text": [
+        "<b>仅限星野使用</b>，占据特殊装备栏中的<b>护符栏</b>。",
+        "由 <a href=\"./leaf_hoshino_item.html?id=special_equipment_amulet_t3\"><u><b>T3 佩洛洛羽毛</b></u></a> 升级获得，<b>保留上一级装备的效果</b>。",
+        "自身<b>免疫精神控制</b>。",
+        "可以继续升级为 <a href=\"./leaf_hoshino_item.html?id=special_equipment_amulet_t5\"><u><b>T5 迷彩不倒翁</b></u></a> 。"
+      ],
+      "stats": [
+        "特殊装备：护符",
+        "等级：T4"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "thulecite": 5,
+        "marble": 3,
+        "redgem": 1
+      }
+    },
+    "special_equipment_amulet_t5": {
+      "name": "T5 迷彩不倒翁",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_amulet_t5.png",
+      "prefab": "hoshino_special_equipment_amulet_t5",
+      "text": [
+        "<b>仅限星野使用</b>，占据特殊装备栏中的<b>护符栏</b>。",
+        "由 <a href=\"./leaf_hoshino_item.html?id=special_equipment_amulet_t4\"><u><b>T4 十字架</b></u></a> 升级获得，<b>保留上一级装备的效果</b>。",
+        "周围<b>30单位距离</b>内的玩家<b>攻击伤害+20%</b>，每次攻击恢复<b>5点理智值</b>。",
+        "可以继续升级为 <a href=\"./leaf_hoshino_item.html?id=special_equipment_amulet_t6\"><u><b>T6 诅咒娃娃</b></u></a> 。"
+      ],
+      "stats": [
+        "特殊装备：护符",
+        "等级：T5"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "dreadstone": 3,
+        "hoshino_item_blue_schist": 1,
+        "moonglass_charged": 15
+      }
+    },
+    "special_equipment_amulet_t6": {
+      "name": "T6 诅咒娃娃",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_amulet_t6.png",
+      "prefab": "hoshino_special_equipment_amulet_t6",
+      "text": [
+        "<b>仅限星野使用</b>，占据特殊装备栏中的<b>护符栏</b>。",
+        "由 <a href=\"./leaf_hoshino_item.html?id=special_equipment_amulet_t5\"><u><b>T5 迷彩不倒翁</b></u></a> 升级获得，<b>保留上一级装备的效果</b>。",
+        "攻击时使目标额外失去<b>生命上限0.2%</b>的生命值。",
+        "每拥有一个诅咒，额外失去的生命值增加目标生命上限的<b>0.3%</b>，星野自身<b>攻击伤害+30%</b>。",
+        "可以继续升级为 <a href=\"./leaf_hoshino_item.html?id=special_equipment_amulet_t7\"><u><b>T7 便携式除臭剂</b></u></a> 。"
+      ],
+      "stats": [
+        "特殊装备：护符",
+        "等级：T6"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "horrorfuel": 3,
+        "shadowheart": 1,
+        "purplegem": 8
+      }
+    },
+    "special_equipment_amulet_t7": {
+      "name": "T7 便携式除臭剂",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_amulet_t7.png",
+      "prefab": "hoshino_special_equipment_amulet_t7",
+      "text": [
+        "<b>仅限星野使用</b>，占据特殊装备栏中的<b>护符栏</b>。",
+        "由 <a href=\"./leaf_hoshino_item.html?id=special_equipment_amulet_t6\"><u><b>T6 诅咒娃娃</b></u></a> 升级获得，<b>保留上一级装备的效果</b>。",
+        "使周围<b>30单位距离</b>内的枯萎植物恢复，并使范围内的玩家每<b>10秒</b>恢复<b>3点生命值</b>。",
+        "可以继续升级为 <a href=\"./leaf_hoshino_item.html?id=special_equipment_amulet_t8\"><u><b>T8 捕梦网</b></u></a> 。"
+      ],
+      "stats": [
+        "特殊装备：护符",
+        "等级：T7"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "hoshino_item_blue_schist": 1,
+        "skeletonhat": 1,
+        "thurible": 1
+      }
+    },
+    "special_equipment_amulet_t8": {
+      "name": "T8 捕梦网",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_amulet_t8.png",
+      "prefab": "hoshino_special_equipment_amulet_t8",
+      "text": [
+        "<b>仅限星野使用</b>，占据特殊装备栏中的<b>护符栏</b>。",
+        "由 <a href=\"./leaf_hoshino_item.html?id=special_equipment_amulet_t7\"><u><b>T7 便携式除臭剂</b></u></a> 升级获得，<b>保留上一级装备的效果</b>。",
+        "每<b>30秒</b>检查一次星野是否在睡觉，若在睡觉则获得<b>1个神秘核心</b>，每天最多获得<b>1次</b>。",
+        "睡觉时每秒额外恢复<b>0.2点COST</b>。",
+        "可以继续升级为 <a href=\"./leaf_hoshino_item.html?id=special_equipment_amulet_t9\"><u><b>T9 鲨齿御守</b></u></a> 。"
+      ],
+      "stats": [
+        "特殊装备：护符",
+        "等级：T8"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "hoshino_item_travel_traces": 1,
+        "hoshino_item_abydos_high_purity_alloy": 1,
+        "lightflier": 3
+      }
+    },
+    "special_equipment_amulet_t9": {
+      "name": "T9 鲨齿御守",
+      "imageUrl": "../image/hoshino_leaf/hoshino_special_equipment_amulet_t9.png",
+      "prefab": "hoshino_special_equipment_amulet_t9",
+      "text": [
+        "<b>仅限星野使用</b>，占据特殊装备栏中的<b>护符栏</b>。",
+        "由 <a href=\"./leaf_hoshino_item.html?id=special_equipment_amulet_t8\"><u><b>T8 捕梦网</b></u></a> 升级获得，<b>保留上一级装备的效果</b>。",
+        "每次攻击恢复相当于本次伤害<b>1%</b>的生命值。",
+        "被攻击的生物受到的伤害变为原来的<b>2倍</b>，持续<b>10秒</b>。"
+      ],
+      "stats": [
+        "特殊装备：护符",
+        "等级：T9"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "hoshino_item_blue_schist": 3,
+        "klaussackkey": 1,
+        "walrus_tusk": 3,
+        "gnarwail_horn": 1
+      }
+    },
+    "building_white_drone_item": {
+      "name": "白子的无人机",
+      "imageUrl": "../image/hoshino_leaf/hoshino_building_white_drone_item.png",
+      "prefab": "hoshino_building_white_drone_item",
+      "text": [
+        "放置后，白子的无人机会跟随玩家。",
+        "无人机拥有<b>25个物品栏</b>，可以安装<b>3个模块</b>。安装<b>超级存储模块</b>后物品栏增加至<b>49个</b>。",
+        "想要无人机帮忙采集、播种时，需要先安装<b>自动采集模块</b>。",
+        "*安装<b>极限增压模块</b>后，模块栏增加至<b>6个</b>。",
+        "可以在<b>1级</b>及以上的天使24自动售货机中买到，原价为<b>3700信用点</b>。",
+        "<a href=\"./leaf_hoshino_guide.html#drone\"><u><b>点击查看无人机模块详情</b></u></a>"
+      ],
+      "stats": []
+    },
+    "drone_module_portable": {
+      "name": "便携制作模块",
+      "imageUrl": "../image/hoshino_leaf/hoshino_drone_module_portable.png",
+      "prefab": "hoshino_drone_module_portable",
+      "text": [
+        "安装在 <a href=\"./leaf_hoshino_item.html?id=building_white_drone_item\"><u><b>白子的无人机</b></u></a> 上后生效。",
+        "就近使用无人机货舱里的制作材料。"
+      ],
+      "stats": [],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "rope": 5,
+        "moonrocknugget": 4,
+        "marble": 12
+      }
+    },
+    "drone_module_warp": {
+      "name": "跃迁模块",
+      "imageUrl": "../image/hoshino_leaf/hoshino_drone_module_warp.png",
+      "prefab": "hoshino_drone_module_warp",
+      "text": [
+        "安装在 <a href=\"./leaf_hoshino_item.html?id=building_white_drone_item\"><u><b>白子的无人机</b></u></a> 上后生效。",
+        "在地图记录最多<b>三个跃迁点</b>。"
+      ],
+      "stats": [],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "purplegem": 3,
+        "hoshino_item_fragments_of_divine_script": 1
+      }
+    },
+    "drone_module_storage": {
+      "name": "超级存储模块",
+      "imageUrl": "../image/hoshino_leaf/hoshino_drone_module_storage.png",
+      "prefab": "hoshino_drone_module_storage",
+      "text": [
+        "安装在 <a href=\"./leaf_hoshino_item.html?id=building_white_drone_item\"><u><b>白子的无人机</b></u></a> 上后生效。",
+        "将货舱从 <b>5×5</b> 扩展到 <b>7×7</b>。"
+      ],
+      "stats": [],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "gears": 10,
+        "wagpunk_bits": 10
+      }
+    },
+    "drone_module_shield": {
+      "name": "爆炸护盾模块",
+      "imageUrl": "../image/hoshino_leaf/hoshino_drone_module_shield.png",
+      "prefab": "hoshino_drone_module_shield",
+      "text": [
+        "安装在 <a href=\"./leaf_hoshino_item.html?id=building_white_drone_item\"><u><b>白子的无人机</b></u></a> 上后生效。",
+        "每<b>两分钟</b>为周围玩家提供一层爆炸护盾。"
+      ],
+      "stats": [],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "dreadstone": 15,
+        "horrorfuel": 5
+      }
+    },
+    "drone_module_orbital": {
+      "name": "天基炮模块",
+      "imageUrl": "../image/hoshino_leaf/hoshino_drone_module_orbital.png",
+      "prefab": "hoshino_drone_module_orbital",
+      "text": [
+        "安装在 <a href=\"./leaf_hoshino_item.html?id=building_white_drone_item\"><u><b>白子的无人机</b></u></a> 上后生效。",
+        "瞄准地面召唤持续轰击。冷却 <b>8</b> 分钟。"
+      ],
+      "stats": [],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "hoshino_item_abydos_high_purity_alloy": 12,
+        "hoshino_item_ether_essence": 1,
+        "lunar_seed": 1
+      }
+    },
+    "drone_module_infinite": {
+      "name": "无限供能模块",
+      "imageUrl": "../image/hoshino_leaf/hoshino_drone_module_infinite.png",
+      "prefab": "hoshino_drone_module_infinite",
+      "text": [
+        "安装在 <a href=\"./leaf_hoshino_item.html?id=building_white_drone_item\"><u><b>白子的无人机</b></u></a> 上后生效。",
+        "无人机无需燃料。"
+      ],
+      "stats": [],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "hoshino_item_yi": 1,
+        "moonglass": 15
+      }
+    },
+    "drone_module_fertilize": {
+      "name": "施肥模块",
+      "imageUrl": "../image/hoshino_leaf/hoshino_drone_module_fertilize.png",
+      "prefab": "hoshino_drone_module_fertilize",
+      "text": [
+        "安装在 <a href=\"./leaf_hoshino_item.html?id=building_white_drone_item\"><u><b>白子的无人机</b></u></a> 上后生效。",
+        "使用货舱的肥料照料缺肥作物。"
+      ],
+      "stats": [],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "trinket_6": 3,
+        "goldnugget": 10
+      }
+    },
+    "drone_module_watering": {
+      "name": "浇水模块",
+      "imageUrl": "../image/hoshino_leaf/hoshino_drone_module_watering.png",
+      "prefab": "hoshino_drone_module_watering",
+      "text": [
+        "安装在 <a href=\"./leaf_hoshino_item.html?id=building_white_drone_item\"><u><b>白子的无人机</b></u></a> 上后生效。",
+        "为干燥的耕地补水。"
+      ],
+      "stats": [],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "gears": 2,
+        "boards": 5
+      }
+    },
+    "drone_module_overclock": {
+      "name": "极限增压模块",
+      "imageUrl": "../image/hoshino_leaf/hoshino_drone_module_overclock.png",
+      "prefab": "hoshino_drone_module_overclock",
+      "text": [
+        "安装在 <a href=\"./leaf_hoshino_item.html?id=building_white_drone_item\"><u><b>白子的无人机</b></u></a> 上后生效。",
+        "将模块总容量从 <b>3</b> 提升到 <b>6</b>。"
+      ],
+      "stats": [],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "alterguardianhatshard": 1,
+        "purebrilliance": 5,
+        "hoshino_item_cards_pack_supreme_mystery": 1
+      }
+    },
+    "drone_module_delivery": {
+      "name": "货物配送模块",
+      "imageUrl": "../image/hoshino_leaf/hoshino_drone_module_delivery.png",
+      "prefab": "hoshino_drone_module_delivery",
+      "text": [
+        "安装在 <a href=\"./leaf_hoshino_item.html?id=building_white_drone_item\"><u><b>白子的无人机</b></u></a> 上后生效。",
+        "向同世界的玩家交付最多<b>九格货物</b>。"
+      ],
+      "stats": [],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "goose_feather": 5,
+        "orangegem": 1
+      }
+    },
+    "drone_module_guidance": {
+      "name": "制导模块",
+      "imageUrl": "../image/hoshino_leaf/hoshino_drone_module_guidance.png",
+      "prefab": "hoshino_drone_module_guidance",
+      "text": [
+        "安装在 <a href=\"./leaf_hoshino_item.html?id=building_white_drone_item\"><u><b>白子的无人机</b></u></a> 上后生效。",
+        "启用无人机原有的自动攻击。"
+      ],
+      "stats": [],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "eyeturret_item": 1,
+        "thulecite": 3
+      }
+    },
+    "drone_module_gathering": {
+      "name": "自动采集模块",
+      "imageUrl": "../image/hoshino_leaf/hoshino_drone_module_gathering.png",
+      "prefab": "hoshino_drone_module_gathering",
+      "text": [
+        "安装在 <a href=\"./leaf_hoshino_item.html?id=building_white_drone_item\"><u><b>白子的无人机</b></u></a> 上后生效。",
+        "启用无人机原有的自动采集和播种。"
+      ],
+      "stats": [],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "orangeamulet": 1,
+        "nightmarefuel": 3
+      }
+    },
+    "drone_module_commissions": {
+      "name": "委托接收模块",
+      "imageUrl": "../image/hoshino_leaf/hoshino_drone_module_commissions.png",
+      "prefab": "hoshino_drone_module_commissions",
+      "text": [
+        "安装在 <a href=\"./leaf_hoshino_item.html?id=building_white_drone_item\"><u><b>白子的无人机</b></u></a> 上后生效。",
+        "打开阿拜多斯委托栏。"
+      ],
+      "stats": [],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "hoshino_item_yi": 1,
+        "lightninggoathorn": 2
+      }
+    },
+    "item_grass_grenade": {
+      "name": "干草手雷",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_grass_grenade.png",
+      "prefab": "hoshino_item_grass_grenade",
+      "text": [
+        "使用后对<b>半径6单位距离</b>内的生物造成<b>100点范围伤害</b>。",
+        "被命中的生物受到的伤害增加<b>30%</b>，可以被惊吓的生物还会陷入<b>5秒</b>的恐慌。"
+      ],
+      "stats": [
+        "每次制作：7个"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "cutgrass": 10,
+        "nitre": 2,
+        "flint": 5
+      }
+    },
+    "weapon_nanotech_black_reaper": {
+      "name": "纳米黑死神",
+      "imageUrl": "../image/hoshino_leaf/hoshino_weapon_nanotech_black_reaper.png",
+      "prefab": "hoshino_weapon_nanotech_black_reaper",
+      "text": [
+        "※需要开启模组设置中的<b>彩蛋物品</b>。※",
+        "使用时向前方发射飞行物，飞行过程中会不断生成<b>追踪附近目标的分身</b>。",
+        "分身的伤害为本体基础伤害的<b>50%</b>。"
+      ],
+      "stats": [
+        "攻击距离：16"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "shadowheart_infused": 3,
+        "voidcloth_scythe": 1,
+        "hoshino_item_abydos_high_purity_alloy": 3
+      }
+    },
+    "weapon_pepe_hammer": {
+      "name": "时光震荡",
+      "imageUrl": "../image/hoshino_leaf/hoshino_weapon_pepe_hammer.png",
+      "prefab": "hoshino_weapon_pepe_hammer",
+      "text": [
+        "※需要开启模组设置中的<b>时光震荡</b>。※",
+        "可以将<b>步行手杖、黄金斧头、黄金鹤嘴锄、黄金铲子、捕虫网、钓竿</b>等物品交给时光震荡。",
+        "每吸收一件物品，基础伤害增加<b>3.4点</b>。"
+      ],
+      "stats": [
+        "基础伤害：34",
+        "攻击距离：2"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "marble": 6,
+        "pigskin": 4,
+        "goldnugget": 22
+      }
+    },
+    "weapon_fried_shrimp": {
+      "name": "炸虾星野",
+      "imageUrl": "../image/hoshino_leaf/hoshino_weapon_fried_shrimp.png",
+      "prefab": "hoshino_weapon_fried_shrimp",
+      "text": [
+        "※需要开启模组设置中的<b>彩蛋物品</b>。※",
+        "在烹饪锅中放入<b>龙虾正餐、乳白物、带电的羊奶、玉米</b>各1个即可获得。玉米也可以使用<b>爆米花</b>代替。",
+        "右键可以切换<b>近战</b>和<b>远程</b>两种攻击方式。",
+        "可以给炸虾星野<b>喂食</b>，最后一次喂食的食物会影响攻击伤害。",
+        "近战时还会受到<b>荆棘</b>的加成。"
+      ],
+      "stats": [
+        "基础伤害：68",
+        "远程攻击距离：10"
+      ],
+      "unlock": "烹饪锅",
+      "recipe": {
+        "lobsterdinner": 1,
+        "milkywhites": 1,
+        "goatmilk": 1,
+        "corn": 1
+      }
+    },
+    "item_qiu_gift": {
+      "name": "湫之赠",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_qiu_gift.png",
+      "prefab": "hoshino_item_qiu_gift",
+      "text": [
+        "※需要开启模组设置中的<b>彩蛋物品</b>。※",
+        "<b>仅限星野制作</b>。",
+        "右键拆开后，移除<b>我已膨胀</b>带来的无法获得经验的效果，以及<b>汲取</b>带来的挑食效果。"
+      ],
+      "stats": [],
+      "unlock": "无需解锁",
+      "recipe": {
+        "hoshino_item_cards_pack_supreme_mystery": 1,
+        "hoshino_item_fragments_of_divine_script": 3,
+        "hoshino_item_ether_essence": 1
+      }
+    },
+    "eq_kirby_hat": {
+      "name": "卡比帽子",
+      "imageUrl": "../image/hoshino_leaf/hoshino_eq_kirby_hat.png",
+      "prefab": "hoshino_eq_kirby_hat",
+      "text": [
+        "<b>仅限柚子使用</b>。",
+        "同时开启<b>花冈柚子</b>和<b>小鸟游星野（葉）</b>时，柚子可以在千年战术委托终端旁制作。",
+        "装备后柚子可以使用<b>神秘核心类物品</b>。",
+        "<a href=\"./hoshino_item_kirbyhat.html\"><b><u>点击查看卡比帽子的详细效果</u></b></a>"
+      ],
+      "stats": [
+        "装备栏：头部装备"
+      ],
+      "unlock": "千年战术委托终端",
+      "recipe": {
+        "hoshino_item_cards_pack": 1,
+        "yuzu_duster": 1
+      }
+    },
+    "weapon_soul_cleaving_tang_saber": {
+      "name": "斩灵唐刀",
+      "imageUrl": "../image/hoshino_leaf/hoshino_weapon_soul_cleaving_tang_saber.png",
+      "prefab": "hoshino_weapon_soul_cleaving_tang_saber",
+      "text": [
+        "※需要开启模组设置中的<b>彩蛋物品</b>。※",
+        "在对应的<b>彩蛋委托</b>中提交<b>3个阿拜多斯高纯度合金、1个镒和1个青辉石</b>后获得。",
+        "右键对生物使用后，可以攻击该生物的<b>灵魂</b>。",
+        "击杀生命上限不低于<b>4000</b>的生物的灵魂后，物理伤害和位面伤害各增加<b>51点</b>。",
+        "*生命上限相同的生物只能提供<b>1次</b>加成。"
+      ],
+      "stats": [
+        "物理伤害：51",
+        "位面伤害：51"
+      ]
+    },
+    "item_accessory_remnants": {
+      "name": "奈因",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_accessory_remnants.png",
+      "prefab": "hoshino_item_accessory_remnants",
+      "text": [
+        "※需要开启模组设置中的<b>彩蛋物品</b>。※",
+        "在对应的<b>彩蛋委托</b>中，将奈因和<b>九、天、春、雪</b>中的一个一起提交，可以获得对应的<b>Artifact</b>。",
+        "可以在<b>3级</b>及以上的天使24自动售货机中买到，原价为<b>9个青辉石</b>。"
+      ],
+      "stats": []
+    },
+    "item_nine": {
+      "name": "九",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_nine.png",
+      "prefab": "hoshino_item_nine",
+      "text": [
+        "※需要开启模组设置中的<b>彩蛋物品</b>。※",
+        "在对应的<b>彩蛋委托</b>中提交<b>1个九和1个奈因</b>，可以获得 <a href=\"./leaf_hoshino_item.html?id=item_artifact_du\"><u><b>Artifact · 都</b></u></a> 。",
+        "可以在<b>3级</b>及以上的天使24自动售货机中买到，原价为<b>3000信用点</b>。"
+      ],
+      "stats": []
+    },
+    "item_artifact_du": {
+      "name": "Artifact · 都",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_artifact_du.png",
+      "prefab": "hoshino_item_artifact_du",
+      "text": [
+        "※需要开启模组设置中的<b>彩蛋物品</b>。※",
+        "在对应的<b>彩蛋委托</b>中提交<b>1个九和1个奈因</b>后获得。",
+        "右键对生物使用后，可以限制该生物的行动，每次消耗<b>20%的耐久</b>。",
+        "耐久耗尽后会变回 <a href=\"./leaf_hoshino_item.html?id=item_accessory_remnants\"><u><b>奈因</b></u></a> 。"
+      ],
+      "stats": [
+        "耐久度：5次"
+      ]
+    },
+    "item_sky": {
+      "name": "天",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_sky.png",
+      "prefab": "hoshino_item_sky",
+      "text": [
+        "※需要开启模组设置中的<b>彩蛋物品</b>。※",
+        "在对应的<b>彩蛋委托</b>中提交<b>1个天和1个奈因</b>，可以获得 <a href=\"./leaf_hoshino_item.html?id=item_artifact_sky\"><u><b>Artifact · 天</b></u></a> 。",
+        "可以在<b>3级</b>及以上的天使24自动售货机中买到，原价为<b>3000信用点</b>。"
+      ],
+      "stats": []
+    },
+    "item_artifact_sky": {
+      "name": "Artifact · 天",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_artifact_sky.png",
+      "prefab": "hoshino_item_artifact_sky",
+      "text": [
+        "※需要开启模组设置中的<b>彩蛋物品</b>。※",
+        "在对应的<b>彩蛋委托</b>中提交<b>1个天和1个奈因</b>后获得。",
+        "装备时自身<b>隐身</b>。",
+        "右键使用后，清除指定范围内的敌对生物及可以砍伐、开采或锤毁的目标。每次消耗<b>20%的耐久</b>。",
+        "耐久耗尽后会变回 <a href=\"./leaf_hoshino_item.html?id=item_accessory_remnants\"><u><b>奈因</b></u></a> 。"
+      ],
+      "stats": [
+        "装备栏：手部装备",
+        "耐久度：5次"
+      ]
+    },
+    "item_spring": {
+      "name": "春",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_spring.png",
+      "prefab": "hoshino_item_spring",
+      "text": [
+        "※需要开启模组设置中的<b>彩蛋物品</b>。※",
+        "在对应的<b>彩蛋委托</b>中提交<b>1个春和1个奈因</b>，可以获得 <a href=\"./leaf_hoshino_item.html?id=equipment_artifact_spring_wind\"><u><b>Artifact · 春风</b></u></a> 。",
+        "可以在<b>3级</b>及以上的天使24自动售货机中买到，原价为<b>3000信用点</b>。"
+      ],
+      "stats": []
+    },
+    "equipment_artifact_spring_wind": {
+      "name": "Artifact · 春风",
+      "imageUrl": "../image/hoshino_leaf/hoshino_equipment_artifact_spring_wind.png",
+      "prefab": "hoshino_equipment_artifact_spring_wind",
+      "text": [
+        "※需要开启模组设置中的<b>彩蛋物品</b>。※",
+        "在对应的<b>彩蛋委托</b>中提交<b>1个春和1个奈因</b>后获得。",
+        "装备后，在聊天栏输入以下文字可以获得相应的效果。",
+        "<b>骤雨</b>可以下雨或停雨，<b>结缘</b>可以永久雇佣附近的生物。",
+        "<b>启迪、黯月</b>可以改变月相，<b>掩日、白昼</b>可以改变当天的昼夜。",
+        "<b>岁稔</b>可以催熟周围的作物，<b>借风</b>可以提高周围玩家的移动速度，<b>百炼</b>可以恢复物品的耐久。"
+      ],
+      "stats": [
+        "装备栏：饰品",
+        "冷却时间：3分钟"
+      ]
+    },
+    "item_snow": {
+      "name": "雪",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_snow.png",
+      "prefab": "hoshino_item_snow",
+      "text": [
+        "※需要开启模组设置中的<b>彩蛋物品</b>。※",
+        "在对应的<b>彩蛋委托</b>中提交<b>1个雪和1个奈因</b>，可以获得 <a href=\"./leaf_hoshino_item.html?id=item_artifact_hia\"><u><b>Artifact · 希亚</b></u></a> 。",
+        "可以在<b>3级</b>及以上的天使24自动售货机中买到，原价为<b>3000信用点</b>。"
+      ],
+      "stats": []
+    },
+    "item_artifact_hia": {
+      "name": "Artifact · 希亚",
+      "imageUrl": "../image/hoshino_leaf/hoshino_item_artifact_hia.png",
+      "prefab": "hoshino_item_artifact_hia",
+      "text": [
+        "※需要开启模组设置中的<b>彩蛋物品</b>。※",
+        "在对应的<b>彩蛋委托</b>中提交<b>1个雪和1个奈因</b>后获得。",
+        "对<b>击杀过玩家的生物</b>右键使用后，可以直接击杀该生物。",
+        "耐久耗尽后会变回 <a href=\"./leaf_hoshino_item.html?id=item_accessory_remnants\"><u><b>奈因</b></u></a> 。"
+      ],
+      "stats": [
+        "耐久度：3次"
+      ]
+    }
+  },
+  "materials": {
+    "gears": {
+      "name": "齿轮",
+      "imageUrl": "../image/hoshino_leaf/material/gears.png"
+    },
+    "boards": {
+      "name": "木板",
+      "imageUrl": "../image/hoshino_leaf/material/boards.png"
+    },
+    "papyrus": {
+      "name": "莎草纸",
+      "imageUrl": "../image/hoshino_leaf/material/papyrus.png"
+    },
+    "transistor": {
+      "name": "电子元件",
+      "imageUrl": "../image/hoshino_leaf/material/transistor.png"
+    },
+    "wagpunk_bits": {
+      "name": "废料",
+      "imageUrl": "../image/hoshino_leaf/material/wagpunk_bits.png"
+    },
+    "nitre": {
+      "name": "硝石",
+      "imageUrl": "../image/hoshino_leaf/material/nitre.png"
+    },
+    "orangegem": {
+      "name": "橙宝石",
+      "imageUrl": "../image/hoshino_leaf/material/orangegem.png"
+    },
+    "bluegem": {
+      "name": "蓝宝石",
+      "imageUrl": "../image/hoshino_leaf/material/bluegem.png"
+    },
+    "thulecite": {
+      "name": "铥矿",
+      "imageUrl": "../image/hoshino_leaf/material/thulecite.png"
+    },
+    "moonrocknugget": {
+      "name": "月岩",
+      "imageUrl": "../image/hoshino_leaf/material/moonrocknugget.png"
+    },
+    "dreadstone": {
+      "name": "绝望石",
+      "imageUrl": "../image/hoshino_leaf/material/dreadstone.png"
+    },
+    "gunpowder": {
+      "name": "火药",
+      "imageUrl": "../image/hoshino_leaf/material/gunpowder.png"
+    },
+    "goldnugget": {
+      "name": "金块",
+      "imageUrl": "../image/hoshino_leaf/material/goldnugget.png"
+    },
+    "cutstone": {
+      "name": "石砖",
+      "imageUrl": "../image/hoshino_leaf/material/cutstone.png"
+    },
+    "rope": {
+      "name": "绳子",
+      "imageUrl": "../image/hoshino_leaf/material/rope.png"
+    },
+    "glommerwings": {
+      "name": "格罗姆翅膀",
+      "imageUrl": "../image/hoshino_leaf/material/glommerwings.png"
+    },
+    "bundlewrap": {
+      "name": "捆绑包装",
+      "imageUrl": "../image/hoshino_leaf/material/bundlewrap.png"
+    },
+    "lunarplant_husk": {
+      "name": "亮茄外壳",
+      "imageUrl": "../image/hoshino_leaf/material/lunarplant_husk.png"
+    },
+    "nightmarefuel": {
+      "name": "噩梦燃料",
+      "imageUrl": "../image/hoshino_leaf/material/nightmarefuel.png"
+    },
+    "purplegem": {
+      "name": "紫宝石",
+      "imageUrl": "../image/hoshino_leaf/material/purplegem.png"
+    },
+    "livinglog": {
+      "name": "活木头",
+      "imageUrl": "../image/hoshino_leaf/material/livinglog.png"
+    },
+    "cactus_meat": {
+      "name": "仙人掌肉",
+      "imageUrl": "../image/hoshino_leaf/material/cactus_meat.png"
+    },
+    "cactus_meat_cooked": {
+      "name": "熟仙人掌肉",
+      "imageUrl": "../image/hoshino_leaf/material/cactus_meat_cooked.png"
+    },
+    "twigs": {
+      "name": "树枝",
+      "imageUrl": "../image/hoshino_leaf/material/twigs.png"
+    },
+    "succulent_picked": {
+      "name": "多肉植物",
+      "imageUrl": "../image/hoshino_leaf/material/succulent_picked.png"
+    },
+    "wetpouch": {
+      "name": "起皱的包裹",
+      "imageUrl": "../image/hoshino_leaf/material/wetpouch.png"
+    },
+    "yellowamulet": {
+      "name": "魔光护符",
+      "imageUrl": "../image/hoshino_leaf/material/yellowamulet.png"
+    },
+    "orangeamulet": {
+      "name": "懒人护符",
+      "imageUrl": "../image/hoshino_leaf/material/orangeamulet.png"
+    },
+    "greenamulet": {
+      "name": "建造护符",
+      "imageUrl": "../image/hoshino_leaf/material/greenamulet.png"
+    },
+    "horrorfuel": {
+      "name": "纯粹恐惧",
+      "imageUrl": "../image/hoshino_leaf/material/horrorfuel.png"
+    },
+    "thurible": {
+      "name": "暗影香炉",
+      "imageUrl": "../image/hoshino_leaf/material/thurible.png"
+    },
+    "skeletonhat": {
+      "name": "骨头头盔",
+      "imageUrl": "../image/hoshino_leaf/material/skeletonhat.png"
+    },
+    "armorskeleton": {
+      "name": "骨头盔甲",
+      "imageUrl": "../image/hoshino_leaf/material/armorskeleton.png"
+    },
+    "armorruins": {
+      "name": "铥矿甲",
+      "imageUrl": "../image/hoshino_leaf/material/armorruins.png"
+    },
+    "ruinshat": {
+      "name": "铥矿皇冠",
+      "imageUrl": "../image/hoshino_leaf/material/ruinshat.png"
+    },
+    "ruins_bat": {
+      "name": "铥矿棒",
+      "imageUrl": "../image/hoshino_leaf/material/ruins_bat.png"
+    },
+    "nightmare_timepiece": {
+      "name": "铥矿徽章",
+      "imageUrl": "../image/hoshino_leaf/material/nightmare_timepiece.png"
+    },
+    "trinket_6": {
+      "name": "烂电线",
+      "imageUrl": "../image/hoshino_leaf/material/trinket_6.png"
+    },
+    "trinket_1": {
+      "name": "熔化的弹珠",
+      "imageUrl": "../image/hoshino_leaf/material/trinket_1.png"
+    },
+    "shadowheart_infused": {
+      "name": "附身暗影心房",
+      "imageUrl": "../image/hoshino_leaf/material/shadowheart_infused.png"
+    },
+    "voidcloth_scythe": {
+      "name": "暗影收割者",
+      "imageUrl": "../image/hoshino_leaf/material/voidcloth_scythe.png"
+    },
+    "charcoal": {
+      "name": "木炭",
+      "imageUrl": "../image/hoshino_leaf/material/charcoal.png"
+    },
+    "marble": {
+      "name": "大理石",
+      "imageUrl": "../image/hoshino_leaf/material/marble.png"
+    },
+    "pigskin": {
+      "name": "猪皮",
+      "imageUrl": "../image/hoshino_leaf/material/pigskin.png"
+    },
+    "opalstaff": {
+      "name": "唤月者魔杖",
+      "imageUrl": "../image/hoshino_leaf/material/opalstaff.png"
+    },
+    "cutgrass": {
+      "name": "采下的草",
+      "imageUrl": "../image/hoshino_leaf/material/cutgrass.png"
+    },
+    "flint": {
+      "name": "燧石",
+      "imageUrl": "../image/hoshino_leaf/material/flint.png"
+    },
+    "moonglass": {
+      "name": "月亮碎片",
+      "imageUrl": "../image/hoshino_leaf/material/moonglass.png"
+    },
+    "slurtleslime": {
+      "name": "蛞蝓龟黏液",
+      "imageUrl": "../image/hoshino_leaf/material/slurtleslime.png"
+    },
+    "purplemooneye": {
+      "name": "紫色月眼",
+      "imageUrl": "../image/hoshino_leaf/material/purplemooneye.png"
+    },
+    "redgem": {
+      "name": "红宝石",
+      "imageUrl": "../image/hoshino_leaf/material/redgem.png"
+    },
+    "thulecite_pieces": {
+      "name": "铥矿碎片",
+      "imageUrl": "../image/hoshino_leaf/material/thulecite_pieces.png"
+    },
+    "greengem": {
+      "name": "绿宝石",
+      "imageUrl": "../image/hoshino_leaf/material/greengem.png"
+    },
+    "opalpreciousgem": {
+      "name": "彩虹宝石",
+      "imageUrl": "../image/hoshino_leaf/material/opalpreciousgem.png"
+    },
+    "alterguardianhatshard": {
+      "name": "启迪碎片",
+      "imageUrl": "../image/hoshino_leaf/material/alterguardianhatshard.png"
+    },
+    "feather_robin": {
+      "name": "红色羽毛",
+      "imageUrl": "../image/hoshino_leaf/material/feather_robin.png"
+    },
+    "froglegs": {
+      "name": "蛙腿",
+      "imageUrl": "../image/hoshino_leaf/material/froglegs.png"
+    },
+    "beefalowool": {
+      "name": "牛毛",
+      "imageUrl": "../image/hoshino_leaf/material/beefalowool.png"
+    },
+    "coontail": {
+      "name": "猫尾",
+      "imageUrl": "../image/hoshino_leaf/material/coontail.png"
+    },
+    "lightninggoathorn": {
+      "name": "伏特羊角",
+      "imageUrl": "../image/hoshino_leaf/material/lightninggoathorn.png"
+    },
+    "tentaclespots": {
+      "name": "触手皮",
+      "imageUrl": "../image/hoshino_leaf/material/tentaclespots.png"
+    },
+    "dragon_scales": {
+      "name": "鳞片",
+      "imageUrl": "../image/hoshino_leaf/material/dragon_scales.png"
+    },
+    "bearger_fur": {
+      "name": "熊皮",
+      "imageUrl": "../image/hoshino_leaf/material/bearger_fur.png"
+    },
+    "shadowheart": {
+      "name": "暗影心房",
+      "imageUrl": "../image/hoshino_leaf/material/shadowheart.png"
+    },
+    "deerclops_eyeball": {
+      "name": "独眼巨鹿眼球",
+      "imageUrl": "../image/hoshino_leaf/material/deerclops_eyeball.png"
+    },
+    "purebrilliance": {
+      "name": "纯粹辉煌",
+      "imageUrl": "../image/hoshino_leaf/material/purebrilliance.png"
+    },
+    "reviver": {
+      "name": "告密的心",
+      "imageUrl": "../image/hoshino_leaf/material/reviver.png"
+    },
+    "feather_robin_winter": {
+      "name": "蓝色羽毛",
+      "imageUrl": "../image/hoshino_leaf/material/feather_robin_winter.png"
+    },
+    "driftwood_log": {
+      "name": "浮木桩",
+      "imageUrl": "../image/hoshino_leaf/material/driftwood_log.png"
+    },
+    "silk": {
+      "name": "蜘蛛丝",
+      "imageUrl": "../image/hoshino_leaf/material/silk.png"
+    },
+    "armormarble": {
+      "name": "大理石甲",
+      "imageUrl": "../image/hoshino_leaf/material/armormarble.png"
+    },
+    "armor_sanity": {
+      "name": "暗夜甲",
+      "imageUrl": "../image/hoshino_leaf/material/armor_sanity.png"
+    },
+    "shroom_skin": {
+      "name": "蘑菇皮",
+      "imageUrl": "../image/hoshino_leaf/material/shroom_skin.png"
+    },
+    "eyemaskhat": {
+      "name": "眼面具",
+      "imageUrl": "../image/hoshino_leaf/material/eyemaskhat.png"
+    },
+    "minotaurhorn": {
+      "name": "守护者之角",
+      "imageUrl": "../image/hoshino_leaf/material/minotaurhorn.png"
+    },
+    "hermit_cracked_pearl": {
+      "name": "开裂珍珠",
+      "imageUrl": "../image/hoshino_leaf/material/hermit_cracked_pearl.png"
+    },
+    "butterflywings": {
+      "name": "蝴蝶翅膀",
+      "imageUrl": "../image/hoshino_leaf/material/butterflywings.png"
+    },
+    "moonbutterflywings": {
+      "name": "月蛾翅膀",
+      "imageUrl": "../image/hoshino_leaf/material/moonbutterflywings.png"
+    },
+    "slurtle_shellpieces": {
+      "name": "外壳碎片",
+      "imageUrl": "../image/hoshino_leaf/material/slurtle_shellpieces.png"
+    },
+    "waxpaper": {
+      "name": "蜡纸",
+      "imageUrl": "../image/hoshino_leaf/material/waxpaper.png"
+    },
+    "heatrock": {
+      "name": "暖石",
+      "imageUrl": "../image/hoshino_leaf/material/heatrock.png"
+    },
+    "manrabbit_tail": {
+      "name": "兔绒",
+      "imageUrl": "../image/hoshino_leaf/material/manrabbit_tail.png"
+    },
+    "ice": {
+      "name": "冰",
+      "imageUrl": "../image/hoshino_leaf/material/ice.png"
+    },
+    "goose_feather": {
+      "name": "麋鹿鹅羽毛",
+      "imageUrl": "../image/hoshino_leaf/material/goose_feather.png"
+    },
+    "malbatross_feather": {
+      "name": "邪天翁羽毛",
+      "imageUrl": "../image/hoshino_leaf/material/malbatross_feather.png"
+    },
+    "moon_tree_blossom": {
+      "name": "月树花",
+      "imageUrl": "../image/hoshino_leaf/material/moon_tree_blossom.png"
+    },
+    "moonglass_charged": {
+      "name": "注能月亮碎片",
+      "imageUrl": "../image/hoshino_leaf/material/moonglass_charged.png"
+    },
+    "lightflier": {
+      "name": "球状光虫",
+      "imageUrl": "../image/hoshino_leaf/material/lightflier.png"
+    },
+    "klaussackkey": {
+      "name": "麋鹿茸",
+      "imageUrl": "../image/hoshino_leaf/material/klaussackkey.png"
+    },
+    "walrus_tusk": {
+      "name": "海象牙",
+      "imageUrl": "../image/hoshino_leaf/material/walrus_tusk.png"
+    },
+    "gnarwail_horn": {
+      "name": "一角鲸的角",
+      "imageUrl": "../image/hoshino_leaf/material/gnarwail_horn.png"
+    },
+    "lunar_seed": {
+      "name": "天体珠宝",
+      "imageUrl": "../image/hoshino_leaf/material/lunar_seed.png"
+    },
+    "eyeturret_item": {
+      "name": "眼睛炮塔",
+      "imageUrl": "../image/hoshino_leaf/material/eyeturret_item.png"
+    },
+    "yuzu_duster": {
+      "name": "无敌炫酷双色鸡毛掸子",
+      "imageUrl": "../image/yuzu/yuzu_duster.png",
+      "link": "./yuzu_item_duster.html"
+    },
+    "lobsterdinner": {
+      "name": "龙虾正餐",
+      "imageUrl": "../image/hoshino_leaf/material/lobsterdinner.png"
+    },
+    "milkywhites": {
+      "name": "乳白物",
+      "imageUrl": "../image/hoshino_leaf/material/milkywhites.png"
+    },
+    "goatmilk": {
+      "name": "带电的羊奶",
+      "imageUrl": "../image/hoshino_leaf/material/goatmilk.png"
+    },
+    "corn": {
+      "name": "玉米",
+      "imageUrl": "../image/hoshino_leaf/material/corn.png"
+    }
+  }
+}

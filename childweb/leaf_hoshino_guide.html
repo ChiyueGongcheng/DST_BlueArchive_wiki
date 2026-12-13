@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script>
+        // 兼容拆页前收藏的委托和商店链接。
+        if (location.hash === '#task') location.replace('./leaf_hoshino_task.html' + location.search);
+        if (location.hash === '#shop') location.replace('./leaf_hoshino_shop.html' + location.search);
+    </script>
+    <title>玩法指南 | 小鸟游星野（葉）</title>
+    <link rel="icon" type="image/png" href="../image/main_logo.png">
+    <link rel="stylesheet" href="../css/wiki-icons.css">
+    <link rel="stylesheet" href="../css/character.css">
+    <link rel="stylesheet" href="../css/utils.css">
+    <link rel="stylesheet" href="../css/ba-theme.css">
+    <link rel="stylesheet" href="./leaf_hoshino_data/leaf.css">
+    <link rel="stylesheet" href="../css/settings.css">
+    <script src="../wiki-settings.js"></script>
+    <script type="module" src="../css/ba/ba-effects-upstream.js"></script>
+</head>
+<body class="ba-theme wiki-article" data-ba-effects="3">
+    <aside class="sidebar">
+        <div class="sidebar-header"><i class="fas fa-book-open"></i><h2>知识库导航</h2></div>
+        <nav class="menu" aria-label="知识库导航">
+            <div class="menu-category">
+                <a href="./leaf_hoshino.html" class="menu-item"><i class="fas fa-user"></i><span>人物<span class="lh-long">详情</span></span></a>
+                <div class="submenu">
+                    <a href="./leaf_hoshino.html#data"><div class="submenu-item">面板数据</div></a>
+                    <a href="./leaf_hoshino.html#ability"><div class="submenu-item">角色被动</div></a>
+                    <a href="./leaf_hoshino.html#info"><div class="submenu-item">信息</div></a>
+                    <a href="./leaf_hoshino.html#skill"><div class="submenu-item">角色技能</div></a>
+                    <a href="./leaf_hoshino.html#item"><div class="submenu-item">物品总览</div></a>
+                </div>
+            </div>
+            <div class="menu-category">
+                <a href="./leaf_hoshino_item.html" class="menu-item"><i class="fas fa-briefcase"></i><span>物品<span class="lh-long">详情</span></span></a>
+            </div>
+            <div class="menu-category">
+                <a href="./leaf_hoshino_cards.html" class="menu-item"><i class="fas fa-book"></i><span>卡牌<span class="lh-long">与套装</span></span></a>
+                <div class="submenu">
+                    <a href="./leaf_hoshino_cards.html#cards"><div class="submenu-item">卡牌图鉴</div></a>
+                    <a href="./leaf_hoshino_cards.html#pack"><div class="submenu-item">神秘核心</div></a>
+                    <a href="./leaf_hoshino_cards.html#sets"><div class="submenu-item">套装</div></a>
+                </div>
+            </div>
+            <div class="menu-category">
+                <a href="./leaf_hoshino_task.html" class="menu-item"><i class="fas fa-clipboard-check"></i><span>委托<span class="lh-long">清单</span></span></a>
+            </div>
+            <div class="menu-category">
+                <a href="./leaf_hoshino_shop.html" class="menu-item"><i class="fas fa-store"></i><span>商店<span class="lh-long">货架</span></span></a>
+            </div>
+            <div class="menu-category active-category">
+                <button type="button" class="menu-item"><i class="fas fa-mask"></i><span>玩法<span class="lh-long">指南</span></span></button>
+                <div class="submenu">
+                    <a href="#level"><div class="submenu-item active-page">等级</div></a>
+                    <a href="#drone"><div class="submenu-item">白子的无人机</div></a>
+                    <a href="#fortune"><div class="submenu-item">阿罗娜每日一签</div></a>
+                    <a href="#drill"><div class="submenu-item">战术演习</div></a>
+                </div>
+            </div>
+            <div class="menu-category">
+                <a href="./leaf_hoshino_developer.html" class="menu-item"><i class="fas fa-coffee"></i><span>关于<span class="lh-long">作者</span></span></a>
+            </div>
+        </nav>
+    </aside>
+    <main class="main-content">
+        <div class="content-container">
+            <header class="content-header">
+                <h1>玩法指南</h1>
+                <a class="guide-owner" href="./leaf_hoshino.html"><img src="../image/ba/faces/swimsuit.webp" alt="">小鸟游星野（葉）</a>
+                <a href="../index.html" id="icon-btn" aria-label="返回首页"><i class="fas fa-home"></i></a>
+            </header>
+            <div class="wiki-content">
+                <h2 id="level">等级</h2>
+                <p>星野的初始等级为<b>1级</b>，默认最高可以升到<b>50级</b>。从1级升到2级需要<b>100点经验</b>。</p>
+                <ul>
+                    <li>每次进食，或是砍倒一棵树、挖完一块岩石时，获得<b>1点经验</b>。</li>
+                    <li>每次消耗材料制作物品或建造建筑时，获得<b>1点经验</b>。</li>
+                    <li>每次采集时，获得<b>1点经验</b>及当前等级升级所需经验的<b>0.1%</b>。</li>
+                    <li>周围<b>20单位距离</b>内，生命上限不低于<b>100</b>的生物死亡时，星野可以获得该生物生命上限<b>10%</b>的经验。<b>（玩家、远古织影者等除外）</b></li>
+                </ul>
+                <p>*可以在模组设置中更改<b>经验倍率和最高等级</b>。星野从2级开始，每升一级可以获得<b>1个</b> <a href="./leaf_hoshino_item.html?id=item_cards_pack"><b><u>神秘核心</u></b></a> 。</p>
+                <h2 id="drone">白子的无人机</h2>
+                <p>商店等级达到<b>1级</b>后，有概率刷出 <a href="./leaf_hoshino_item.html?id=building_white_drone_item"><b><u>白子的无人机</u></b></a> ，原价为<b>3700信用点</b>。放置后无人机会跟随玩家。</p>
+                <p>无人机初始提供<b>25个物品栏</b>，可以安装<b>3个模块</b>。安装极限增压模块后，最多可以安装<b>6个模块</b>。</p>
+                <ul>
+                    <li><a href="./leaf_hoshino_item.html?id=drone_module_portable"><b><u>便携制作模块</u></b></a>　使用无人机货舱内的材料制作物品。</li>
+                    <li><a href="./leaf_hoshino_item.html?id=drone_module_warp"><b><u>跃迁模块</u></b></a>　在地图上记录最多<b>3</b>个跃迁点。</li>
+                    <li><a href="./leaf_hoshino_item.html?id=drone_module_storage"><b><u>超级存储模块</u></b></a>　将货舱增加到<b>49</b>格。</li>
+                    <li><a href="./leaf_hoshino_item.html?id=drone_module_shield"><b><u>爆炸护盾模块</u></b></a>　每<b>2</b>分钟为周围的玩家提供<b>1</b>层爆炸护盾。</li>
+                    <li><a href="./leaf_hoshino_item.html?id=drone_module_orbital"><b><u>天基炮模块</u></b></a>　对选中的位置进行轰击，冷却时间为<b>8</b>分钟。</li>
+                    <li><a href="./leaf_hoshino_item.html?id=drone_module_infinite"><b><u>无限供能模块</u></b></a>　无人机不再消耗燃料。</li>
+                    <li><a href="./leaf_hoshino_item.html?id=drone_module_fertilize"><b><u>施肥模块</u></b></a>　使用货舱内的肥料为作物施肥。</li>
+                    <li><a href="./leaf_hoshino_item.html?id=drone_module_watering"><b><u>浇水模块</u></b></a>　给干燥的农田浇水。</li>
+                    <li><a href="./leaf_hoshino_item.html?id=drone_module_overclock"><b><u>极限增压模块</u></b></a>　将模块栏增加到<b>6</b>格。</li>
+                    <li><a href="./leaf_hoshino_item.html?id=drone_module_delivery"><b><u>货物配送模块</u></b></a>　向同一世界的其他玩家配送最多<b>9</b>格物品。</li>
+                    <li><a href="./leaf_hoshino_item.html?id=drone_module_guidance"><b><u>制导模块</u></b></a>　无人机可以自动攻击。</li>
+                    <li><a href="./leaf_hoshino_item.html?id=drone_module_gathering"><b><u>自动采集模块</u></b></a>　无人机可以自动采集和播种。</li>
+                    <li><a href="./leaf_hoshino_item.html?id=drone_module_commissions"><b><u>委托接收模块</u></b></a>　可以直接打开阿拜多斯委托栏。</li>
+                </ul>
+                <h2 id="fortune">阿罗娜每日一签</h2>
+                <p>每天可以签名抽签<b>1次</b>。抽到<b>彩光、金光、蓝光</b>的概率分别为<b>15%、35%、50%</b>。连续抽到<b>3次蓝光</b>后，下一次必定为<b>彩光</b>。</p>
+                <table class="wiki-table">
+                    <thead><tr><th scope="col">品质</th><th scope="col">签文</th><th scope="col">效果</th></tr></thead>
+                    <tbody>
+                        <tr><td>彩光</td><td>阿拜多斯大促</td><td>获得300信用点，今天商店内的物品打七折。</td></tr>
+                        <tr><td>彩光</td><td>海滨大丰收</td><td>今天大虎海边炸鱼的冷却时间减半，每次击杀额外获得35信用点。</td></tr>
+                        <tr><td>彩光</td><td>临战状态</td><td>今天伤害+30%，移动速度+20%，获得2点固定减伤。</td></tr>
+                        <tr><td>彩光</td><td>天降宝物</td><td>接下来的30秒内会下宝物雨，靠近快要落地的礼物即可接住。</td></tr>
+                        <tr><td>金光</td><td>信用点滚滚来</td><td>获得150信用点，今天每次击杀额外获得20信用点。</td></tr>
+                        <tr><td>金光</td><td>什亭超频</td><td>获得1次卡牌刷新次数，今天每击杀1只BOSS额外获得1次。</td></tr>
+                        <tr><td>金光</td><td>灵光一闪</td><td>获得1个5选1的神秘核心。</td></tr>
+                        <tr><td>金光</td><td>轻风午后</td><td>恢复30%的生命值和理智值，今天移动速度+12%，砍树、挖矿、锤东西的效率+50%。</td></tr>
+                        <tr><td>蓝光</td><td>经典九蓝一金</td><td>获得60信用点和2份小零食。</td></tr>
+                        <tr><td>蓝光</td><td>阿罗娜的便签</td><td>获得80信用点，今天移动速度+5%。</td></tr>
+                        <tr><td>蓝光</td><td>摸鱼也挺好</td><td>恢复20点理智值，获得50信用点。</td></tr>
+                    </tbody>
+                </table>
+                <h2 id="drill">战术演习</h2>
+                <p>星野可以在<b>炼金引擎</b>旁制作 <a href="./leaf_hoshino_item.html?id=tactical_drill_terminal"><b><u>阿拜多斯战术演习终端</u></b></a> 。选择模式和难度后有<b>12秒</b>的组队时间，第一波演习开始后其他玩家无法加入。</p>
+                <table class="wiki-table">
+                    <thead><tr><th scope="col">演习模式</th><th scope="col">S级要求</th><th scope="col">基础信用点</th><th scope="col">基础经验</th></tr></thead>
+                    <tbody>
+                        <tr><td>常规波次演习</td><td>6分钟内完成5波</td><td>240</td><td>500点+10%</td></tr>
+                        <tr><td>传奇车轮战</td><td>15分钟内完成3场</td><td>480</td><td>1200点+20%</td></tr>
+                        <tr><td>无限生存演习</td><td>至少完成6波，平均每波用时不超过100秒</td><td>每波60</td><td>每波135点+2%</td></tr>
+                    </tbody>
+                </table>
+                <p>演习有<b>5种难度</b>，奖励倍率依次为<b>1、2、4、7、10倍</b>。常规波次演习和传奇车轮战会按完成进度结算奖励。无限生存演习每通过<b>5波</b>提高一次难度。</p>
+                <p>评价为<b>S、A、B</b>时，分别获得<b>100%、80%、60%</b>的奖励。获得S级评价或在无限生存演习中通过<b>6波</b>还会获得卡包。</p>
+                <p>*使用<b>战术撤离信标</b>可以离开演习场。</p>
+            </div>
+        </div>
+    </main>
+    <script src="./nav.js"></script>
+    <script src="./guide.js"></script>
+</body>
+</html>

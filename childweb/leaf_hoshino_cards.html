@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>卡牌与套装 | 小鸟游星野（葉）</title>
+    <link rel="icon" type="image/png" href="../image/main_logo.png">
+    <link rel="stylesheet" href="../css/wiki-icons.css">
+    <link rel="stylesheet" href="../css/character.css">
+    <link rel="stylesheet" href="../css/utils.css">
+    <link rel="stylesheet" href="../css/ba-theme.css">
+    <link rel="stylesheet" href="./leaf_hoshino_data/leaf.css">
+    <link rel="stylesheet" href="../css/settings.css">
+    <script src="../wiki-settings.js"></script>
+    <script type="module" src="../css/ba/ba-effects-upstream.js"></script>
+</head>
+<body class="ba-theme wiki-article" data-ba-effects="3">
+    <aside class="sidebar">
+        <div class="sidebar-header"><i class="fas fa-book-open"></i><h2>知识库导航</h2></div>
+        <nav class="menu" aria-label="知识库导航">
+            <div class="menu-category">
+                <a href="./leaf_hoshino.html" class="menu-item"><i class="fas fa-user"></i><span>人物<span class="lh-long">详情</span></span></a>
+                <div class="submenu">
+                    <a href="./leaf_hoshino.html#data"><div class="submenu-item">面板数据</div></a>
+                    <a href="./leaf_hoshino.html#ability"><div class="submenu-item">角色被动</div></a>
+                    <a href="./leaf_hoshino.html#info"><div class="submenu-item">信息</div></a>
+                    <a href="./leaf_hoshino.html#skill"><div class="submenu-item">角色技能</div></a>
+                    <a href="./leaf_hoshino.html#item"><div class="submenu-item">物品总览</div></a>
+                </div>
+            </div>
+            <div class="menu-category">
+                <a href="./leaf_hoshino_item.html" class="menu-item"><i class="fas fa-briefcase"></i><span>物品<span class="lh-long">详情</span></span></a>
+            </div>
+            <div class="menu-category active-category">
+                <button type="button" class="menu-item"><i class="fas fa-book"></i><span>卡牌<span class="lh-long">与套装</span></span></button>
+                <div class="submenu">
+                    <a href="#cards"><div class="submenu-item active-page">卡牌图鉴</div></a>
+                    <a href="#pack"><div class="submenu-item">神秘核心</div></a>
+                    <a href="#sets"><div class="submenu-item">套装</div></a>
+                </div>
+            </div>
+            <div class="menu-category">
+                <a href="./leaf_hoshino_task.html" class="menu-item"><i class="fas fa-clipboard-check"></i><span>委托<span class="lh-long">清单</span></span></a>
+            </div>
+            <div class="menu-category">
+                <a href="./leaf_hoshino_shop.html" class="menu-item"><i class="fas fa-store"></i><span>商店<span class="lh-long">货架</span></span></a>
+            </div>
+            <div class="menu-category">
+                <a href="./leaf_hoshino_guide.html" class="menu-item"><i class="fas fa-mask"></i><span>玩法<span class="lh-long">指南</span></span></a>
+                <div class="submenu">
+                    <a href="./leaf_hoshino_guide.html#level"><div class="submenu-item">等级</div></a>
+                    <a href="./leaf_hoshino_guide.html#drone"><div class="submenu-item">白子的无人机</div></a>
+                    <a href="./leaf_hoshino_guide.html#fortune"><div class="submenu-item">阿罗娜每日一签</div></a>
+                    <a href="./leaf_hoshino_guide.html#drill"><div class="submenu-item">战术演习</div></a>
+                </div>
+            </div>
+            <div class="menu-category">
+                <a href="./leaf_hoshino_developer.html" class="menu-item"><i class="fas fa-coffee"></i><span>关于<span class="lh-long">作者</span></span></a>
+            </div>
+        </nav>
+    </aside>
+    <main class="main-content">
+        <div class="content-container">
+            <header class="content-header">
+                <h1>卡牌与套装</h1>
+                <a class="guide-owner" href="./leaf_hoshino.html"><img src="../image/ba/faces/swimsuit.webp" alt="">小鸟游星野（葉）</a>
+                <a href="../index.html" id="icon-btn" aria-label="返回首页"><i class="fas fa-home"></i></a>
+            </header>
+            <div class="wiki-content">
+                <nav class="lh-jumps" aria-label="星野图鉴">
+                    <a href="#cards" aria-current="page"><img src="../image/hoshino_leaf/hoshino_item_cards_pack.png" alt="">卡牌图鉴</a>
+                    <a href="./leaf_hoshino_task.html"><img src="../image/hoshino_leaf/hoshino_building_task_board.png" alt="">委托清单</a>
+                    <a href="./leaf_hoshino_shop.html"><img src="../image/hoshino_leaf/hoshino_building_shop24.png" alt="">商店货架</a>
+                </nav>
+                <h2 id="cards"><span id="white"></span><span id="golden"></span><span id="colourful"></span><span id="black"></span>卡牌图鉴</h2>
+                <section class="lh-index" data-kind="cards" aria-label="卡牌图鉴">
+                    <div class="lh-grid">
+                        <article data-grade="白色" data-tag="生存">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/max_health_up_15.webp" alt=""></div>
+                            <div><small>白色 · 生存</small><h4>生命上限</h4><div><b>（固有）</b>自身生命上限<b>+9</b>。</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="生存">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/max_sanity_up_10.webp" alt=""></div>
+                            <div><small>白色 · 生存</small><h4>理智上限</h4><div><b>（固有）</b>自身理智上限<b>+10</b>。</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="生存">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/max_hunger_up_8.webp" alt=""></div>
+                            <div><small>白色 · 生存</small><h4>饱食度上限</h4><div><b>（固有）</b>自身饱食度上限<b>+12</b>。</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="探索">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/speed_up_2_percent.webp" alt=""></div>
+                            <div><small>白色 · 探索</small><h4>移动速度</h4><div>自身移动速度<b>+2%</b>。</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="战斗">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/damage_mult_up_4_percent.webp" alt=""></div>
+                            <div><small>白色 · 战斗</small><h4>攻击伤害</h4><div>自身攻击伤害<b>+2%</b>。</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="生存">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/hunger_down_mult_down_3_percent.webp" alt=""></div>
+                            <div><small>白色 · 生存</small><h4>饱食度消耗</h4><div>饱食度的自然消耗速度降低<b>3%</b>。</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="探索">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/exp_up_mult_up_10_percent.webp" alt=""></div>
+                            <div><small>白色 · 探索</small><h4>日积月累</h4><div>获得的经验增加<b>10%</b>。</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="资源">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""></div>
+                            <div><small>白色 · 资源</small><h4>好东西!</h4><div>随机获得<b>1件</b>原版BOSS的掉落物。</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="战斗">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""></div>
+                            <div><small>白色 · 战斗</small><h4>神秘仪式</h4><div>在星野身边随机召唤<b>1只</b>生物。</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="卡牌">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""></div>
+                            <div><small>白色 · 卡牌</small><h4>透支</h4><div>剩余的每张候选卡牌都会变成同颜色的<b>1</b>选<b>1</b>卡包，接下来<b>2次</b>升级不会获得神秘核心。</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="战斗">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/damage_mult_up_10_percent_and_sanity_down.webp" alt=""></div>
+                            <div><small>白色 · 战斗</small><h4>邪咒</h4><div>自身攻击伤害<b>+5%</b>。接下来<b>2天</b>内，每次失去理智值时会失去等量的生命值。</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="战斗">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/counter_damage.webp" alt=""></div>
+                            <div><small>白色 · 战斗</small><h4>荆棘</h4><div><b>（固有）</b>受到攻击时对攻击自己的生物造成<b>10点</b>伤害。</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="资源">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""></div>
+                            <div><small>白色 · 资源</small><h4>白日梦</h4><div>随机传送到一个位置后原地睡觉，睡觉时每秒获得<b>6信用点</b>，直到睡醒。</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="生存">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/armor_down_blocker_percent.webp" alt=""></div>
+                            <div><small>白色 · 生存</small><h4>避重就轻</h4><div>受到攻击时有<b>8%</b>的概率不消耗护甲耐久。</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="生存">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/armor_planar_defense.webp" alt=""></div>
+                            <div><small>白色 · 生存</small><h4>防暴盾牌</h4><div>自身位面防御<b>+2</b>。</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="资源">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""></div>
+                            <div><small>白色 · 资源</small><h4>尤里卡</h4><div>随机获得<b>1张</b>蓝图。</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="卡牌">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/rare_cards_appearance_weight.webp" alt=""></div>
+                            <div><small>白色 · 卡牌</small><h4>好运</h4><div>金色卡牌的权重<b>+0.3</b>，彩色卡牌的权重<b>+0.01</b>。</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="资源">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/probability_of_returning_full_recipe.webp" alt=""></div>
+                            <div><small>白色 · 资源</small><h4>巧匠</h4><div>制作物品时有<b>1%</b>的概率返还制作材料（最高<b>50%</b>）。</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="随从">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/summon_rocky.webp" alt=""></div>
+                            <div><small>白色 · 随从</small><h4>石虾助我！</h4><div>获得<b>1只</b>永久跟随自己的石虾。</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="资源">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""></div>
+                            <div><small>白色 · 资源</small><h4>滚草成灾</h4><div>在星野身边生成<b>15个</b>风滚草。</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="战斗">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/weapon_damage_up_by_range.webp" alt=""></div>
+                            <div><small>白色 · 战斗</small><h4>格斗高手</h4><div>使用攻击距离小于等于<b>2单位距离</b>的武器时，攻击伤害<b>+12%</b>。</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="战斗">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/armored_warrior.webp" alt=""></div>
+                            <div><small>白色 · 战斗</small><h4>重装战士</h4><div>自身移动速度降低<b>10%</b>（最多降低<b>90%</b>），基础攻击伤害<b>+5%</b>，受到的伤害变为原来的<b>95%</b>。</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="战斗">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/moisture_and_dmg.webp" alt=""></div>
+                            <div><small>白色 · 战斗</small><h4>雨中漫步</h4><div>潮湿度大于<b>50</b>时，每层使星野的基础攻击伤害增加<b>10%</b>。（选择后从卡池中移除）</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="资源">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/road_of_pain.webp" alt=""></div>
+                            <div><small>白色 · 资源</small><h4>苦路</h4><div>每秒失去<b>10点</b>生命值、饱食度和理智值，直到其中一项降为<b>0</b>。每失去<b>1点</b>就会获得<b>2信用点</b>。</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="探索">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/halo_radius_up.webp" alt=""></div>
+                            <div><small>白色 · 探索</small><h4>电灯泡</h4><div>自身光环的光照半径增加<b>0.5单位距离</b>，可以叠加。</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="资源">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/kill_and_coins_up_thief.webp" alt=""></div>
+                            <div><small>白色 · 资源</small><h4>窃贼</h4><div>击杀生命上限大于<b>50</b>的生物时获得<b>2信用点</b>。（选择后从卡池中移除）</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="卡牌">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/the_tail_of_the_fart_cat.webp" alt=""></div>
+                            <div><small>白色 · 卡牌</small><h4>嗝屁猫的尾巴</h4><div>金色卡牌的权重<b>+1</b>，诅咒的权重<b>+0.5</b>。</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="随从">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/set_the_same_followers.webp" alt=""></div>
+                            <div><small>白色 · 随从</small><h4>形变</h4><div>将现有的随从变为同一种生物，恢复全部生命值并永久跟随自己。</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="资源">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/air_drop_support.webp" alt=""></div>
+                            <div><small>白色 · 资源</small><h4>空投支援</h4><div>接下来<b>3天</b>，每天都会从天上掉下来<b>1个</b>物资支援包（重复选择会延长持续时间）。</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="资源">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/trading_master_pigking_and_gems.webp" alt=""></div>
+                            <div><small>白色 · 资源</small><h4>交易高手</h4><div>与猪王交易时有<b>2.5%</b>的概率额外获得<b>1颗</b>红宝石、蓝宝石或紫宝石（最高<b>100%</b>）。</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="探索">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/mark_moon_land_and_ancient_land.webp" alt=""></div>
+                            <div><small>白色 · 探索</small><h4>似曾相识</h4><div>在地图上标记月岛或远古遗迹的位置。（选择后从卡池中移除）</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="生存">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/experimental_therapy.webp" alt=""></div>
+                            <div><small>白色 · 生存</small><h4>实验性疗法</h4><div><b>（固有）</b>在生命上限、理智上限、饱食度上限、移动速度、攻击伤害和位面防御中随机增加<b>4</b>项，降低<b>2</b>项。</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="技能">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/energy_distribution.webp" alt=""></div>
+                            <div><small>白色 · 技能</small><h4>精力分配</h4><div>使用技能时有<b>10%</b>的概率返还<b>1点</b>COST，最多叠加<b>5层</b>。</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="战斗">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/purifying_light.webp" alt=""></div>
+                            <div><small>白色 · 战斗</small><h4>净化之光</h4><div>每<b>0.2秒</b>使周围<b>6单位距离</b>内的敌人失去<b>1点</b>生命值（重复选择伤害叠加）。</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="生存">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/energy_burst.webp" alt=""></div>
+                            <div><small>白色 · 生存</small><h4>活力迸发</h4><div>回满生命值、饱食度和理智值，自身攻击伤害<b>+50%</b>，持续<b>5分钟</b>。</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="卡牌">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/sacrifice_white.webp" alt=""></div>
+                            <div><small>白色 · 卡牌</small><h4>祭品</h4><div>三维上限各降低<b>10点</b>，移动速度和攻击伤害降低<b>5%</b>，获得<b>30次</b>卡牌刷新次数。</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="资源">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/workday.webp" alt=""></div>
+                            <div><small>白色 · 资源</small><h4>工作日</h4><div>当天额外获得<b>5次</b>委托刷新次数。</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="战斗">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/active_by_night_dormant_by_day.webp" alt=""></div>
+                            <div><small>白色 · 战斗</small><h4>昼伏夜出</h4><div>白天攻击伤害和移动速度降低<b>10%</b>，夜晚攻击伤害和移动速度提高<b>30%</b>。（选择后从卡池中移除）</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="随从">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/strengthen_followers.webp" alt=""></div>
+                            <div><small>白色 · 随从</small><h4>爪牙</h4><div>现有的随从生命上限<b>+100</b>，攻击力<b>+17</b>，并恢复<b>100点</b>生命值。</div></div>
+                        </article>
+                        <article data-grade="白色" data-tag="战斗">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_white.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/ghost_revenge.webp" alt=""></div>
+                            <div><small>白色 · 战斗</small><h4>复仇</h4><div>星野变成鬼魂后，作祟生物会对其造成<b>40点</b>伤害（重复选择伤害叠加）。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="卡牌">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/card_arcane_transmute.webp" alt=""></div>
+                            <div><small>金色 · 卡牌</small><h4>奥术变易</h4><div>消耗<b>1次</b>卡牌刷新次数，将其中<b>1张</b>候选卡牌换成另一张同颜色的卡牌。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="卡牌">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/more_default_selectting_cards.webp" alt=""></div>
+                            <div><small>金色 · 卡牌</small><h4>多多益善</h4><div>使用神秘核心时额外出现<b>1张</b>候选卡牌，最多为<b>5</b>选<b>1</b>。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="资源">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/returning_half_recipe_by_count.webp" alt=""></div>
+                            <div><small>金色 · 资源</small><h4>星野的精算</h4><div>每天第一次制作物品时返还一半的材料（向下取整）。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="资源">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/card_shop_refresh_count.webp" alt=""></div>
+                            <div><small>金色 · 资源</small><h4>精选</h4><div>每天可以额外免费刷新<b>1次</b>商店。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="生存">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/a_lifesaver.webp" alt=""></div>
+                            <div><small>金色 · 生存</small><h4>救命稻草</h4><div><b>（固有）</b>死亡时随机传送到一个位置，恢复<b>10%</b>的生命值，触发后消耗<b>1层</b>。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="卡牌">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/cards_refresh_num.webp" alt=""></div>
+                            <div><small>金色 · 卡牌</small><h4>再来亿次</h4><div><b>（固有）</b>获得<b>15次</b>卡牌刷新次数。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="资源">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/buff_health_down_and_coins_up.webp" alt=""></div>
+                            <div><small>金色 · 资源</small><h4>焉知非福</h4><div>接下来<b>6分钟</b>内，每次失去生命值时获得<b>10信用点</b>。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="卡牌">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/the_rsistance_of_horus.webp" alt=""></div>
+                            <div><small>金色 · 卡牌</small><h4>荷鲁斯的抗争</h4><div>获得<b>3个</b>神秘核心，此后使用神秘核心时减少<b>1张</b>候选卡牌。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="资源">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/give_me_some_money.webp" alt=""></div>
+                            <div><small>金色 · 资源</small><h4>我将富有</h4><div>获得<b>5555信用点</b>，同时获得诅咒「凡庸」。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="战斗">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""></div>
+                            <div><small>金色 · 战斗</small><h4>我必凯旋</h4><div><b>（固有）</b>随机召唤<b>1只</b>生命上限和攻击力均为原来<b>3倍</b>的BOSS，击杀后获得<b>1个</b>金色<b>3</b>选<b>1</b>卡包。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="生存">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/card_temperature_locker.webp" alt=""></div>
+                            <div><small>金色 · 生存</small><h4>寒暑不侵</h4><div>恒温<b>15天</b>。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="卡牌">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""></div>
+                            <div><small>金色 · 卡牌</small><h4>七弦</h4><div>获得<b>7个</b>结果相同的白色<b>1</b>选<b>1</b>卡包，有<b>20%</b>的概率获得诅咒「键山雏」。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="卡牌">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""></div>
+                            <div><small>金色 · 卡牌</small><h4>点金之手</h4><div>获得<b>1个</b>金色<b>3</b>选<b>1</b>卡包。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="卡牌">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""></div>
+                            <div><small>金色 · 卡牌</small><h4>竭泽</h4><div>获得<b>5000信用点</b>，随机清空生命、理智、饱食度、移速、经验、攻击、阵营减伤、反伤或位面防御中的<b>1</b>项加成。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="生存">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/health_penalty_blocker.webp" alt=""></div>
+                            <div><small>金色 · 生存</small><h4>坚毅</h4><div>清除生命上限惩罚（黑血），且以后不会再受到生命上限惩罚。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="生存">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/health_auto_up.webp" alt=""></div>
+                            <div><small>金色 · 生存</small><h4>基沃托斯超人</h4><div>每<b>10秒</b>恢复<b>1点</b>生命值。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="战斗">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/direct_kill_target.webp" alt=""></div>
+                            <div><small>金色 · 战斗</small><h4>最高神秘</h4><div>攻击生命值低于<b>70%</b>的生物时，有<b>0.1%</b>的概率直接击杀该生物（重复选择概率叠加）。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="卡牌">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""></div>
+                            <div><small>金色 · 卡牌</small><h4>甘露</h4><div>获得<b>1瓶</b>曼德拉草浓缩液。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="技能">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/unlock_spell_normal_ex.webp" alt=""></div>
+                            <div><small>金色 · 技能</small><h4>战术镇压</h4><div>解锁普通形态的「战术镇压」。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="技能">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/unlock_spell_swimming_ex.webp" alt=""></div>
+                            <div><small>金色 · 技能</small><h4>水上支援</h4><div>解锁泳装形态的「水上支援」。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="技能">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/unlock_spell_all_normal.webp" alt=""></div>
+                            <div><small>金色 · 技能</small><h4>普通形态技能</h4><div>解锁普通形态的所有普通技能。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="技能">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/unlock_spell_all_swimming.webp" alt=""></div>
+                            <div><small>金色 · 技能</small><h4>泳装形态技能</h4><div>解锁泳装形态的所有普通技能。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="生存">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/armor_damage_type_resist.webp" alt=""></div>
+                            <div><small>金色 · 生存</small><h4>抵抗</h4><div>来自暗影阵营和月亮阵营的伤害降低<b>8%</b>。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="生存">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/halth_sanity_hunger_max_up_20.webp" alt=""></div>
+                            <div><small>金色 · 生存</small><h4>三维上限</h4><div><b>（固有）</b>生命上限、饱食度上限和理智上限各增加<b>20点</b>。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="战斗">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/speed_up_and_damage_up_6_10.webp" alt=""></div>
+                            <div><small>金色 · 战斗</small><h4>移速与攻击</h4><div>自身移动速度<b>+3%</b>，基础攻击伤害<b>+5%</b>。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="生存">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/damage_taken_mult_6.webp" alt=""></div>
+                            <div><small>金色 · 生存</small><h4>基础减伤</h4><div>自身基础减伤<b>+6%</b>（最高<b>60%</b>）。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="战斗">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/collecting_fetish.webp" alt=""></div>
+                            <div><small>金色 · 战斗</small><h4>收集癖</h4><div>每拥有<b>1个</b>卡牌词条，攻击伤害增加<b>1%</b>。（选择后从卡池中移除）</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="战斗">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/substantive_strike.webp" alt=""></div>
+                            <div><small>金色 · 战斗</small><h4>实质打击</h4><div>攻击倍率减半，每次攻击使目标额外失去生命值，基础值为<b>50点</b>，随星野等级提高而增加。（选择后从卡池中移除）</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="战斗">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/war_chariot.webp" alt=""></div>
+                            <div><small>金色 · 战斗</small><h4>战车</h4><div>与敌对生物接触时，每<b>0.3秒</b>对其造成<b>10点</b>伤害（重复选择伤害叠加）。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="卡牌">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/burdened_forward.webp" alt=""></div>
+                            <div><small>金色 · 卡牌</small><h4>负重前行</h4><div>每获得<b>1个</b>诅咒，获得<b>1个</b>神秘核心。（选择后从卡池中移除）</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="卡牌">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/seek_good_avoid_bad.webp" alt=""></div>
+                            <div><small>金色 · 卡牌</small><h4>趋吉避凶</h4><div>翻开带有诅咒的卡包时，可以分辨出哪张是诅咒。（选择后从卡池中移除）</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="生存">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/nine_lives_cat.webp" alt=""></div>
+                            <div><small>金色 · 生存</small><h4>嗝屁猫</h4><div>死亡后立即复活，最多触发<b>9次</b>。同时获得诅咒「无实体」。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="生存">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/cat_amulet.webp" alt=""></div>
+                            <div><small>金色 · 生存</small><h4>嗝屁猫的项圈</h4><div>死亡时有<b>50%</b>的概率立即复活。（选择后从卡池中移除）</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="生存">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/cat_hand.webp" alt=""></div>
+                            <div><small>金色 · 生存</small><h4>嗝屁猫的爪子</h4><div><b>（固有）</b>生命上限降低<b>40点</b>（至少保留<b>1点</b>），获得<b>3点</b>固定减伤。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="战斗">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/hell_contract.webp" alt=""></div>
+                            <div><small>金色 · 战斗</small><h4>地狱契约</h4><div>亲自击杀生物时有<b>66%</b>的概率获得两份掉落物，未触发时不会获得掉落物。（选择后从卡池中移除）</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="战斗">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/abaddon.webp" alt=""></div>
+                            <div><small>金色 · 战斗</small><h4>亚巴顿</h4><div>受到<b>50%</b>的生命上限惩罚，每扣除<b>5点</b>生命上限获得<b>1层</b>爆炸护盾。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="战斗">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/neatness_obsession.webp" alt=""></div>
+                            <div><small>金色 · 战斗</small><h4>洁癖</h4><div>基础攻击伤害<b>+75%</b>，生命上限<b>+75</b>。之后每获得<b>1个</b>词条，降低攻击倍率并减少<b>1点</b>生命上限。（选择后从卡池中移除）</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="战斗">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/coins_and_dmg_up.webp" alt=""></div>
+                            <div><small>金色 · 战斗</small><h4>貔貅</h4><div>每拥有<b>500信用点</b>，攻击伤害增加<b>1%</b>（最高<b>100%</b>）。（选择后从卡池中移除）</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="资源">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/gem_hunter.webp" alt=""></div>
+                            <div><small>金色 · 资源</small><h4>宝石猎人</h4><div>挖完一块岩石时有<b>5%</b>的概率获得<b>1颗</b>随机宝石（彩虹宝石除外，最高<b>50%</b>）。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="战斗">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/solitary_heaven_path.webp" alt=""></div>
+                            <div><small>金色 · 战斗</small><h4>独行天途</h4><div>周围<b>30单位距离</b>内没有友方单位时，每次造成伤害恢复<b>0.1点</b>COST，每秒额外恢复<b>0.04点</b>COST。（选择后从卡池中移除）</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="卡牌">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/destruction.webp" alt=""></div>
+                            <div><small>金色 · 卡牌</small><h4>破灭</h4><div>获得<b>1个</b>神秘核心，下一张激活的卡牌会从卡池中永久移除。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="战斗">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/block_monster_health_auto_up.webp" alt=""></div>
+                            <div><small>金色 · 战斗</small><h4>封眠</h4><div>受到星野伤害的生物无法再恢复生命值。（选择后从卡池中移除）</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="资源">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/air_drop_support_golden.webp" alt=""></div>
+                            <div><small>金色 · 资源</small><h4>援助补给</h4><div>接下来<b>10天</b>，每天都会从天上掉下来<b>1个</b>大号资源补给箱。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="战斗">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/pad_stone.webp" alt=""></div>
+                            <div><small>金色 · 战斗</small><h4>垫脚石</h4><div>自身的攻击倍率和移动速度倍率不会低于<b>1</b>。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="战斗">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/spring.webp" alt=""></div>
+                            <div><small>金色 · 战斗</small><h4>弹簧</h4><div>攻击倍率小于等于<b>1</b>时翻倍，大于等于<b>1.5</b>时降低<b>30%</b>。弹簧提供的倍率最高为<b>2</b>。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="战斗">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/global_counterattack.webp" alt=""></div>
+                            <div><small>金色 · 战斗</small><h4>全域反击</h4><div>「荆棘」的伤害翻倍，每次最多增加<b>100点</b>。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="资源">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/year_round.webp" alt=""></div>
+                            <div><small>金色 · 资源</small><h4>全年无休</h4><div>每天可以额外刷新<b>1次</b>委托（最多额外刷新<b>5次</b>）。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="随从">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/black_beggar.webp" alt=""></div>
+                            <div><small>金色 · 随从</small><h4>黑暗乞丐</h4><div>获得<b>1只</b>跟随自己的黑暗乞丐，给它吃可以恢复生命值的食物会获得随机效果。（选择后从卡池中移除）</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="战斗">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/the_eye_of_horus_finiteuses_down_block.webp" alt=""></div>
+                            <div><small>金色 · 战斗</small><h4>节约风气</h4><div>使用荷鲁斯之眼时有<b>15%</b>的概率不消耗耐久。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="生存">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/warly_eater_modules_unlock.webp" alt=""></div>
+                            <div><small>金色 · 生存</small><h4>汲取</h4><div>食物提供的三维恢复量变为原来的<b>2.5倍</b>，同时获得沃利挑食的效果。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="战斗">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/invincible_body.webp" alt=""></div>
+                            <div><small>金色 · 战斗</small><h4>霸体</h4><div>自身免疫僵直。（选择后从卡池中移除）</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="随从">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/supplication_butterfly.webp" alt=""></div>
+                            <div><small>金色 · 随从</small><h4>祈愿</h4><div>获得<b>1只</b>跟随自己的月蛾，月蛾会帮星野寻找宝藏。（选择后从卡池中移除）</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="探索">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/homecoming_invitation.webp" alt=""></div>
+                            <div><small>金色 · 探索</small><h4>归乡邀约</h4><div>将当前位置周围<b>30单位距离</b>内的区域设为「家」。范围内的建筑不会自燃，也不会被其他生物摧毁。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="技能">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/working_involution.webp" alt=""></div>
+                            <div><small>金色 · 技能</small><h4>内卷</h4><div>「高效率工作」的持续时间延长至<b>10分钟</b>。采集、砍伐、挖掘、照顾植物等动作额外获得<b>0.02%</b>的经验。（选择后从卡池中移除）</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="随从">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/follower_counter_damage.webp" alt=""></div>
+                            <div><small>金色 · 随从</small><h4>刺球阵</h4><div>随从受到星野以外的生物攻击时，使攻击者失去等同于「荆棘」层数的生命值。（选择后从卡池中移除）</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="卡牌">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/card_recycled_and_value_up.webp" alt=""></div>
+                            <div><small>金色 · 卡牌</small><h4>心能贿赂</h4><div>回收卡牌时提高三维上限，白色、金色、彩色卡牌分别提高<b>1</b>、<b>2</b>、<b>3点</b>。（选择后从卡池中移除）</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="生存">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/shield_optimization.webp" alt=""></div>
+                            <div><small>金色 · 生存</small><h4>存续</h4><div>获得<b>1层</b>爆炸护盾，触发爆炸护盾时有<b>10%</b>的概率不消耗层数（最高<b>50%</b>）。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="资源">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/hoshino_card_essence_extraction.webp" alt=""></div>
+                            <div><small>金色 · 资源</small><h4>精华提取</h4><div>挖完一块岩石时有<b>3%</b>的概率获得<b>1个</b>镒（最高<b>30%</b>）。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="随从">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/hoshino_card_mechanic.webp" alt=""></div>
+                            <div><small>金色 · 随从</small><h4>机械师</h4><div>发条生物不会主动攻击星野。交给发条生物齿轮可以永久雇佣它，每个齿轮使其攻击力和生命上限增加<b>20%</b>。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="资源">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/hoshino_card_salvage.webp" alt=""></div>
+                            <div><small>金色 · 资源</small><h4>拆解高手</h4><div>拆除或锤毁目标时有<b>1.5%</b>的概率获得<b>1件</b>灰色、蓝色或金色商店物品（最高<b>15%</b>）。</div></div>
+                        </article>
+                        <article data-grade="金色" data-tag="战斗">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_golden.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/hoshino_card_all_seeing_eye.webp" alt=""></div>
+                            <div><small>金色 · 战斗</small><h4>全视之眼</h4><div>BOSS会随机露出一个弱点，从弱点所在的方向攻击可以造成<b>4倍</b>真实伤害。</div></div>
+                        </article>
+                        <article data-grade="彩色" data-tag="战斗">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_colourful.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/card_purge.webp" alt=""></div>
+                            <div><small>彩色 · 战斗</small><h4>涤荡</h4><div>「净化之光」累计造成超过<b>50点</b>伤害后引发半径<b>5单位距离</b>的爆炸，造成<b>500</b>×层数的位面伤害并眩晕<b>5秒</b>，期间伤害转为真实伤害。冷却时间为<b>30秒</b>。</div></div>
+                        </article>
+                        <article data-grade="彩色" data-tag="生存">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_colourful.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/final_health_down_value_reduce.webp" alt=""></div>
+                            <div><small>彩色 · 生存</small><h4>并非钨合金棍</h4><div><b>（固有）</b>每次扣除生命值时少扣<b>1点</b>。</div></div>
+                        </article>
+                        <article data-grade="彩色" data-tag="战斗">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_colourful.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/i_have_expanded.webp" alt=""></div>
+                            <div><small>彩色 · 战斗</small><h4>我已膨胀</h4><div>三维上限各增加<b>300点</b>，基础攻击伤害翻倍，获得<b>80%</b>的减伤，无法再获得经验。</div></div>
+                        </article>
+                        <article data-grade="彩色" data-tag="战斗">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_colourful.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/kill_and_explode.webp" alt=""></div>
+                            <div><small>彩色 · 战斗</small><h4>照我以火</h4><div>击杀生物后引发半径<b>8单位距离</b>的爆炸，造成<b>200点</b>伤害。被爆炸击杀的生物也会触发该效果。</div></div>
+                        </article>
+                        <article data-grade="彩色" data-tag="卡牌">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_colourful.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/level_up_and_double_card_pack.webp" alt=""></div>
+                            <div><small>彩色 · 卡牌</small><h4>神秘解放</h4><div>每次升级额外获得<b>1个</b>神秘核心，同时有<b>10%</b>的概率获得<b>1个</b>随机诅咒。</div></div>
+                        </article>
+                        <article data-grade="彩色" data-tag="生存">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_colourful.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/absolute_defense.webp" alt=""></div>
+                            <div><small>彩色 · 生存</small><h4>绝对防御</h4><div>每<b>5秒</b>内失去的生命值不会超过生命上限的<b>20%</b>。</div></div>
+                        </article>
+                        <article data-grade="彩色" data-tag="卡牌">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_colourful.webp" alt=""></div>
+                            <div><small>彩色 · 卡牌</small><h4>金色传说</h4><div><b>（固有）</b>获得<b>5个</b>金色<b>1</b>选<b>1</b>卡包。</div></div>
+                        </article>
+                        <article data-grade="彩色" data-tag="生存">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_colourful.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/ruins_sheild_and_vengeance.webp" alt=""></div>
+                            <div><small>彩色 · 生存</small><h4>壁垒</h4><div>受到攻击后获得持续<b>4秒</b>的护盾，护盾存在时将敌人造成伤害的<b>5%</b>转化为自身的生命值（重复选择比例叠加）。</div></div>
+                        </article>
+                        <article data-grade="彩色" data-tag="战斗">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_colourful.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/void_throat.webp" alt=""></div>
+                            <div><small>彩色 · 战斗</small><h4>虚空之喉</h4><div>攻击时生成持续<b>3秒</b>的黑圈，接触黑圈的敌人会持续受到真实伤害。黑圈击杀生物时有<b>3%</b>的概率获得<b>1层</b>爆炸护盾。</div></div>
+                        </article>
+                        <article data-grade="彩色" data-tag="卡牌">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_colourful.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/chaos.webp" alt=""></div>
+                            <div><small>彩色 · 卡牌</small><h4>混沌</h4><div>所有颜色的卡牌权重变为相同，获得<b>2个</b>神秘核心。</div></div>
+                        </article>
+                        <article data-grade="彩色" data-tag="随从">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_colourful.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/sacrifice_colourful.webp" alt=""></div>
+                            <div><small>彩色 · 随从</small><h4>献祭</h4><div><b>（固有）</b>杀死自己所有的随从，每有<b>1只</b>随从死亡，获得<b>1个</b>金色<b>1</b>选<b>1</b>卡包。</div></div>
+                        </article>
+                        <article data-grade="彩色" data-tag="卡牌">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_colourful.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/judgment.webp" alt=""></div>
+                            <div><small>彩色 · 卡牌</small><h4>裁定</h4><div>回收的卡牌会从卡池中移除。每回收<b>1张</b>白色、金色、彩色卡牌，分别获得<b>100</b>、<b>300</b>、<b>900信用点</b>。（选择后从卡池中移除）</div></div>
+                        </article>
+                        <article data-grade="彩色" data-tag="生存">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_colourful.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/fate_continues.webp" alt=""></div>
+                            <div><small>彩色 · 生存</small><h4>命途不止</h4><div>受到致命伤害时，生命值恢复至<b>1点</b>并锁定<b>10秒</b>，冷却时间为<b>3分钟</b>。（选择后从卡池中移除）</div></div>
+                        </article>
+                        <article data-grade="彩色" data-tag="生存">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_colourful.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/raccoon_leaf.webp" alt=""></div>
+                            <div><small>彩色 · 生存</small><h4>狸猫树叶</h4><div>超过<b>1秒</b>没有进行任何操作时进入无敌状态，进行任意操作后解除。（选择后从卡池中移除）</div></div>
+                        </article>
+                        <article data-grade="彩色" data-tag="技能">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_colourful.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/breakthrough_aoe_destroy.webp" alt=""></div>
+                            <div><small>彩色 · 技能</small><h4>100KG</h4><div>「突破」可以破坏范围内的树木和矿石。（选择后从卡池中移除）</div></div>
+                        </article>
+                        <article data-grade="诅咒" data-tag="资源">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_black.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/max_daily_earn.webp" alt=""></div>
+                            <div><small>诅咒 · 资源</small><h4>依神紫苑</h4><div><b>（固有）</b>每天最多获得<b>300信用点</b>。</div></div>
+                        </article>
+                        <article data-grade="诅咒" data-tag="生存">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_black.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/eater_indigestion.webp" alt=""></div>
+                            <div><small>诅咒 · 生存</small><h4>消化不良</h4><div>食物提供的三维恢复量减半，扣除的数值不变。</div></div>
+                        </article>
+                        <article data-grade="诅咒" data-tag="生存">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_black.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/sleeping_bag_health_blocker.webp" alt=""></div>
+                            <div><small>诅咒 · 生存</small><h4>噩梦</h4><div>睡觉时无法恢复生命值。</div></div>
+                        </article>
+                        <article data-grade="诅咒" data-tag="资源">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_black.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/mediocre.webp" alt=""></div>
+                            <div><small>诅咒 · 资源</small><h4>凡庸</h4><div><b>（固有）</b>每天最多制作<b>6件</b>物品。</div></div>
+                        </article>
+                        <article data-grade="诅咒" data-tag="卡牌">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_black.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/keyhole_mountain_chick.webp" alt=""></div>
+                            <div><small>诅咒 · 卡牌</small><h4>键山雏</h4><div>白色卡牌的权重<b>+5</b>。</div></div>
+                        </article>
+                        <article data-grade="诅咒" data-tag="探索">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_black.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/amblyopia.webp" alt=""></div>
+                            <div><small>诅咒 · 探索</small><h4>弱视</h4><div>星野的部分视野会被遮挡。</div></div>
+                        </article>
+                        <article data-grade="诅咒" data-tag="资源">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_black.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/shop_price_increase.webp" alt=""></div>
+                            <div><small>诅咒 · 资源</small><h4>泛社会悖论</h4><div><b>（固有）</b>商店内物品的售价提高<b>10%</b>（向上取整）。</div></div>
+                        </article>
+                        <article data-grade="诅咒" data-tag="生存">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_black.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/bloodshed.webp" alt=""></div>
+                            <div><small>诅咒 · 生存</small><h4>流血</h4><div>受到伤害后每秒额外失去<b>1点</b>生命值，持续秒数等于本次损失的生命值（向上取整）。</div></div>
+                        </article>
+                        <article data-grade="诅咒" data-tag="生存">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_black.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/max_health_1.webp" alt=""></div>
+                            <div><small>诅咒 · 生存</small><h4>无实体</h4><div>自身生命值无法恢复到<b>1点</b>以上。</div></div>
+                        </article>
+                        <article data-grade="诅咒" data-tag="生存">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_black.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/force_night_sleep.webp" alt=""></div>
+                            <div><small>诅咒 · 生存</small><h4>嗜睡</h4><div>每到夜晚都会立即在原地睡觉。</div></div>
+                        </article>
+                        <article data-grade="诅咒" data-tag="战斗">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_black.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/only_epic_exp.webp" alt=""></div>
+                            <div><small>诅咒 · 战斗</small><h4>斗争之心</h4><div>只能通过击杀BOSS获得经验。</div></div>
+                        </article>
+                        <article data-grade="诅咒" data-tag="生存">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_black.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/hunger_auto_down_by_the_xth_power_of_2.webp" alt=""></div>
+                            <div><small>诅咒 · 生存</small><h4>反魂胃 八分饱</h4><div>每获得<b>1层</b>，饱食度的自然消耗速度翻倍。</div></div>
+                        </article>
+                        <article data-grade="诅咒" data-tag="生存">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_black.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/sanity_ever_zero.webp" alt=""></div>
+                            <div><small>诅咒 · 生存</small><h4>黑星</h4><div>理智值始终为<b>0</b>。</div></div>
+                        </article>
+                        <article data-grade="诅咒" data-tag="战斗">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_black.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/equipment_blocker.webp" alt=""></div>
+                            <div><small>诅咒 · 战斗</small><h4>咒印</h4><div>无法穿戴任何装备，持续<b>2天</b>。</div></div>
+                        </article>
+                        <article data-grade="诅咒" data-tag="生存">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_black.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/moisture_down_blocker.webp" alt=""></div>
+                            <div><small>诅咒 · 生存</small><h4>潮湿</h4><div>潮湿度无法降低。</div></div>
+                        </article>
+                        <article data-grade="诅咒" data-tag="资源">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_black.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/reduced_work_efficiency.webp" alt=""></div>
+                            <div><small>诅咒 · 资源</small><h4>虚弱</h4><div>工作效率降低<b>50%</b>。</div></div>
+                        </article>
+                        <article data-grade="诅咒" data-tag="资源">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_black.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/no_entry_kitchen.webp" alt=""></div>
+                            <div><small>诅咒 · 资源</small><h4>禁入厨房</h4><div>无法使用烹饪锅。</div></div>
+                        </article>
+                        <article data-grade="诅咒" data-tag="探索">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_black.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/thunder_thighs.webp" alt=""></div>
+                            <div><small>诅咒 · 探索</small><h4>霹雳大腿</h4><div>碰到的建筑会被摧毁，自身移动速度降低<b>25%</b>。</div></div>
+                        </article>
+                        <article data-grade="诅咒" data-tag="战斗">
+                            <div class="lh-art"><img loading="lazy" src="../image/hoshino_leaf/cards/card_black.webp" alt=""><img loading="lazy" src="../image/hoshino_leaf/cards/tower_curse.webp" alt=""></div>
+                            <div><small>诅咒 · 战斗</small><h4>塔之诅咒</h4><div>受到伤害时在周围<b>15单位距离</b>内随机生成<b>6个</b>已点燃的火药。</div></div>
+                        </article>
+                    </div>
+                </section>
+                <h2 id="pack">神秘核心</h2>
+                <p>星野右键使用 <a href="./leaf_hoshino_item.html?id=item_cards_pack"><b><u>神秘核心</u></b></a> 后，会随机出现<b>3张卡牌</b>，选择其中的<b>1张</b>即可获得该卡牌的效果。</p>
+                <ul>
+                    <li><strong>刷新：</strong> 星野初始拥有<b>10次</b>刷新次数。每消耗<b>1次</b>可以重新抽取这组卡牌。</li>
+                    <li><strong>回收：</strong> 放弃这组卡牌，按其中<b>品质最高的1张</b>返还刷新次数。白色返还<b>1次</b>，金色返还<b>3次</b>，彩色返还<b>9次</b>。</li>
+                    <li><strong>诅咒：</strong> 当这组卡牌中有诅咒时，<b>无法刷新或回收</b>。拥有<b>趋吉避凶</b>后可以辨认出诅咒。</li>
+                </ul>
+                <p>白色、金色、彩色和诅咒的初始权重分别为<b>100、7、0.3、0.6</b>。星野可以使用 <a href="./leaf_hoshino_item.html?id=item_fragments_of_divine_script"><b><u>神名文字碎片</u></b></a> 提高金色和彩色卡牌的权重。</p>
+                <p>*模组设置中默认<b>开启金色卡牌池，关闭彩色卡牌池</b>。使用 <a href="./leaf_hoshino_item.html?id=item_cards_pack_authority_to_unveil_secrets"><b><u>窥秘权柄</u></b></a> 可以从3张金色卡牌中选1张，使用 <a href="./leaf_hoshino_item.html?id=item_cards_pack_supreme_mystery"><b><u>最高神秘</u></b></a> 可以从3张彩色卡牌中选1张。</p>
+                <h2 id="sets">？？？</h2>
+                <p>不要打扰大叔睡觉哦~</p>
+                <div class="info-box lh-nap">
+                    <button type="button" aria-label="叫醒星野" aria-haspopup="dialog" aria-controls="set-viewer" disabled>
+                        <img src="../image/ba/faces/swimsuit.webp" width="52" height="52" alt="" draggable="false">
+                    </button>
+                    <p><strong>星野：</strong><span aria-live="polite">呼啊~老师，让大叔再睡五分钟嘛……</span></p>
+                </div>
+            </div>
+        </div>
+    </main>
+    <dialog class="lh-viewer lh-sets" id="set-viewer" aria-labelledby="set-title" aria-describedby="set-note" data-nosnippet>
+        <div>
+            <header>
+                <h3 id="set-title">唔……被老师发现啦~</h3>
+                <button type="button" aria-label="关闭并隐藏套装效果" autofocus>×</button>
+            </header>
+            <p id="set-note">选择套装查看效果，关闭弹窗后将重新隐藏。</p>
+            <div class="lh-effects"></div>
+        </div>
+    </dialog>
+    <script src="./nav.js"></script>
+    <script src="./leaf_hoshino_data/lists.js"></script>
+    <script src="./leaf_hoshino_data/sets.js"></script>
+    <script src="./guide.js"></script>
+</body>
+</html>

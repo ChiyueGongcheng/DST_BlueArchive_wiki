@@ -1,0 +1,1146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>商店货架 | 小鸟游星野（葉）</title>
+    <link rel="icon" type="image/png" href="../image/main_logo.png">
+    <link rel="stylesheet" href="../css/wiki-icons.css">
+    <link rel="stylesheet" href="../css/character.css">
+    <link rel="stylesheet" href="../css/utils.css">
+    <link rel="stylesheet" href="../css/ba-theme.css">
+    <link rel="stylesheet" href="./leaf_hoshino_data/leaf.css">
+    <link rel="stylesheet" href="../css/settings.css">
+    <script src="../wiki-settings.js"></script>
+    <script type="module" src="../css/ba/ba-effects-upstream.js"></script>
+</head>
+<body class="ba-theme wiki-article" data-ba-effects="3">
+    <aside class="sidebar">
+        <div class="sidebar-header"><i class="fas fa-book-open"></i><h2>知识库导航</h2></div>
+        <nav class="menu" aria-label="知识库导航">
+            <div class="menu-category">
+                <a href="./leaf_hoshino.html" class="menu-item"><i class="fas fa-user"></i><span>人物<span class="lh-long">详情</span></span></a>
+                <div class="submenu">
+                    <a href="./leaf_hoshino.html#data"><div class="submenu-item">面板数据</div></a>
+                    <a href="./leaf_hoshino.html#ability"><div class="submenu-item">角色被动</div></a>
+                    <a href="./leaf_hoshino.html#info"><div class="submenu-item">信息</div></a>
+                    <a href="./leaf_hoshino.html#skill"><div class="submenu-item">角色技能</div></a>
+                    <a href="./leaf_hoshino.html#item"><div class="submenu-item">物品总览</div></a>
+                </div>
+            </div>
+            <div class="menu-category">
+                <a href="./leaf_hoshino_item.html" class="menu-item"><i class="fas fa-briefcase"></i><span>物品<span class="lh-long">详情</span></span></a>
+            </div>
+            <div class="menu-category">
+                <a href="./leaf_hoshino_cards.html" class="menu-item"><i class="fas fa-book"></i><span>卡牌<span class="lh-long">与套装</span></span></a>
+                <div class="submenu">
+                    <a href="./leaf_hoshino_cards.html#cards"><div class="submenu-item">卡牌图鉴</div></a>
+                    <a href="./leaf_hoshino_cards.html#pack"><div class="submenu-item">神秘核心</div></a>
+                    <a href="./leaf_hoshino_cards.html#sets"><div class="submenu-item">套装</div></a>
+                </div>
+            </div>
+            <div class="menu-category">
+                <a href="./leaf_hoshino_task.html" class="menu-item"><i class="fas fa-clipboard-check"></i><span>委托<span class="lh-long">清单</span></span></a>
+            </div>
+            <div class="menu-category active-category">
+                <a href="./leaf_hoshino_shop.html" class="menu-item" aria-current="page"><i class="fas fa-store"></i><span>商店<span class="lh-long">货架</span></span></a>
+            </div>
+            <div class="menu-category">
+                <a href="./leaf_hoshino_guide.html" class="menu-item"><i class="fas fa-mask"></i><span>玩法<span class="lh-long">指南</span></span></a>
+                <div class="submenu">
+                    <a href="./leaf_hoshino_guide.html#level"><div class="submenu-item">等级</div></a>
+                    <a href="./leaf_hoshino_guide.html#drone"><div class="submenu-item">白子的无人机</div></a>
+                    <a href="./leaf_hoshino_guide.html#fortune"><div class="submenu-item">阿罗娜每日一签</div></a>
+                    <a href="./leaf_hoshino_guide.html#drill"><div class="submenu-item">战术演习</div></a>
+                </div>
+            </div>
+            <div class="menu-category">
+                <a href="./leaf_hoshino_developer.html" class="menu-item"><i class="fas fa-coffee"></i><span>关于<span class="lh-long">作者</span></span></a>
+            </div>
+        </nav>
+    </aside>
+    <main class="main-content">
+        <div class="content-container">
+            <header class="content-header">
+                <h1>商店货架</h1>
+                <a class="guide-owner" href="./leaf_hoshino.html"><img src="../image/ba/faces/swimsuit.webp" alt="">小鸟游星野（葉）</a>
+                <a href="../index.html" id="icon-btn" aria-label="返回首页"><i class="fas fa-home"></i></a>
+            </header>
+            <div class="wiki-content" id="shop">
+                <nav class="lh-jumps" aria-label="星野图鉴">
+                    <a href="./leaf_hoshino_cards.html"><img src="../image/hoshino_leaf/hoshino_item_cards_pack.png" alt="">卡牌图鉴</a>
+                    <a href="./leaf_hoshino_task.html"><img src="../image/hoshino_leaf/hoshino_building_task_board.png" alt="">委托清单</a>
+                    <a href="#shop" aria-current="page"><img src="../image/hoshino_leaf/hoshino_building_shop24.png" alt="">商店货架</a>
+                </nav>
+                <details>
+                    <summary><b>天使24与柴关拉面店的交易规则</b></summary>
+                    <p>在 <a href="./leaf_hoshino_item.html?id=building_shop24_pre"><b><u>天使24自动售货机</u></b></a> 中可以使用<b>信用点</b>和 <a href="./leaf_hoshino_item.html?id=item_blue_schist"><b><u>青辉石</u></b></a> 购买物品。右键点击物品栏中的青辉石可以将其存入商店。</p>
+                    <p>商店每天可以<b>免费刷新1次</b>，之后第一次刷新消耗<b>50信用点</b>，每次增加<b>50信用点</b>，最高为<b>500信用点</b>。</p>
+                    <p>天使24自动售货机初始为<b>0级</b>。依次使用 <a href="./leaf_hoshino_item.html?id=item_shop_level_up_chip_1"><b><u>商店升级芯片 lv 1</u></b></a>、<a href="./leaf_hoshino_item.html?id=item_shop_level_up_chip_2"><b><u>商店升级芯片 lv 2</u></b></a>、<a href="./leaf_hoshino_item.html?id=item_shop_level_up_chip_3"><b><u>商店升级芯片 lv 3</u></b></a> 可以提高商店等级。同一世界的售货机<b>共用商店等级</b>。</p>
+                    <p>*商品价格均为<b>未打折时的价格</b>。将物品放入售货机的回收栏后，点击<b>回收</b>可以获得信用点。</p>
+                    <h3>柴关拉面店</h3>
+                    <p><a href="./leaf_hoshino_item.html?id=building_shiba_seki_ramen_cart"><b><u>柴关拉面店</u></b></a> 每次随机出售<b>3种不同的食物</b>，其中一种食物<b>打八折</b>。普通的柴关拉面需要<b>80信用点</b>，调味后的柴关拉面需要<b>110信用点</b>。</p>
+                </details>
+                <section class="lh-index" data-kind="shop" aria-label="商店货架">
+                    <div class="lh-grid">
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/log.webp" alt=""><span>×1</span></div>
+                            <h4>木头</h4><b>24信用点</b><div>回收 5信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/rocks.webp" alt=""><span>×1</span></div>
+                            <h4>石头</h4><b>20信用点</b><div>回收 5信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/cutreeds.webp" alt=""><span>×1</span></div>
+                            <h4>采下的芦苇</h4><b>30信用点</b><div>回收 7信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/twigs.png" alt=""><span>×1</span></div>
+                            <h4>树枝</h4><b>15信用点</b><div>回收 5信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/cutgrass.png" alt=""><span>×1</span></div>
+                            <h4>采下的草</h4><b>15信用点</b><div>回收 5信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/flint.png" alt=""><span>×1</span></div>
+                            <h4>燧石</h4><b>15信用点</b><div>回收 5信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/nitre.png" alt=""><span>×1</span></div>
+                            <h4>硝石</h4><b>15信用点</b><div>回收 5信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/silk.png" alt=""><span>×1</span></div>
+                            <h4>蜘蛛丝</h4><b>30信用点</b><div>回收 7信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/houndstooth.webp" alt=""><span>×1</span></div>
+                            <h4>犬牙</h4><b>30信用点</b><div>回收 8信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/boneshard.webp" alt=""><span>×1</span></div>
+                            <h4>骨头碎片</h4><b>30信用点</b><div>回收 10信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/ice.png" alt=""><span>×1</span></div>
+                            <h4>冰</h4><b>24信用点</b><div>回收 8信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/tentaclespots.png" alt=""><span>×1</span></div>
+                            <h4>触手皮</h4><b>60信用点</b><div>回收 20信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/petals_evil.webp" alt=""><span>×1</span></div>
+                            <h4>深色花瓣</h4><b>12信用点</b><div>回收 4信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/hoshino_item_12mm_shotgun_shells.png" alt=""><span>×1</span></div>
+                            <h4><a href="./leaf_hoshino_item.html?id=item_12mm_shotgun_shells">12号霰弹</a></h4><b>30信用点</b><div>回收 15信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/nightmarefuel.png" alt=""><span>×1</span></div>
+                            <h4>噩梦燃料</h4><b>27信用点</b><div>回收 9信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/foliage.webp" alt=""><span>×1</span></div>
+                            <h4>蕨叶</h4><b>10信用点</b><div>回收 3信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/spoiled_food.webp" alt=""><span>×1</span></div>
+                            <h4>腐烂物</h4><b>15信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/poop.webp" alt=""><span>×1</span></div>
+                            <h4>粪肥</h4><b>15信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/seeds.webp" alt=""><span>×1</span></div>
+                            <h4>种子</h4><b>15信用点</b><div>回收 5信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/butterfly.webp" alt=""><span>×1</span></div>
+                            <h4>蝴蝶</h4><b>36信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/spidergland.webp" alt=""><span>×1</span></div>
+                            <h4>蜘蛛腺</h4><b>30信用点</b><div>回收 10信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/dragonfruit_seeds.webp" alt=""><span>×1</span></div>
+                            <h4>球茎状种子</h4><b>160信用点</b><div>回收 30信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/rock_avocado_fruit_sprout.webp" alt=""><span>×1</span></div>
+                            <h4>发芽的石果</h4><b>400信用点</b><div>回收 60信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/livingtree_root.webp" alt=""><span>×1</span></div>
+                            <h4>完全正常的树根</h4><b>66信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/dug_monkeytail.webp" alt=""><span>×1</span></div>
+                            <h4>猴尾草</h4><b>120信用点</b><div>回收 20信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/dug_bananabush.webp" alt=""><span>×1</span></div>
+                            <h4>香蕉丛</h4><b>300信用点</b><div>回收 25信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/beefalotreat.webp" alt=""><span>×1</span></div>
+                            <h4>皮弗娄牛零食</h4><b>75信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/lureplantbulb.webp" alt=""><span>×1</span></div>
+                            <h4>食人花种子</h4><b>300信用点</b><div>回收 25信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/lightbulb.webp" alt=""><span>×1</span></div>
+                            <h4>荧光果</h4><b>3信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/plantmeat.webp" alt=""><span>×1</span></div>
+                            <h4>叶肉</h4><b>50信用点</b><div>回收 15信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/spidereggsack.webp" alt=""><span>×1</span></div>
+                            <h4>蜘蛛卵</h4><b>150信用点</b><div>回收 50信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/townportaltalisman.webp" alt=""><span>×1</span></div>
+                            <h4>沙之石</h4><b>30信用点</b><div>回收 10信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/wormlight.webp" alt=""><span>×1</span></div>
+                            <h4>发光浆果</h4><b>60信用点</b><div>回收 5信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/beeswax.webp" alt=""><span>×1</span></div>
+                            <h4>蜂蜡</h4><b>45信用点</b><div>回收 15信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/feather_robin_winter.png" alt=""><span>×1</span></div>
+                            <h4>蓝色羽毛</h4><b>15信用点</b><div>回收 5信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/honeycomb.webp" alt=""><span>×1</span></div>
+                            <h4>蜜脾</h4><b>45信用点</b><div>回收 15信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/feather_robin.png" alt=""><span>×1</span></div>
+                            <h4>红色羽毛</h4><b>15信用点</b><div>回收 5信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/feather_canary.webp" alt=""><span>×1</span></div>
+                            <h4>黄色羽毛</h4><b>21信用点</b><div>回收 7信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/feather_crow.webp" alt=""><span>×1</span></div>
+                            <h4>黑色羽毛</h4><b>9信用点</b><div>回收 3信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/rottenegg.webp" alt=""><span>×1</span></div>
+                            <h4>腐烂鸟蛋</h4><b>15信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/beefalowool.png" alt=""><span>×1</span></div>
+                            <h4>牛毛</h4><b>30信用点</b><div>回收 10信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/slurtle_shellpieces.png" alt=""><span>×1</span></div>
+                            <h4>外壳碎片</h4><b>40信用点</b><div>回收 10信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/cookiecuttershell.webp" alt=""><span>×1</span></div>
+                            <h4>饼干切割机壳</h4><b>60信用点</b><div>回收 10信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/firepen.webp" alt=""><span>×1</span></div>
+                            <h4>火焰笔</h4><b>100信用点</b><div>回收 30信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/moonbutterflywings.png" alt=""><span>×1</span></div>
+                            <h4>月蛾翅膀</h4><b>60信用点</b><div>回收 15信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/saltrock.webp" alt=""><span>×1</span></div>
+                            <h4>盐晶</h4><b>70信用点</b><div>回收 18信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/stinger.webp" alt=""><span>×1</span></div>
+                            <h4>针刺</h4><b>5信用点</b><div>回收 2信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/slurtleslime.png" alt=""><span>×1</span></div>
+                            <h4>蛞蝓龟黏液</h4><b>45信用点</b><div>回收 15信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/steelwool.webp" alt=""><span>×1</span></div>
+                            <h4>钢丝绵</h4><b>210信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/canary.webp" alt=""><span>×1</span></div>
+                            <h4>金丝雀</h4><b>120信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/coontail.png" alt=""><span>×1</span></div>
+                            <h4>猫尾</h4><b>70信用点</b><div>回收 20信用点 / 个</div>
+                        </article>
+                        <article data-grade="灰色" data-level="0" data-currency="信用点">
+                            <div class="lh-stock"><small>灰色 · Lv.0</small><img loading="lazy" src="../image/hoshino_leaf/material/pinecone.webp" alt=""><span>×1</span></div>
+                            <h4>松果</h4><b>15信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/goldnugget.png" alt=""><span>×1</span></div>
+                            <h4>金块</h4><b>45信用点</b><div>回收 15信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/palmcone_seed.webp" alt=""><span>×1</span></div>
+                            <h4>棕榈松果树芽</h4><b>50信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/cutgrass.png" alt=""><span>×40</span></div>
+                            <h4>采下的草</h4><b>500信用点</b><div>回收 5信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/log.webp" alt=""><span>×40</span></div>
+                            <h4>木头</h4><b>600信用点</b><div>回收 5信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/rocks.webp" alt=""><span>×40</span></div>
+                            <h4>石头</h4><b>700信用点</b><div>回收 5信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/beefalofeed.webp" alt=""><span>×1</span></div>
+                            <h4>蒸树枝</h4><b>100信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/livinglog.png" alt=""><span>×1</span></div>
+                            <h4>活木头</h4><b>150信用点</b><div>回收 20信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/marble.png" alt=""><span>×1</span></div>
+                            <h4>大理石</h4><b>60信用点</b><div>回收 18信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/moonglass.png" alt=""><span>×1</span></div>
+                            <h4>月亮碎片</h4><b>50信用点</b><div>回收 10信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/pigskin.png" alt=""><span>×1</span></div>
+                            <h4>猪皮</h4><b>60信用点</b><div>回收 20信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/manrabbit_tail.png" alt=""><span>×1</span></div>
+                            <h4>兔绒</h4><b>100信用点</b><div>回收 60信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/moonrocknugget.png" alt=""><span>×1</span></div>
+                            <h4>月岩</h4><b>45信用点</b><div>回收 15信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/gears.png" alt=""><span>×1</span></div>
+                            <h4>齿轮</h4><b>150信用点</b><div>回收 35信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/hambat.webp" alt=""><span>×1</span></div>
+                            <h4>火腿棒</h4><b>150信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/storage_robot.webp" alt=""><span>×1</span></div>
+                            <h4>瓦器人</h4><b>700信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/wagpunkbits_kit.webp" alt=""><span>×1</span></div>
+                            <h4>自动修理机</h4><b>165信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/dug_sapling.webp" alt=""><span>×1</span></div>
+                            <h4>树苗</h4><b>60信用点</b><div>回收 15信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/dug_sapling_moon.webp" alt=""><span>×1</span></div>
+                            <h4>树苗</h4><b>90信用点</b><div>回收 30信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/dug_grass.webp" alt=""><span>×1</span></div>
+                            <h4>草丛</h4><b>50信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/dug_berrybush.webp" alt=""><span>×1</span></div>
+                            <h4>浆果丛</h4><b>130信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/dug_berrybush2.webp" alt=""><span>×1</span></div>
+                            <h4>浆果丛</h4><b>150信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/ancienttree_seed.webp" alt=""><span>×1</span></div>
+                            <h4>惊喜种子</h4><b>400信用点</b><div>回收 70信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/fence_electric_item.webp" alt=""><span>×1</span></div>
+                            <h4>麻刺节点</h4><b>600信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/halloweenpotion_moon.webp" alt=""><span>×1</span></div>
+                            <h4>月亮精华液</h4><b>66信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/malbatross_beak.webp" alt=""><span>×1</span></div>
+                            <h4>邪天翁喙</h4><b>150信用点</b><div>回收 50信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/malbatross_feather.png" alt=""><span>×1</span></div>
+                            <h4>邪天翁羽毛</h4><b>60信用点</b><div>回收 20信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/hoshino_building_white_drone_item.png" alt=""><span>×1</span></div>
+                            <h4><a href="./leaf_hoshino_item.html?id=building_white_drone_item">白子的无人机</a></h4><b>3700信用点</b><div>回收 700信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/driftwood_log.png" alt=""><span>×1</span></div>
+                            <h4>浮木桩</h4><b>45信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/leif_idol.webp" alt=""><span>×1</span></div>
+                            <h4>树精守卫雕像</h4><b>300信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/minotaurhorn.png" alt=""><span>×1</span></div>
+                            <h4>守护者之角</h4><b>400信用点</b><div>回收 133信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/panflute.webp" alt=""><span>×1</span></div>
+                            <h4>排箫</h4><b>900信用点</b><div>回收 300信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/mandrake.webp" alt=""><span>×1</span></div>
+                            <h4>曼德拉草</h4><b>600信用点</b><div>回收 200信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/walrus_tusk.png" alt=""><span>×1</span></div>
+                            <h4>海象牙</h4><b>500信用点</b><div>回收 150信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/bearger_fur.png" alt=""><span>×1</span></div>
+                            <h4>熊皮</h4><b>600信用点</b><div>回收 200信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/goose_feather.png" alt=""><span>×1</span></div>
+                            <h4>麋鹿鹅羽毛</h4><b>90信用点</b><div>回收 30信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/dug_berrybush_juicy.webp" alt=""><span>×1</span></div>
+                            <h4>多汁浆果丛</h4><b>130信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/mitegland.webp" alt=""><span>×1</span></div>
+                            <h4>火腺</h4><b>300信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/deerclops_eyeball.png" alt=""><span>×1</span></div>
+                            <h4>独眼巨鹿眼球</h4><b>600信用点</b><div>回收 200信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/shroom_skin.png" alt=""><span>×1</span></div>
+                            <h4>蘑菇皮</h4><b>200信用点</b><div>回收 67信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/dragon_scales.png" alt=""><span>×1</span></div>
+                            <h4>鳞片</h4><b>390信用点</b><div>回收 130信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/material/oceantreenut.webp" alt=""><span>×1</span></div>
+                            <h4>疙瘩树果</h4><b>450信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="蓝色" data-level="1" data-currency="信用点">
+                            <div class="lh-stock"><small>蓝色 · Lv.1</small><img loading="lazy" src="../image/hoshino_leaf/hoshino_item_special_packer.png" alt=""><span>×1</span></div>
+                            <h4><a href="./leaf_hoshino_item.html?id=item_special_packer">超级打包盒-千年改</a></h4><b>900信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="金色" data-level="2" data-currency="信用点">
+                            <div class="lh-stock"><small>金色 · Lv.2</small><img loading="lazy" src="../image/hoshino_leaf/material/bandage.webp" alt=""><span>×1</span></div>
+                            <h4>蜂蜜药膏</h4><b>90信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="金色" data-level="2" data-currency="信用点">
+                            <div class="lh-stock"><small>金色 · Lv.2</small><img loading="lazy" src="../image/hoshino_leaf/material/bluegem.png" alt=""><span>×1</span></div>
+                            <h4>蓝宝石</h4><b>230信用点</b><div>回收 60信用点 / 个</div>
+                        </article>
+                        <article data-grade="金色" data-level="2" data-currency="信用点">
+                            <div class="lh-stock"><small>金色 · Lv.2</small><img loading="lazy" src="../image/hoshino_leaf/material/redgem.png" alt=""><span>×1</span></div>
+                            <h4>红宝石</h4><b>230信用点</b><div>回收 60信用点 / 个</div>
+                        </article>
+                        <article data-grade="金色" data-level="2" data-currency="信用点">
+                            <div class="lh-stock"><small>金色 · Lv.2</small><img loading="lazy" src="../image/hoshino_leaf/material/purplegem.png" alt=""><span>×1</span></div>
+                            <h4>紫宝石</h4><b>340信用点</b><div>回收 80信用点 / 个</div>
+                        </article>
+                        <article data-grade="金色" data-level="2" data-currency="信用点">
+                            <div class="lh-stock"><small>金色 · Lv.2</small><img loading="lazy" src="../image/hoshino_leaf/material/icestaff.webp" alt=""><span>×1</span></div>
+                            <h4>冰魔杖</h4><b>300信用点</b><div>回收 70信用点 / 个</div>
+                        </article>
+                        <article data-grade="金色" data-level="2" data-currency="信用点">
+                            <div class="lh-stock"><small>金色 · Lv.2</small><img loading="lazy" src="../image/hoshino_leaf/material/firestaff.webp" alt=""><span>×1</span></div>
+                            <h4>火魔杖</h4><b>230信用点</b><div>回收 60信用点 / 个</div>
+                        </article>
+                        <article data-grade="金色" data-level="2" data-currency="信用点">
+                            <div class="lh-stock"><small>金色 · Lv.2</small><img loading="lazy" src="../image/hoshino_leaf/material/telestaff.webp" alt=""><span>×1</span></div>
+                            <h4>传送魔杖</h4><b>360信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="金色" data-level="2" data-currency="信用点">
+                            <div class="lh-stock"><small>金色 · Lv.2</small><img loading="lazy" src="../image/hoshino_leaf/material/dreadstone.png" alt=""><span>×1</span></div>
+                            <h4>绝望石</h4><b>500信用点</b><div>回收 150信用点 / 个</div>
+                        </article>
+                        <article data-grade="金色" data-level="3" data-currency="信用点">
+                            <div class="lh-stock"><small>金色 · Lv.3</small><img loading="lazy" src="../image/hoshino_leaf/material/moonstorm_spark.webp" alt=""><span>×1</span></div>
+                            <h4>月熠</h4><b>60信用点</b><div>回收 10信用点 / 个</div>
+                        </article>
+                        <article data-grade="金色" data-level="2" data-currency="信用点">
+                            <div class="lh-stock"><small>金色 · Lv.2</small><img loading="lazy" src="../image/hoshino_leaf/material/hermit_pearl.webp" alt=""><span>×1</span></div>
+                            <h4>珍珠的珍珠</h4><b>3800信用点</b><div>回收 600信用点 / 个</div>
+                        </article>
+                        <article data-grade="金色" data-level="2" data-currency="信用点">
+                            <div class="lh-stock"><small>金色 · Lv.2</small><img loading="lazy" src="../image/hoshino_leaf/material/yellowstaff.webp" alt=""><span>×1</span></div>
+                            <h4>唤星者魔杖</h4><b>600信用点</b><div>回收 200信用点 / 个</div>
+                        </article>
+                        <article data-grade="金色" data-level="2" data-currency="信用点">
+                            <div class="lh-stock"><small>金色 · Lv.2</small><img loading="lazy" src="../image/hoshino_leaf/material/yellowgem.webp" alt=""><span>×1</span></div>
+                            <h4>黄宝石</h4><b>400信用点</b><div>回收 150信用点 / 个</div>
+                        </article>
+                        <article data-grade="金色" data-level="2" data-currency="信用点">
+                            <div class="lh-stock"><small>金色 · Lv.2</small><img loading="lazy" src="../image/hoshino_leaf/material/orangegem.png" alt=""><span>×1</span></div>
+                            <h4>橙宝石</h4><b>390信用点</b><div>回收 130信用点 / 个</div>
+                        </article>
+                        <article data-grade="金色" data-level="2" data-currency="信用点">
+                            <div class="lh-stock"><small>金色 · Lv.2</small><img loading="lazy" src="../image/hoshino_leaf/material/greengem.png" alt=""><span>×1</span></div>
+                            <h4>绿宝石</h4><b>700信用点</b><div>回收 200信用点 / 个</div>
+                        </article>
+                        <article data-grade="金色" data-level="2" data-currency="信用点">
+                            <div class="lh-stock"><small>金色 · Lv.2</small><img loading="lazy" src="../image/hoshino_leaf/material/yellowamulet.png" alt=""><span>×1</span></div>
+                            <h4>魔光护符</h4><b>540信用点</b><div>回收 180信用点 / 个</div>
+                        </article>
+                        <article data-grade="金色" data-level="2" data-currency="信用点">
+                            <div class="lh-stock"><small>金色 · Lv.2</small><img loading="lazy" src="../image/hoshino_leaf/material/glommerwings.png" alt=""><span>×1</span></div>
+                            <h4>格罗姆翅膀</h4><b>600信用点</b><div>回收 20信用点 / 个</div>
+                        </article>
+                        <article data-grade="金色" data-level="2" data-currency="信用点">
+                            <div class="lh-stock"><small>金色 · Lv.2</small><img loading="lazy" src="../image/hoshino_leaf/material/gelblob_storage_kit.webp" alt=""><span>×1</span></div>
+                            <h4>恶液储存箱套件</h4><b>450信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="金色" data-level="2" data-currency="信用点">
+                            <div class="lh-stock"><small>金色 · Lv.2</small><img loading="lazy" src="../image/hoshino_leaf/material/greenstaff.webp" alt=""><span>×1</span></div>
+                            <h4>拆解魔杖</h4><b>750信用点</b><div>回收 250信用点 / 个</div>
+                        </article>
+                        <article data-grade="金色" data-level="2" data-currency="信用点">
+                            <div class="lh-stock"><small>金色 · Lv.2</small><img loading="lazy" src="../image/hoshino_leaf/material/thulecite_pieces.png" alt=""><span>×1</span></div>
+                            <h4>铥矿碎片</h4><b>60信用点</b><div>回收 20信用点 / 个</div>
+                        </article>
+                        <article data-grade="金色" data-level="2" data-currency="信用点">
+                            <div class="lh-stock"><small>金色 · Lv.2</small><img loading="lazy" src="../image/hoshino_leaf/hoshino_item_anti_entropy_crystal_wheel.png" alt=""><span>×1</span></div>
+                            <h4><a href="./leaf_hoshino_item.html?id=item_anti_entropy_crystal_wheel">反熵水晶殖轮</a></h4><b>3000信用点</b><div>回收 400信用点 / 个</div>
+                        </article>
+                        <article data-grade="金色" data-level="2" data-currency="信用点">
+                            <div class="lh-stock"><small>金色 · Lv.2</small><img loading="lazy" src="../image/hoshino_leaf/material/orangestaff.webp" alt=""><span>×1</span></div>
+                            <h4>懒人魔杖</h4><b>600信用点</b><div>回收 200信用点 / 个</div>
+                        </article>
+                        <article data-grade="金色" data-level="2" data-currency="信用点">
+                            <div class="lh-stock"><small>金色 · Lv.2</small><img loading="lazy" src="../image/hoshino_leaf/hoshino_food_mandrake_concentrate.png" alt=""><span>×1</span></div>
+                            <h4><a href="./leaf_hoshino_item.html?id=food_mandrake_concentrate">曼德拉草浓缩液</a></h4><b>1000信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="金色" data-level="2" data-currency="青辉石">
+                            <div class="lh-stock"><small>金色 · Lv.2</small><img loading="lazy" src="../image/hoshino_leaf/material/security_pulse_cage_full.webp" alt=""><span>×1</span></div>
+                            <h4>火花柜</h4><b>1青辉石</b><div>回收 400信用点 / 个</div>
+                        </article>
+                        <article data-grade="金色" data-level="2" data-currency="信用点">
+                            <div class="lh-stock"><small>金色 · Lv.2</small><img loading="lazy" src="../image/hoshino_leaf/material/shadowheart.png" alt=""><span>×1</span></div>
+                            <h4>暗影心房</h4><b>2400信用点</b><div>回收 300信用点 / 个</div>
+                        </article>
+                        <article data-grade="金色" data-level="2" data-currency="信用点">
+                            <div class="lh-stock"><small>金色 · Lv.2</small><img loading="lazy" src="../image/hoshino_leaf/material/moonstorm_static_item.webp" alt=""><span>×1</span></div>
+                            <h4>约束静电</h4><b>1800信用点</b><div>回收 400信用点 / 个</div>
+                        </article>
+                        <article data-grade="金色" data-level="2" data-currency="信用点">
+                            <div class="lh-stock"><small>金色 · Lv.2</small><img loading="lazy" src="../image/hoshino_leaf/hoshino_item_treasure_map.png" alt=""><span>×1</span></div>
+                            <h4><a href="./leaf_hoshino_item.html?id=item_treasure_map">藏宝图</a></h4><b>4500信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="金色" data-level="2" data-currency="信用点">
+                            <div class="lh-stock"><small>金色 · Lv.2</small><img loading="lazy" src="../image/hoshino_leaf/hoshino_item_fragments_of_divine_script.png" alt=""><span>×1</span></div>
+                            <h4><a href="./leaf_hoshino_item.html?id=item_fragments_of_divine_script">神名文字碎片</a></h4><b>2400信用点</b><div>回收 800信用点 / 个</div>
+                        </article>
+                        <article data-grade="金色" data-level="2" data-currency="青辉石">
+                            <div class="lh-stock"><small>金色 · Lv.2</small><img loading="lazy" src="../image/hoshino_leaf/hoshino_item_ether_essence.png" alt=""><span>×1</span></div>
+                            <h4><a href="./leaf_hoshino_item.html?id=item_ether_essence">以太精髓</a></h4><b>1青辉石</b><div>回收 1000信用点 / 个</div>
+                        </article>
+                        <article data-grade="金色" data-level="2" data-currency="信用点">
+                            <div class="lh-stock"><small>金色 · Lv.2</small><img loading="lazy" src="../image/hoshino_leaf/material/vault_orb.webp" alt=""><span>×1</span></div>
+                            <h4>传送宝珠</h4><b>3300信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="彩色" data-level="3" data-currency="信用点">
+                            <div class="lh-stock"><small>彩色 · Lv.3</small><img loading="lazy" src="../image/hoshino_leaf/material/security_pulse_cage.webp" alt=""><span>×1</span></div>
+                            <h4>火花柜</h4><b>1800信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="彩色" data-level="3" data-currency="信用点">
+                            <div class="lh-stock"><small>彩色 · Lv.3</small><img loading="lazy" src="../image/hoshino_leaf/material/opalpreciousgem.png" alt=""><span>×1</span></div>
+                            <h4>彩虹宝石</h4><b>1550信用点</b><div>回收 333信用点 / 个</div>
+                        </article>
+                        <article data-grade="彩色" data-level="3" data-currency="信用点">
+                            <div class="lh-stock"><small>彩色 · Lv.3</small><img loading="lazy" src="../image/hoshino_leaf/material/moonglass_charged.png" alt=""><span>×1</span></div>
+                            <h4>注能月亮碎片</h4><b>90信用点</b><div>回收 35信用点 / 个</div>
+                        </article>
+                        <article data-grade="彩色" data-level="3" data-currency="信用点">
+                            <div class="lh-stock"><small>彩色 · Lv.3</small><img loading="lazy" src="../image/hoshino_leaf/material/thulecite.png" alt=""><span>×1</span></div>
+                            <h4>铥矿</h4><b>400信用点</b><div>回收 50信用点 / 个</div>
+                        </article>
+                        <article data-grade="彩色" data-level="3" data-currency="信用点">
+                            <div class="lh-stock"><small>彩色 · Lv.3</small><img loading="lazy" src="../image/hoshino_leaf/material/voidcloth.webp" alt=""><span>×1</span></div>
+                            <h4>暗影碎布</h4><b>660信用点</b><div>回收 160信用点 / 个</div>
+                        </article>
+                        <article data-grade="彩色" data-level="3" data-currency="信用点">
+                            <div class="lh-stock"><small>彩色 · Lv.3</small><img loading="lazy" src="../image/hoshino_leaf/material/lunarplant_husk.png" alt=""><span>×1</span></div>
+                            <h4>亮茄外壳</h4><b>450信用点</b><div>回收 150信用点 / 个</div>
+                        </article>
+                        <article data-grade="彩色" data-level="3" data-currency="信用点">
+                            <div class="lh-stock"><small>彩色 · Lv.3</small><img loading="lazy" src="../image/hoshino_leaf/material/purebrilliance.png" alt=""><span>×1</span></div>
+                            <h4>纯粹辉煌</h4><b>660信用点</b><div>回收 200信用点 / 个</div>
+                        </article>
+                        <article data-grade="彩色" data-level="3" data-currency="信用点">
+                            <div class="lh-stock"><small>彩色 · Lv.3</small><img loading="lazy" src="../image/hoshino_leaf/material/horrorfuel.png" alt=""><span>×1</span></div>
+                            <h4>纯粹恐惧</h4><b>450信用点</b><div>回收 80信用点 / 个</div>
+                        </article>
+                        <article data-grade="彩色" data-level="3" data-currency="信用点">
+                            <div class="lh-stock"><small>彩色 · Lv.3</small><img loading="lazy" src="../image/hoshino_leaf/hoshino_item_abydos_high_purity_alloy.png" alt=""><span>×1</span></div>
+                            <h4><a href="./leaf_hoshino_item.html?id=item_abydos_high_purity_alloy">阿拜多斯高纯度合金</a></h4><b>4000信用点</b><div>回收 800信用点 / 个</div>
+                        </article>
+                        <article data-grade="彩色" data-level="3" data-currency="青辉石">
+                            <div class="lh-stock"><small>彩色 · Lv.3</small><img loading="lazy" src="../image/hoshino_leaf/material/atrium_ritual_organ_rocky.webp" alt=""><span>×1</span></div>
+                            <h4>枯萎钳爪</h4><b>1青辉石</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="彩色" data-level="3" data-currency="青辉石">
+                            <div class="lh-stock"><small>彩色 · Lv.3</small><img loading="lazy" src="../image/hoshino_leaf/material/atrium_ritual_organ_worm.webp" alt=""><span>×1</span></div>
+                            <h4>枯萎内脏</h4><b>1青辉石</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="彩色" data-level="3" data-currency="信用点">
+                            <div class="lh-stock"><small>彩色 · Lv.3</small><img loading="lazy" src="../image/hoshino_leaf/material/opalstaff.png" alt=""><span>×1</span></div>
+                            <h4>唤月者魔杖</h4><b>2000信用点</b><div>回收 400信用点 / 个</div>
+                        </article>
+                        <article data-grade="彩色" data-level="3" data-currency="青辉石">
+                            <div class="lh-stock"><small>彩色 · Lv.3</small><img loading="lazy" src="../image/hoshino_leaf/material/shadowheart_infused.png" alt=""><span>×1</span></div>
+                            <h4>附身暗影心房</h4><b>1青辉石</b><div>回收 600信用点 / 个</div>
+                        </article>
+                        <article data-grade="彩色" data-level="3" data-currency="信用点">
+                            <div class="lh-stock"><small>彩色 · Lv.3</small><img loading="lazy" src="../image/hoshino_leaf/material/alterguardianhat.webp" alt=""><span>×1</span></div>
+                            <h4>启迪之冠</h4><b>4500信用点</b><div>回收 1300信用点 / 个</div>
+                        </article>
+                        <article data-grade="彩色" data-level="3" data-currency="信用点">
+                            <div class="lh-stock"><small>彩色 · Lv.3</small><img loading="lazy" src="../image/hoshino_leaf/material/armorskeleton.png" alt=""><span>×1</span></div>
+                            <h4>骨头盔甲</h4><b>3000信用点</b><div>回收 1000信用点 / 个</div>
+                        </article>
+                        <article data-grade="彩色" data-level="3" data-currency="信用点">
+                            <div class="lh-stock"><small>彩色 · Lv.3</small><img loading="lazy" src="../image/hoshino_leaf/material/thurible.png" alt=""><span>×1</span></div>
+                            <h4>暗影香炉</h4><b>3000信用点</b><div>回收 1000信用点 / 个</div>
+                        </article>
+                        <article data-grade="彩色" data-level="3" data-currency="青辉石">
+                            <div class="lh-stock"><small>彩色 · Lv.3</small><img loading="lazy" src="../image/hoshino_leaf/hoshino_item_accessory_remnants.png" alt=""><span>×1</span></div>
+                            <h4><a href="./leaf_hoshino_item.html?id=item_accessory_remnants">奈因</a></h4><b>9青辉石</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="彩色" data-level="3" data-currency="信用点">
+                            <div class="lh-stock"><small>彩色 · Lv.3</small><img loading="lazy" src="../image/hoshino_leaf/material/alterguardianhatshard.png" alt=""><span>×1</span></div>
+                            <h4>启迪碎片</h4><b>1666信用点</b><div>回收 500信用点 / 个</div>
+                        </article>
+                        <article data-grade="彩色" data-level="3" data-currency="青辉石">
+                            <div class="lh-stock"><small>彩色 · Lv.3</small><img loading="lazy" src="../image/hoshino_leaf/material/armorskeleton.png" alt=""><span>×1</span></div>
+                            <h4>骨头盔甲</h4><b>1青辉石</b><div>回收 1000信用点 / 个</div>
+                        </article>
+                        <article data-grade="彩色" data-level="3" data-currency="信用点">
+                            <div class="lh-stock"><small>彩色 · Lv.3</small><img loading="lazy" src="../image/hoshino_leaf/material/skeletonhat.png" alt=""><span>×1</span></div>
+                            <h4>骨头头盔</h4><b>3000信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="彩色" data-level="3" data-currency="青辉石">
+                            <div class="lh-stock"><small>彩色 · Lv.3</small><img loading="lazy" src="../image/hoshino_leaf/material/thurible.png" alt=""><span>×1</span></div>
+                            <h4>暗影香炉</h4><b>1青辉石</b><div>回收 1000信用点 / 个</div>
+                        </article>
+                        <article data-grade="彩色" data-level="3" data-currency="青辉石">
+                            <div class="lh-stock"><small>彩色 · Lv.3</small><img loading="lazy" src="../image/hoshino_leaf/material/alterguardianhatshard.png" alt=""><span>×1</span></div>
+                            <h4>启迪碎片</h4><b>1青辉石</b><div>回收 500信用点 / 个</div>
+                        </article>
+                        <article data-grade="彩色" data-level="3" data-currency="青辉石">
+                            <div class="lh-stock"><small>彩色 · Lv.3</small><img loading="lazy" src="../image/hoshino_leaf/hoshino_item_cards_pack_supreme_mystery.png" alt=""><span>×1</span></div>
+                            <h4><a href="./leaf_hoshino_item.html?id=item_cards_pack_supreme_mystery">最高神秘</a></h4><b>2青辉石</b><div>回收 3500信用点 / 个</div>
+                        </article>
+                        <article data-grade="彩色" data-level="3" data-currency="信用点">
+                            <div class="lh-stock"><small>彩色 · Lv.3</small><img loading="lazy" src="../image/hoshino_leaf/hoshino_item_nine.png" alt=""><span>×1</span></div>
+                            <h4><a href="./leaf_hoshino_item.html?id=item_nine">九</a></h4><b>3000信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="彩色" data-level="3" data-currency="信用点">
+                            <div class="lh-stock"><small>彩色 · Lv.3</small><img loading="lazy" src="../image/hoshino_leaf/hoshino_item_sky.png" alt=""><span>×1</span></div>
+                            <h4><a href="./leaf_hoshino_item.html?id=item_sky">天</a></h4><b>3000信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="彩色" data-level="3" data-currency="信用点">
+                            <div class="lh-stock"><small>彩色 · Lv.3</small><img loading="lazy" src="../image/hoshino_leaf/hoshino_item_spring.png" alt=""><span>×1</span></div>
+                            <h4><a href="./leaf_hoshino_item.html?id=item_spring">春</a></h4><b>3000信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="彩色" data-level="3" data-currency="信用点">
+                            <div class="lh-stock"><small>彩色 · Lv.3</small><img loading="lazy" src="../image/hoshino_leaf/hoshino_item_snow.png" alt=""><span>×1</span></div>
+                            <h4><a href="./leaf_hoshino_item.html?id=item_snow">雪</a></h4><b>3000信用点</b><div>回收 1信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/rock_avocado_fruit_ripe.webp" alt=""></div>
+                            <h4>成熟石果</h4><div>回收 7信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/berries_juicy.webp" alt=""></div>
+                            <h4>多汁浆果</h4><div>回收 7信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/smallmeat.webp" alt=""></div>
+                            <h4>小肉</h4><div>回收 8信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/berries.webp" alt=""></div>
+                            <h4>浆果</h4><div>回收 8信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/monstermeat.webp" alt=""></div>
+                            <h4>怪物肉</h4><div>回收 9信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/carrot.webp" alt=""></div>
+                            <h4>胡萝卜</h4><div>回收 10信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/pondfish.webp" alt=""></div>
+                            <h4>淡水鱼</h4><div>回收 10信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/forgetmelots.webp" alt=""></div>
+                            <h4>必忘我</h4><div>回收 10信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/froglegs.png" alt=""></div>
+                            <h4>蛙腿</h4><div>回收 10信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/gunpowder.png" alt=""></div>
+                            <h4>火药</h4><div>回收 10信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/firenettles.webp" alt=""></div>
+                            <h4>火荨麻叶</h4><div>回收 12信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/kelp.webp" alt=""></div>
+                            <h4>海带叶</h4><div>回收 12信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/fireflies.webp" alt=""></div>
+                            <h4>萤火虫</h4><div>回收 12信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/drumstick.webp" alt=""></div>
+                            <h4>鸟腿</h4><div>回收 13信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/honey.webp" alt=""></div>
+                            <h4>蜂蜜</h4><div>回收 13信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/bird_egg.webp" alt=""></div>
+                            <h4>鸟蛋</h4><div>回收 13信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/eggplant.webp" alt=""></div>
+                            <h4>茄子</h4><div>回收 14信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/oceanfish_small_4_inv.webp" alt=""></div>
+                            <h4>三文鱼苗</h4><div>回收 15信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/oceanfish_small_3_inv.webp" alt=""></div>
+                            <h4>小饵鱼</h4><div>回收 15信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/oceanfish_small_2_inv.webp" alt=""></div>
+                            <h4>针鼻喷墨鱼</h4><div>回收 15信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/oceanfish_small_1_inv.webp" alt=""></div>
+                            <h4>小孔雀鱼</h4><div>回收 15信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/meat.webp" alt=""></div>
+                            <h4>肉</h4><div>回收 15信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/potato.webp" alt=""></div>
+                            <h4>土豆</h4><div>回收 16信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/quagmire_onion.webp" alt=""></div>
+                            <h4>洋葱</h4><div>回收 16信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/corn.png" alt=""></div>
+                            <h4>玉米</h4><div>回收 17信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/garlic.webp" alt=""></div>
+                            <h4>大蒜</h4><div>回收 17信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/quagmire_tomato.webp" alt=""></div>
+                            <h4>番茄</h4><div>回收 19信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/watermelon.webp" alt=""></div>
+                            <h4>西瓜</h4><div>回收 20信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/pumpkin.webp" alt=""></div>
+                            <h4>南瓜</h4><div>回收 22信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/pepper.webp" alt=""></div>
+                            <h4>辣椒</h4><div>回收 22信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/fig.webp" alt=""></div>
+                            <h4>无花果</h4><div>回收 22信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/cave_banana.webp" alt=""></div>
+                            <h4>香蕉</h4><div>回收 23信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/oceanfish_small_6_inv.webp" alt=""></div>
+                            <h4>落叶比目鱼</h4><div>回收 25信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/oceanfish_small_5_inv.webp" alt=""></div>
+                            <h4>爆米花鱼</h4><div>回收 25信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/pondeel.webp" alt=""></div>
+                            <h4>活鳗鱼</h4><div>回收 25信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/dragonfruit.webp" alt=""></div>
+                            <h4>火龙果</h4><div>回收 26信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/pomegranate.webp" alt=""></div>
+                            <h4>石榴</h4><div>回收 26信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/asparagus.webp" alt=""></div>
+                            <h4>芦笋</h4><div>回收 28信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/oceanfish_medium_5_inv.webp" alt=""></div>
+                            <h4>玉米鳕鱼</h4><div>回收 30信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/oceanfish_medium_1_inv.webp" alt=""></div>
+                            <h4>泥鱼</h4><div>回收 30信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/oceanfish_medium_2_inv.webp" alt=""></div>
+                            <h4>斑鱼</h4><div>回收 30信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/durian.webp" alt=""></div>
+                            <h4>榴莲</h4><div>回收 31信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/bomb_lunarplant.webp" alt=""></div>
+                            <h4>亮茄炸弹</h4><div>回收 40信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/kelp_dried.webp" alt=""></div>
+                            <h4>干海带叶</h4><div>回收 40信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/tallbirdegg.webp" alt=""></div>
+                            <h4>高脚鸟蛋</h4><div>回收 40信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/oceanfish_medium_4_inv.webp" alt=""></div>
+                            <h4>黑鲶鱼</h4><div>回收 50信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/oceanfish_medium_3_inv.webp" alt=""></div>
+                            <h4>浮夸狮子鱼</h4><div>回收 50信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/oceanfish_medium_6_inv.webp" alt=""></div>
+                            <h4>花锦鲤</h4><div>回收 50信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/goatmilk.png" alt=""></div>
+                            <h4>带电的羊奶</h4><div>回收 50信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/trunk_summer.webp" alt=""></div>
+                            <h4>象鼻</h4><div>回收 50信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/wobster_sheller_land.webp" alt=""></div>
+                            <h4>龙虾</h4><div>回收 50信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/oceanfish_medium_8_inv.webp" alt=""></div>
+                            <h4>冰鲷鱼</h4><div>回收 70信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/oceanfish_small_8_inv.webp" alt=""></div>
+                            <h4>炽热太阳鱼</h4><div>回收 70信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/oceanfish_small_7_inv.webp" alt=""></div>
+                            <h4>花朵金枪鱼</h4><div>回收 70信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/oceanfish_medium_9_inv.webp" alt=""></div>
+                            <h4>甜味鱼</h4><div>回收 70信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/oceanfish_medium_7_inv.webp" alt=""></div>
+                            <h4>金锦鲤</h4><div>回收 70信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/royal_jelly.webp" alt=""></div>
+                            <h4>蜂王浆</h4><div>回收 70信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/ghostflower.webp" alt=""></div>
+                            <h4>哀悼荣耀</h4><div>回收 70信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/hoshino_equipment_tree_core.png" alt=""></div>
+                            <h4><a href="./leaf_hoshino_item.html?id=equipment_tree_core">树精之心</a></h4><div>回收 150信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/hoshino_equipment_spider_core.png" alt=""></div>
+                            <h4><a href="./leaf_hoshino_item.html?id=equipment_spider_core">蛛后之心</a></h4><div>回收 150信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/hoshino_equipment_guardian_core.png" alt=""></div>
+                            <h4><a href="./leaf_hoshino_item.html?id=equipment_guardian_core">守护者核心</a></h4><div>回收 200信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/klaussackkey.png" alt=""></div>
+                            <h4>麋鹿茸</h4><div>回收 240信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/hoshino_item_yi.png" alt=""></div>
+                            <h4><a href="./leaf_hoshino_item.html?id=item_yi">镒</a></h4><div>回收 300信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/hoshino_item_pillow.png" alt=""></div>
+                            <h4><a href="./leaf_hoshino_item.html?id=item_pillow">随地入场券</a></h4><div>回收 300信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/material/butter.webp" alt=""></div>
+                            <h4>黄油</h4><div>回收 300信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/hoshino_equipment_giant_crab_claw.png" alt=""></div>
+                            <h4><a href="./leaf_hoshino_item.html?id=equipment_giant_crab_claw">巨蟹之眼</a></h4><div>回收 400信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/hoshino_item_cards_pack_authority_to_unveil_secrets.png" alt=""></div>
+                            <h4><a href="./leaf_hoshino_item.html?id=item_cards_pack_authority_to_unveil_secrets">窥秘权柄</a></h4><div>回收 1300信用点 / 个</div>
+                        </article>
+                        <article data-grade="仅回收" data-currency="">
+                            <div class="lh-stock"><small>仅回收</small><img loading="lazy" src="../image/hoshino_leaf/hoshino_item_blue_schist.png" alt=""></div>
+                            <h4><a href="./leaf_hoshino_item.html?id=item_blue_schist">青辉石</a></h4><div>回收 2000信用点 / 个</div>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/butterflymuffin.webp" alt=""><span>×1</span></div>
+                            <h4>蜜制蝴蝶松饼</h4><b>60信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/honeynuggets.webp" alt=""><span>×1</span></div>
+                            <h4>蜜制蜜汁卤肉</h4><b>60信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/mandrakesoup.webp" alt=""><span>×1</span></div>
+                            <h4>蒜香曼德拉草汤</h4><b>150信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/mandrakesoup.webp" alt=""><span>×1</span></div>
+                            <h4>蜜制曼德拉草汤</h4><b>150信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/baconeggs.webp" alt=""><span>×1</span></div>
+                            <h4>蜜制培根煎蛋</h4><b>100信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/baconeggs.webp" alt=""><span>×1</span></div>
+                            <h4>特辣培根煎蛋</h4><b>100信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/baconeggs.webp" alt=""><span>×1</span></div>
+                            <h4>蒜香培根煎蛋</h4><b>100信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/waffles.webp" alt=""><span>×1</span></div>
+                            <h4>蜜制华夫饼</h4><b>100信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/surfnturf.webp" alt=""><span>×1</span></div>
+                            <h4>蒜香海鲜牛排</h4><b>130信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/hotchili.webp" alt=""><span>×1</span></div>
+                            <h4>特辣辣椒炖肉</h4><b>100信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/taffy.webp" alt=""><span>×1</span></div>
+                            <h4>蜜制太妃糖</h4><b>30信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/flowersalad.webp" alt=""><span>×1</span></div>
+                            <h4>蒜香花沙拉</h4><b>50信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/icecream.webp" alt=""><span>×1</span></div>
+                            <h4>蜜制冰淇淋</h4><b>70信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/guacamole.webp" alt=""><span>×1</span></div>
+                            <h4>蒜香鳄梨酱</h4><b>50信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/jellybean.webp" alt=""><span>×1</span></div>
+                            <h4>蒜香彩虹糖豆</h4><b>200信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/vegstinger.webp" alt=""><span>×1</span></div>
+                            <h4>蜜制蔬菜鸡尾酒</h4><b>60信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/bananapop.webp" alt=""><span>×1</span></div>
+                            <h4>蜜制香蕉冻</h4><b>80信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/turkeydinner.webp" alt=""><span>×1</span></div>
+                            <h4>特辣火鸡正餐</h4><b>100信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/frozenbananadaiquiri.webp" alt=""><span>×1</span></div>
+                            <h4>蜜制冰香蕉冻唇蜜</h4><b>70信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/seafoodgumbo.webp" alt=""><span>×1</span></div>
+                            <h4>特辣海鲜浓汤</h4><b>100信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/lobsterbisque.webp" alt=""><span>×1</span></div>
+                            <h4>蒜香龙虾汤</h4><b>100信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/lobsterdinner.png" alt=""><span>×1</span></div>
+                            <h4>特辣龙虾正餐</h4><b>150信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/barnaclinguine.webp" alt=""><span>×1</span></div>
+                            <h4>蒜香藤壶中细面</h4><b>130信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/barnaclestuffedfishhead.webp" alt=""><span>×1</span></div>
+                            <h4>特辣酿鱼头</h4><b>90信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/leafymeatsouffle.webp" alt=""><span>×1</span></div>
+                            <h4>蜜制果冻沙拉</h4><b>90信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/shroomcake.webp" alt=""><span>×1</span></div>
+                            <h4>蜜制蘑菇蛋糕</h4><b>70信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/sweettea.webp" alt=""><span>×1</span></div>
+                            <h4>蜜制舒缓茶</h4><b>30信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/koalefig_trunk.webp" alt=""><span>×1</span></div>
+                            <h4>蜜制无花果酿象鼻</h4><b>150信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/koalefig_trunk.webp" alt=""><span>×1</span></div>
+                            <h4>特辣无花果酿象鼻</h4><b>150信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/koalefig_trunk.webp" alt=""><span>×1</span></div>
+                            <h4>蒜香无花果酿象鼻</h4><b>150信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/voltgoatjelly.webp" alt=""><span>×1</span></div>
+                            <h4>特辣伏特羊肉冻</h4><b>200信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/talleggs.webp" alt=""><span>×1</span></div>
+                            <h4>蒜香苏格兰高鸟蛋</h4><b>150信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/talleggs.webp" alt=""><span>×1</span></div>
+                            <h4>特辣苏格兰高鸟蛋</h4><b>150信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/freshfruitcrepes.webp" alt=""><span>×1</span></div>
+                            <h4>蜜制鲜果可丽饼</h4><b>150信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/gazpacho.webp" alt=""><span>×1</span></div>
+                            <h4>蜜制芦笋冷汤</h4><b>100信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/hoshino_food_energy_drink.png" alt=""><span>×1</span></div>
+                            <h4><a href="./leaf_hoshino_item.html?id=food_energy_drink">能量饮料</a></h4><b>80信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/hoshino_food_shiba_seki_ramen.png" alt=""><span>×1</span></div>
+                            <h4><a href="./leaf_hoshino_item.html?id=food_shiba_seki_ramen">蜜制柴关拉面</a></h4><b>110信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/hoshino_food_shiba_seki_ramen.png" alt=""><span>×1</span></div>
+                            <h4><a href="./leaf_hoshino_item.html?id=food_shiba_seki_ramen">特辣柴关拉面</a></h4><b>110信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/hoshino_food_shiba_seki_ramen.png" alt=""><span>×1</span></div>
+                            <h4><a href="./leaf_hoshino_item.html?id=food_shiba_seki_ramen">蒜香柴关拉面</a></h4><b>110信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/hoshino_food_shiba_seki_ramen.png" alt=""><span>×1</span></div>
+                            <h4><a href="./leaf_hoshino_item.html?id=food_shiba_seki_ramen">特咸柴关拉面</a></h4><b>110信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/hoshino_food_shiba_seki_ramen.png" alt=""><span>×1</span></div>
+                            <h4><a href="./leaf_hoshino_item.html?id=food_shiba_seki_ramen">柴关拉面</a></h4><b>80信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/hoshino_food_mandrake_concentrate.png" alt=""><span>×1</span></div>
+                            <h4><a href="./leaf_hoshino_item.html?id=food_mandrake_concentrate">曼德拉草浓缩液</a></h4><b>700信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/frogfishbowl.webp" alt=""><span>×1</span></div>
+                            <h4>蒜香蓝带鱼排</h4><b>200信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/glowberrymousse.webp" alt=""><span>×1</span></div>
+                            <h4>蜜制发光浆果慕斯</h4><b>180信用点</b>
+                        </article>
+                        <article data-grade="拉面店" data-currency="信用点">
+                            <div class="lh-stock"><small>拉面店</small><img loading="lazy" src="../image/hoshino_leaf/material/dragonchilisalad.webp" alt=""><span>×1</span></div>
+                            <h4>特辣辣龙椒沙拉</h4><b>180信用点</b>
+                        </article>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+    <script src="./nav.js"></script>
+    <script src="./leaf_hoshino_data/lists.js"></script>
+</body>
+</html>

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>小鸟游星野（葉）</title>
+    <link rel="icon" type="image/png" href="../image/main_logo.png">
+    <link rel="stylesheet" href="../css/wiki-icons.css">
+    <link rel="stylesheet" href="../css/character.css">
+    <link rel="stylesheet" href="../css/utils.css">
+    <link rel="stylesheet" href="../css/ba-theme.css">
+    <link rel="stylesheet" href="./leaf_hoshino_data/leaf.css">
+    <link rel="stylesheet" href="../css/settings.css">
+    <script src="../wiki-settings.js"></script>
+    <script type="module" src="../css/ba/ba-effects-upstream.js"></script>
+</head>
+<body class="ba-theme wiki-article" data-ba-effects="3">
+    <aside class="sidebar">
+        <div class="sidebar-header"><i class="fas fa-book-open"></i><h2>知识库导航</h2></div>
+        <nav class="menu" aria-label="知识库导航">
+            <div class="menu-category active-category">
+                <button type="button" class="menu-item"><i class="fas fa-user"></i><span>人物<span class="lh-long">详情</span></span></button>
+                <div class="submenu">
+                    <a href="#data"><div class="submenu-item active-page">面板数据</div></a>
+                    <a href="#ability"><div class="submenu-item">角色被动</div></a>
+                    <a href="#info"><div class="submenu-item">信息</div></a>
+                    <a href="#skill"><div class="submenu-item">角色技能</div></a>
+                    <a href="#item"><div class="submenu-item">物品总览</div></a>
+                </div>
+            </div>
+            <div class="menu-category">
+                <a href="./leaf_hoshino_item.html" class="menu-item"><i class="fas fa-briefcase"></i><span>物品<span class="lh-long">详情</span></span></a>
+            </div>
+            <div class="menu-category">
+                <a href="./leaf_hoshino_cards.html" class="menu-item"><i class="fas fa-book"></i><span>卡牌<span class="lh-long">与套装</span></span></a>
+                <div class="submenu">
+                    <a href="./leaf_hoshino_cards.html#cards"><div class="submenu-item">卡牌图鉴</div></a>
+                    <a href="./leaf_hoshino_cards.html#pack"><div class="submenu-item">神秘核心</div></a>
+                    <a href="./leaf_hoshino_cards.html#sets"><div class="submenu-item">套装</div></a>
+                </div>
+            </div>
+            <div class="menu-category">
+                <a href="./leaf_hoshino_task.html" class="menu-item"><i class="fas fa-clipboard-check"></i><span>委托<span class="lh-long">清单</span></span></a>
+            </div>
+            <div class="menu-category">
+                <a href="./leaf_hoshino_shop.html" class="menu-item"><i class="fas fa-store"></i><span>商店<span class="lh-long">货架</span></span></a>
+            </div>
+            <div class="menu-category">
+                <a href="./leaf_hoshino_guide.html" class="menu-item"><i class="fas fa-mask"></i><span>玩法<span class="lh-long">指南</span></span></a>
+                <div class="submenu">
+                    <a href="./leaf_hoshino_guide.html#level"><div class="submenu-item">等级</div></a>
+                    <a href="./leaf_hoshino_guide.html#drone"><div class="submenu-item">白子的无人机</div></a>
+                    <a href="./leaf_hoshino_guide.html#fortune"><div class="submenu-item">阿罗娜每日一签</div></a>
+                    <a href="./leaf_hoshino_guide.html#drill"><div class="submenu-item">战术演习</div></a>
+                </div>
+            </div>
+            <div class="menu-category">
+                <a href="./leaf_hoshino_developer.html" class="menu-item"><i class="fas fa-coffee"></i><span>关于<span class="lh-long">作者</span></span></a>
+            </div>
+        </nav>
+    </aside>
+    <main class="main-content">
+        <div class="content-container">
+            <header class="content-header">
+                <h1>人物详情</h1>
+                <a href="../index.html" id="icon-btn" aria-label="返回首页"><i class="fas fa-home"></i></a>
+            </header>
+            <section class="profile-intro">
+                <div class="image-carousel-container">
+                    <div class="image-carousel">
+                        <div class="carousel-container">
+                            <div class="carousel-slide active">
+                                <img src="../image/hoshino_leaf/hoshino_none.png" alt="普通形态">
+                                <div class="slide-caption">普通形态</div>
+                            </div>
+                            <div class="carousel-slide">
+                                <img src="../image/hoshino_leaf/hoshino2_none.png" alt="泳装形态">
+                                <div class="slide-caption">泳装形态</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-nav">
+                        <button class="carousel-btn prev-btn" type="button" aria-label="上一款皮肤"><i class="fas fa-chevron-left"></i></button>
+                        <button class="carousel-btn next-btn" type="button" aria-label="下一款皮肤"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                    <div class="carousel-indicators">
+                        <button type="button" class="indicator active" data-index="0"></button>
+                        <button type="button" class="indicator" data-index="1"></button>
+                    </div>
+                </div>
+                <div class="profile-summary">
+                    <h2>小鸟游星野（葉）</h2>
+                    <div id="data" class="chardata">
+                        <div class="paneldata">
+                            <span><strong>200</strong></span><img src="../image/40px-Health_Meter.png" alt="生命" title="生命">
+                        </div>
+                        <div class="paneldata">
+                            <span><strong>100</strong></span><img src="../image/40px-Hunger_Meter.png" alt="饱食" title="饱食">
+                        </div>
+                        <div class="paneldata">
+                            <span><strong>150</strong></span><img src="../image/40px-Sanity_Meter.png" alt="理智" title="理智">
+                        </div>
+                    </div>
+                    <div>
+                        <span><b>角色TAG：</b></span>
+                        <span class="category-tag">成长</span>
+                        <span class="category-tag">输出</span>
+                        <span class="category-tag">辅助</span>
+                        <span class="category-tag">抽卡</span>
+                        <span class="category-tag">大叔我啊，想睡觉了</span>
+                    </div>
+                    <div class="info-box">
+                        <p><strong>？？？：</strong>呼啊~摸鱼可是很重要的~</p>
+                    </div>
+                </div>
+            </section>
+            <div class="wiki-content">
+                <h2 id="ability">角色被动</h2>
+                <p>星野初始携带以下效果：</p>
+                <ul>
+                    <li><strong>基沃托斯光环：</strong> 星野清醒时自身会发出<b><abbr title="初始光照半径为1单位距离。"><u>微光</u></abbr></b>，每获得一张<b>电灯泡</b>，光照半径增加<b>0.5单位距离</b>。</li>
+                    <li><strong>夜猫子：</strong> 星野自身<b>不会受到黄昏和夜晚的<img src="../image/40px-Sanity_Meter.png" class="u-w20" alt="理智">流失效果</b>。</li>
+                    <li><strong>怕热的大叔：</strong> 星野的过热温度为<b>60℃</b>。</li>
+                    <li><strong>普通形态：</strong> 星野受到的伤害减少<b>20%</b>。</li>
+                    <li><strong>泳装形态：</strong> 星野自身<b>移动速度+10%</b>。</li>
+                </ul>
+                <p>按下<b>C键</b>可以在<b>普通形态</b>和<b>泳装形态</b>之间切换，每次切换后有<b>3秒</b>的冷却时间。</p>
+                <h2 id="info">信息</h2>
+                <p class="u-lh30"><i>-废校危机总算结束了，大叔我也该好好放个假了吧~<br>-啊，老师——难得来一次，悠闲地度过吧~</i></p>
+                <p>星野第一次出生时携带 <a href="./leaf_hoshino_item.html?id=basic"><b><u>基础之理</u></b></a> 。</p>
+                <div class="charitem">
+                    <div class="item_text">
+                        <h3>基础之理</h3>
+                        <p>右键使用后，星野可以从<b>3张白色卡牌</b>中选择<b>1张</b>。</p>
+                        <p>星野从<b>2级</b>开始，每次升级都会获得<b>1个</b> <a href="./leaf_hoshino_item.html?id=item_cards_pack"><u><b>神秘核心</b></u></a> 。</p>
+                        <p>神秘核心也可以用来<a href="#skill"><b><u>解锁技能</u></b></a>。</p>
+                        <p>*可以在模组设置中更改星野的初始礼物。</p>
+                    </div>
+                    <div class="item_img"><img src="../image/hoshino_leaf/hoshino_item_cards_pack.png" alt="基础之理"></div>
+                </div>
+                <p>点击物品栏旁的<b>自我检查</b>按钮可以打开平板，查看星野的<a href="./leaf_hoshino_guide.html#level"><u><b>等级、经验</b></u></a>和已获得的<a href="./leaf_hoshino_cards.html"><b><u>卡牌</u></b></a>。</p>
+                <p>星野可以在 <a href="./leaf_hoshino_item.html?id=building_millennium_tactics_delegate_terminal"><b><u>千年战术委托终端</u></b></a> 旁制作自己的<b>鞋子、背包和护符</b>。每件特殊装备都可以升到<b>T9</b>，升级后保留前一级的效果。</p>
+                <h2 id="skill">角色技能</h2>
+                <p>按下<b>R键</b>可以打开技能环。星野初始解锁<b>突破</b>和<b>高效率工作</b>，其余技能需要在千年战术委托终端旁消耗<b>神秘核心</b>解锁。</p>
+                <p>星野的<b>COST上限为10点</b>，每秒恢复<b>0.01点</b>。每吃一份料理额外恢复<b>0.2点COST</b>。</p>
+                <h3>普通形态</h3>
+                <ul>
+                    <li><strong>突破：</strong> 消耗<b>1点COST</b>，瞬移至鼠标所指的位置，对周围<b>10单位距离</b>内的敌人造成范围伤害。星野的<b>生命上限和理智上限</b>越高，伤害越高。也可以按下<b>X键</b>使用。</li>
+                    <li><strong>疗愈：</strong> 消耗<b>4点COST</b>，每秒恢复自身<b>生命上限3%</b>的<img src="../image/40px-Health_Meter.png" class="u-w20" alt="生命值">，持续<b>30秒</b>，冷却时间为<b>3分钟</b>。</li>
+                    <li><strong>隐秘行动：</strong> 消耗<b>4点COST</b>，使仇恨星野的生物迅速丢失仇恨，持续<b>60秒</b>，冷却时间为<b>8分钟</b>。</li>
+                    <li><strong>战术镇压：</strong> 装备 <a href="./leaf_hoshino_item.html?id=weapon_gun_eye_of_horus"><b><u>荷鲁斯之眼</u></b></a> 时右键使用。消耗<b>4点COST</b>，向前方连续射击<b>5次</b>，造成<b>范围真实伤害</b>，冷却时间为<b>20秒</b>。<b>（可以破坏树木、矿石等）</b></li>
+                </ul>
+                <h3>泳装形态</h3>
+                <ul>
+                    <li><strong>高效率工作：</strong> 消耗<b>3点COST</b>，获得<b>快速采集、快速制作</b>的效果，砍树、挖矿和锤东西的效率提高<b>100%</b>，持续<b>5分钟</b>，冷却时间为<b>5分钟</b>。</li>
+                    <li><strong>急援：</strong> 消耗<b>2点COST</b>，选择一名其他玩家，星野会<b>瞬移至该玩家身边</b>。</li>
+                    <li><strong>晓之荷鲁斯：</strong> 消耗<b>3点COST</b>，<b>永久雇佣</b>范围内可以雇佣的生物。被雇佣的生物获得<b>80%的基础减伤</b>，每秒恢复<b>3点生命值</b>。冷却时间为<b>10分钟</b>。</li>
+                    <li><strong>水上支援：</strong> 消耗<b>5点COST</b>，使周围<b>8单位距离</b>内的玩家获得<b>攻击伤害、移动速度、生命值和COST恢复</b>的加成。持续时间为<b>30秒+星野等级×1秒</b>，冷却时间为<b>70秒</b>。</li>
+                </ul>
+                <p>*水上支援使玩家的攻击伤害提高<b>（30+星野等级）%</b>，移动速度提高<b>30%</b>，每秒恢复<b>（1+星野等级×0.05）点生命值</b>和<b>（0.03+星野等级×0.003）点COST</b>。</p>
+                <p>*解锁<b>战术镇压、水上支援</b>各需要<b>5个神秘核心</b>，解锁其余技能各需要<b>3个神秘核心</b>。</p>
+                <h2>物品总览</h2>
+                <div id="item">
+                    <div class="catalog" data-source="./leaf_hoshino_data/item.json">
+                        <div class="search-box">
+                            <input type="search" id="searchInput" aria-label="搜索物品" placeholder="搜索物品...">
+                            <button type="button" aria-label="搜索物品"><i class="fas fa-search"></i></button>
+                        </div>
+                        <div class="categories">
+                            <button type="button" class="category-btn active" data-category="all">全部</button>
+                            <button type="button" class="category-btn" data-category="creatable">可制作</button>
+                            <button type="button" class="category-btn" data-category="uncreatable">不可制作</button>
+                            <button type="button" class="category-btn" data-category="card">卡包</button>
+                            <button type="button" class="category-btn" data-category="weapon">武器</button>
+                            <button type="button" class="category-btn" data-category="tools">工具</button>
+                            <button type="button" class="category-btn" data-category="hat">头部装备</button>
+                            <button type="button" class="category-btn" data-category="accessory">饰品</button>
+                            <button type="button" class="category-btn" data-category="special">特殊装备</button>
+                            <button type="button" class="category-btn" data-category="building">建筑</button>
+                            <button type="button" class="category-btn" data-category="module">无人机模块</button>
+                            <button type="button" class="category-btn" data-category="food">食物</button>
+                            <button type="button" class="category-btn" data-category="other">杂项</button>
+                        </div>
+                        <div class="grid" id="iconGrid" aria-live="polite"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="./nav.js"></script>
+    <script src="./skins.js"></script>
+    <script src="./catalog.js"></script>
+</body>
+</html>
