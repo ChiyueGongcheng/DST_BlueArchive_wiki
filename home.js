@@ -29,12 +29,18 @@ const students = [
     { id: 'hikari', pair: 'nozomi', name: '铁道双子', label: '铁道双子', academy: 'highlander', club: '中央控制中心', mod: 'CCC_Tachibana/CCC_Tachibana.jpg' },
     { id: 'seia', name: '百合园圣娅', label: '圣娅', academy: 'trinity', club: '茶话会', mod: 'seia/seia_none.png' },
     { id: 'minori', name: '安守实梨', label: '实梨', academy: 'redwinter', club: '工务部', mod: 'minori/minori_none.png' },
-    { id: 'maki', name: '小涂真纪', label: '真纪', academy: 'millennium', club: '真理部', mod: 'maki/maki_none.png' }
+    { id: 'maki', name: '小涂真纪', label: '真纪', academy: 'millennium', club: '真理部', mod: 'maki/maki_none.png' },
+    {
+        id: 'atsuko', name: '秤亚津子', label: '亚津子', academy: 'arius', club: '阿里乌斯小队',
+        mod: 'atsuko/atsuko.png',
+        quote: '......我的名字是秤亚津子。\n老师有什么希望我做的吗？\n如果是我能做到的就好了。'
+    }
 ];
 
 const schools = {
     abydos: '阿拜多斯高中', gehenna: '格黑娜学园', millennium: '千年科学学园',
-    highlander: '海兰德铁道学院', trinity: '圣三一综合学园', redwinter: '红冬联邦学园'
+    highlander: '海兰德铁道学院', trinity: '圣三一综合学园', redwinter: '红冬联邦学园',
+    arius: '阿里乌斯分校'
 };
 
 const roster = document.querySelector('.roster-list');

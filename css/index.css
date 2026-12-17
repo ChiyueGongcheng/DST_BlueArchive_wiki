@@ -186,6 +186,7 @@
 .art.aris img { left: 59%; height: 161%; }
 .art.swimsuit img { left: 59%; height: 149%; }
 .art.maki img { height: 170%; }
+.art.atsuko img { left: 64%; height: 166%; }
 .art.hikari img { height: 143%; left: 29%; }
 .art.hikari img + img { left: 72%; top: 5%; }
 .art.mod img {
@@ -297,6 +298,7 @@
 }
 .profile .quote {
     min-height: 3.2em;
+    white-space: pre-line;
     text-wrap: pretty;
     font-size: clamp(16px, 1.35vw, 23px);
     color: #415c76;
@@ -410,6 +412,7 @@
 }
 .face img[src$="/seia.webp"] { height: 114%; top: -10%; left: 61%; }
 .face img[src$="/hina.webp"] { top: -8%; left: 54%; }
+.face img[src$="/atsuko.webp"] { height: 114%; top: -18%; left: 64%; }
 /* 用完整立绘保留双子的帽顶，两人的眼睛都落在头像高度约 55% 处。 */
 .face:has(img + img) img {
     transform-origin: 50% 20%;
@@ -561,6 +564,7 @@
     .art img { left: 49%; height: 183%; }
     .art.hina img { height: 158%; left: 60%; max-height: none; }
     .art.aris img { height: 180%; left: 56%; }
+    .art.atsuko img { height: 176%; left: 59%; }
     .art.hikari img { height: 151%; left: 30%; }
     .art.mod img { height: 98%; }
     .wiki-home #art-switch { min-height: 40px; font-size: 13px; padding-inline: 10px; bottom: 7%; }
