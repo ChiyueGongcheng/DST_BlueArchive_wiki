@@ -11,6 +11,11 @@ const students = [
         quote: '游戏开发部，部长……柚子。真…真的要……把我带上吗？', stats: [125, 150, 120]
     },
     {
+        id: 'iroha', pair: 'ibuki', name: '虎丸车组', label: '虎丸车组', academy: 'gehenna', club: '万魔殿',
+        mod: 'iroha_ibuki/iroha_ibuki.png',
+        quote: '啊！伊吕波前辈，在那边！\n我们走吧，伊吹。'
+    },
+    {
         id: 'swimsuit', name: '小鸟游星野', edition: '葉', label: '星野·葉', academy: 'abydos',
         club: '对策委员会', mod: 'hoshino_leaf/hoshino2_none.png', page: 'leaf_hoshino', items: 'leaf_hoshino_item',
         quote: '呼啊~摸鱼可是很重要的~', stats: [200, 100, 150]

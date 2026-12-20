@@ -189,6 +189,8 @@
 .art.atsuko img { left: 64%; height: 166%; }
 .art.hikari img { height: 143%; left: 29%; }
 .art.hikari img + img { left: 72%; top: 5%; }
+.art.iroha img { height: 150%; left: 32%; }
+.art.iroha img + img { height: 124%; left: 71%; top: 18%; }
 .art.mod img {
     height: 89%;
     max-width: 96%;
@@ -421,6 +423,8 @@
     top: -11%;
 }
 .face:has(img + img) img + img { height: 320%; left: 81%; top: -11%; }
+.face img[src$="/iroha.webp"] { height: 295%; left: 26%; top: -22%; }
+.face img[src$="/ibuki.webp"] { height: 245%; left: 74%; top: -20%; }
 .face span {
     display: block;
     position: absolute;
@@ -566,6 +570,8 @@
     .art.aris img { height: 180%; left: 56%; }
     .art.atsuko img { height: 176%; left: 59%; }
     .art.hikari img { height: 151%; left: 30%; }
+    .art.iroha img { height: 162%; left: 32%; }
+    .art.iroha img + img { height: 134%; left: 70%; top: 18%; }
     .art.mod img { height: 98%; }
     .wiki-home #art-switch { min-height: 40px; font-size: 13px; padding-inline: 10px; bottom: 7%; }
     .profile { width: min(92%, 550px); left: 0; margin: 0 0 18px; --inset: 5vw; }
