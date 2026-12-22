@@ -184,6 +184,7 @@
 .art.appear img { animation: show-student 230ms ease-out; }
 .art.hina img { left: 58%; height: 143%; max-height: 94vw; }
 .art.aris img { left: 59%; height: 161%; }
+.art.kei img { left: 66%; height: 158%; }
 .art.swimsuit img { left: 59%; height: 149%; }
 .art.maki img { height: 170%; }
 .art.atsuko img { left: 64%; height: 166%; }
@@ -568,6 +569,7 @@
     .art img { left: 49%; height: 183%; }
     .art.hina img { height: 158%; left: 60%; max-height: none; }
     .art.aris img { height: 180%; left: 56%; }
+    .art.kei img { height: 176%; left: 64%; }
     .art.atsuko img { height: 176%; left: 59%; }
     .art.hikari img { height: 151%; left: 30%; }
     .art.iroha img { height: 162%; left: 32%; }

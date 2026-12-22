@@ -31,6 +31,18 @@ const students = [
         mod: 'AL1S/alice.png', page: 'alice', items: 'alice_item',
         quote: '勇者啊。愿光明与你同在。', stats: [100, 100, 100]
     },
+    {
+        id: 'kei', name: '天童柯伊', label: '柯伊', academy: 'millennium', club: '特异现象调查部',
+        mod: 'kei/kei.png',
+        page: 'https://caihangnnn.github.io/Tendou-Kei-Wiki/index.html',
+        items: 'https://caihangnnn.github.io/Tendou-Kei-Wiki/items.html',
+        quote: '我的名字是柯伊——我，就是我。', stats: [180, 180, 180],
+        statMeta: [
+            { label: '生命', icon: './image/kei/vital_integrity_full.png' },
+            { label: '能量', icon: './image/kei/vital_power_full.png' },
+            { label: '心神', icon: './image/kei/vital_stability_full.png' }
+        ]
+    },
     { id: 'hikari', pair: 'nozomi', name: '铁道双子', label: '铁道双子', academy: 'highlander', club: '中央控制中心', mod: 'CCC_Tachibana/CCC_Tachibana.jpg' },
     { id: 'seia', name: '百合园圣娅', label: '圣娅', academy: 'trinity', club: '茶话会', mod: 'seia/seia_none.png' },
     { id: 'minori', name: '安守实梨', label: '实梨', academy: 'redwinter', club: '工务部', mod: 'minori/minori_none.png' },
@@ -47,6 +59,12 @@ const schools = {
     highlander: '海兰德铁道学院', trinity: '圣三一综合学园', redwinter: '红冬联邦学园',
     arius: '阿里乌斯分校'
 };
+
+const defaultStatMeta = [
+    { label: '生命', icon: './image/40px-Health_Meter.png' },
+    { label: '饱食', icon: './image/40px-Hunger_Meter.png' },
+    { label: '理智', icon: './image/40px-Sanity_Meter.png' }
+];
 
 const roster = document.querySelector('.roster-list');
 const stage = document.querySelector('.stage');
@@ -155,8 +173,21 @@ function snapTo(index, previousHeight) {
 }
 
 function setLink(link, page) {
-    if (page) link.href = 'childweb/' + page + '.html';
-    else link.removeAttribute('href');
+    if (page) {
+        const external = /^https?:\/\//i.test(page);
+        link.href = external ? page : 'childweb/' + page + '.html';
+        if (external) {
+            link.target = '_blank';
+            link.rel = 'noopener noreferrer';
+        } else {
+            link.removeAttribute('target');
+            link.removeAttribute('rel');
+        }
+    } else {
+        link.removeAttribute('href');
+        link.removeAttribute('target');
+        link.removeAttribute('rel');
+    }
 }
 
 function select(index, { focus = false, snap = false } = {}) {
@@ -198,7 +229,13 @@ function select(index, { focus = false, snap = false } = {}) {
     document.querySelector('.quote').textContent = student.quote || '';
     document.querySelector('.pending').hidden = Boolean(student.page);
     document.querySelector('.stats').hidden = !student.stats;
-    document.querySelectorAll('.stats dd').forEach((el, i) => el.textContent = student.stats?.[i] ?? '');
+    const statMeta = student.statMeta || defaultStatMeta;
+    document.querySelectorAll('.stats > div').forEach((el, i) => {
+        const dt = el.querySelector('dt');
+        dt.querySelector('img').src = statMeta[i].icon;
+        dt.lastChild.textContent = statMeta[i].label;
+        el.querySelector('dd').textContent = student.stats?.[i] ?? '';
+    });
     if (snap) snapTo(index, previousHeight);
     else drawArt(current, true);
 }
