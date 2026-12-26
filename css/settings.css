@@ -255,16 +255,26 @@ html[data-theme="night"] { color-scheme: dark; background: #0c192b; }
 [data-theme="night"] .profile-sheet::before { opacity: .14; }
 [data-theme="night"] .crest { filter: brightness(0) invert(1); opacity: .09; }
 [data-theme="night"] .school::before { background: var(--band); }
-[data-theme="night"] .wiki-home :is(.club, .directory-position, .stats dt, .pending) { color: var(--ba-muted); }
+[data-theme="night"] .wiki-home :is(.club, .directory-position, .stats dt, .stats-pair-name, .pending) { color: var(--ba-muted); }
 [data-theme="night"] .profile .pending { --keyhole: var(--ba-white); }
 [data-theme="night"] .profile .quote { color: var(--ba-ink); }
 [data-theme="night"] .directory-position strong { color: var(--ba-cyan); }
-[data-theme="night"] .stats, [data-theme="night"] .stats > div + div { border-color: var(--ba-line); }
+[data-theme="night"] .stats, [data-theme="night"] .stats > div + div,
+[data-theme="night"] .stats-pair, [data-theme="night"] .stats-pair-col + .stats-pair-col { border-color: var(--ba-line); }
 [data-theme="night"] .roster {
     background: linear-gradient(110deg, #162e48, #1c3855 50%, #12273f);
     border-color: #477299;
 }
 [data-theme="night"] .student:not([aria-pressed=true]) { border-color: #567291; }
+[data-theme="night"] .student .status-badge {
+    background: linear-gradient(135deg, #53c7f7, #2796d2);
+    color: var(--on-light);
+    text-shadow: none;
+    box-shadow: -1px 1px 5px #04101e80;
+}
+[data-theme="night"] .student .status-badge.is-dev {
+    background: linear-gradient(135deg, #ffb457, #e5832c);
+}
 [data-theme="night"] .wiki-home .student[aria-pressed=true] { box-shadow: 0 0 0 2px #ffe79c80, 0 4px 13px #081524ab; }
 [data-theme="night"] .wiki-home .bevel:not(#profile-link)::before {
     background: linear-gradient(115deg, transparent 68%, #81cfff12 68% 84%, transparent 84%), var(--ba-pale);

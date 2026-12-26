@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>虎丸车组-物品</title>
+    <link rel="icon" type="image/png" href="../image/main_logo.png">
+    <link rel="stylesheet" href="../css/wiki-icons.css">
+    <link rel="stylesheet" href="../css/character.css">
+    <link rel="stylesheet" href="../css/utils.css">
+    <link rel="stylesheet" href="../css/ba-theme.css">
+    <link rel="stylesheet" href="../css/settings.css">
+    <script src="../wiki-settings.js"></script>
+    <script type="module" src="../css/ba/ba-effects-upstream.js"></script>
+</head>
+<body class="ba-theme wiki-article" data-ba-effects="3">
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <i class="fas fa-book-open"></i>
+            <h2>知识库导航</h2>
+        </div>
+
+        <div class="menu">
+            <div class="menu-category">
+                <a class="menu-item u-top3" href="./iroha_ibuki.html">
+                    <i class="fas fa-user"></i>
+                    <span>人物详情</span>
+                </a>
+                <div class="submenu">
+                    <a href="./iroha_ibuki.html#data"><div class="submenu-item">面板数据</div></a>
+                    <a href="./iroha_ibuki.html#ability"><div class="submenu-item">角色被动</div></a>
+                    <a href="./iroha_ibuki.html#info"><div class="submenu-item">信息</div></a>
+                    <a href="./iroha_ibuki.html#item"><div class="submenu-item">物品总览</div></a>
+                    <a href="./iroha_ibuki.html#config"><div class="submenu-item">模组设置</div></a>
+                </div>
+            </div>
+
+            <div class="menu-category active-category">
+                <div class="menu-item">
+                    <i class="fas fa-briefcase"></i>
+                    <span>物品详情</span>
+                </div>
+                <div class="submenu"></div>
+            </div>
+
+            <a href="./iroha_ibuki_developer.html">
+                <div class="menu-category">
+                    <div class="menu-item">
+                        <i class="fas fa-coffee"></i>
+                        <span>关于作者</span>
+                    </div>
+                    <div class="submenu"></div>
+                </div>
+            </a>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <div class="content-container">
+            <div class="content-header">
+                <h1>物品总览</h1>
+                <a class="guide-owner" href="./iroha_ibuki.html"><span class="guide-owner-pair"><img src="../image/ba/portraits/iroha.webp" alt=""><img src="../image/ba/portraits/ibuki.webp" alt=""></span>虎丸车组</a>
+                <a href="../index.html" id="icon-btn" aria-label="返回首页"><i class="fas fa-home"></i></a>
+            </div>
+
+            <div class="wiki-content">
+                <div id="item">
+                    <div class="catalog" data-source="./iroha_ibuki_data/item.json">
+                        <div class="search-box">
+                            <input type="search" id="searchInput" aria-label="搜索物品" placeholder="搜索物品...">
+                            <button type="button" aria-label="搜索物品"><i class="fas fa-search"></i></button>
+                        </div>
+
+                        <div class="categories">
+                            <button class="category-btn active" data-category="all">全部</button>
+                            <button class="category-btn" data-category="creatable">可制作</button>
+                            <button class="category-btn" data-category="uncreatable">不可制作</button>
+                            <button class="category-btn" data-category="weapon">武器</button>
+                            <button class="category-btn" data-category="vehicle">载具</button>
+                            <button class="category-btn" data-category="other">杂项</button>
+                        </div>
+
+                        <div class="grid" id="iconGrid" aria-live="polite"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="./nav.js"></script>
+    <script src="./catalog.js"></script>
+</body>
+</html>

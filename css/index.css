@@ -333,6 +333,55 @@
 }
 .stats img { width: clamp(26px, 2.4vw, 40px); }
 .stats dd { font: bold clamp(22px, 2vw, 34px) Arial, sans-serif; }
+.stats-pair {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding-top: clamp(14px, 2.3svh, 24px);
+    border-top: 1px solid #caddec;
+}
+.stats-pair[hidden] { display: none; }
+.stats-pair-col {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(7px, 1.1svh, 11px);
+    padding-inline: clamp(8px, 1vw, 18px);
+}
+.stats-pair-col:first-child { padding-left: 0; }
+.stats-pair-col:last-child { padding-right: 0; }
+.stats-pair-col + .stats-pair-col { border-left: 1px solid #d0e1ed; }
+.stats-pair-name {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #537291;
+    font-size: clamp(13px, 1vw, 16px);
+    font-weight: 700;
+    line-height: 1.2;
+}
+.stats-pair-name::before {
+    content: '';
+    width: 4px;
+    height: .95em;
+    border-radius: 2px;
+    background: var(--ba-cyan);
+    transform: skewX(-18deg);
+}
+.stats-pair-col:last-child .stats-pair-name::before { background: var(--ba-yellow); }
+.stats-pair-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 4px;
+}
+.stats-pair-list > div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    line-height: 1.2;
+}
+.stats-pair-list dt { display: flex; align-items: center; }
+.stats-pair-list img { width: clamp(20px, 1.8vw, 28px); }
+.stats-pair-list dd { font: bold clamp(16px, 1.45vw, 24px) Arial, sans-serif; }
 .profile .pending {
     margin-top: 24px;
     display: flex;
@@ -465,6 +514,27 @@
     aspect-ratio: 1;
     padding: 2px;
 }
+.student .status-badge {
+    position: absolute;
+    top: -3px;
+    right: -3px;
+    padding: 2px 6px 2px 7px;
+    font-size: clamp(9.5px, calc(var(--tile) * .115), 12.5px);
+    font-weight: 800;
+    line-height: 1.25;
+    letter-spacing: .03em;
+    white-space: nowrap;
+    color: white;
+    background: linear-gradient(135deg, #249ee0, #1673b2);
+    border-radius: 0 8px 0 7px;
+    text-shadow: 0 1px 1px #0d457055;
+    box-shadow: -1px 1px 4px #1632524a;
+    pointer-events: none;
+}
+.student .status-badge.is-dev {
+    background: linear-gradient(135deg, #ee842e, #d2601c);
+    text-shadow: 0 1px 1px #6e2b0755;
+}
 .wiki-home .student[aria-pressed="true"] {
     translate: 0 -7px;
     border-color: var(--ba-yellow);
@@ -585,6 +655,11 @@
     .stats img { width: 22px; }
     .stats dt { font-size: 12px; }
     .stats dd { font-size: 18px; }
+    .stats-pair { padding-top: 10px; }
+    .stats-pair-col { gap: 6px; padding-inline: 8px; }
+    .stats-pair-name { font-size: 12px; }
+    .stats-pair-list img { width: 18px; }
+    .stats-pair-list dd { font-size: 15px; }
     .profile-actions { margin-top: 12px; padding-inline: 6px; gap: 13px; }
     .profile-actions a { height: 48px; font-size: 16px; }
     #profile-link { font-size: 18px; }
@@ -592,6 +667,7 @@
     .roster-list { padding-block: 27px 15px; mask-image: linear-gradient(90deg, transparent, black 12px calc(100% - 12px), transparent); }
     .wiki-home .directory-arrow { width: 40px; font-size: 16px; }
     .student .locked { width: 20px; height: 20px; padding: 3px; }
+    .student .status-badge { padding: 1px 4px 2px 5px; font-size: clamp(8.5px, calc(var(--tile) * .12), 11px); border-radius: 0 7px 0 6px; }
     .student[aria-pressed="true"]::before { top: -16px; border-width: 8px; }
 }
 @media (max-width: 490px) {
@@ -631,12 +707,18 @@
     .stats dt { font-size: 12px; }
     .stats dd { font-size: 17px; }
     .stats img { width: 21px; }
+    .stats-pair { padding-top: 8px; }
+    .stats-pair-col { gap: 4px; padding-inline: 8px; }
+    .stats-pair-name { font-size: 12px; }
+    .stats-pair-list img { width: 17px; }
+    .stats-pair-list dd { font-size: 14px; }
     .profile-actions { margin-top: 10px; gap: 12px; }
     .profile-actions a, #profile-link { height: 42px; font-size: 16px; }
     .roster-list { padding-block: 23px 9px; }
     .face span { font-size: 11px; }
     .student[aria-pressed="true"]::before { top: -14px; border-width: 7px; }
     .student .locked { width: 17px; height: 17px; padding: 2px; }
+    .student .status-badge { padding: 1px 3px 1px 4px; font-size: 8.5px; border-radius: 0 7px 0 5px; }
     .wiki-home .directory-arrow { width: 38px; font-size: 16px; }
     .community-dialog { max-width: min(300px, 78vw); }
     .community-dialog header { position: sticky; top: 0; }

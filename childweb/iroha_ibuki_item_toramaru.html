@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>虎丸车组-虎丸</title>
+    <link rel="icon" type="image/png" href="../image/main_logo.png">
+    <link rel="stylesheet" href="../css/wiki-icons.css">
+    <link rel="stylesheet" href="../css/item.css">
+    <link rel="stylesheet" href="../css/utils.css">
+    <style>
+        .wiki-content .u-glass table.wiki-table,
+        .wiki-content .u-glass-top table.wiki-table {
+            margin: 14px 0 16px;
+        }
+        .wiki-content .u-glass h3,
+        .wiki-content .u-glass-top h3 {
+            margin: 22px 0 10px;
+            color: #1a2a6c;
+        }
+        .wiki-content .u-glass h3:first-child,
+        .wiki-content .u-glass-top h3:first-child {
+            margin-top: 0;
+        }
+    </style>
+    <link rel="stylesheet" href="../css/ba-theme.css">
+    <link rel="stylesheet" href="../css/settings.css">
+    <script src="../wiki-settings.js"></script>
+    <script type="module" src="../css/ba/ba-effects-upstream.js"></script>
+</head>
+<body class="ba-theme wiki-article" data-ba-effects="3">
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <i class="fas fa-book-open"></i>
+            <h2>知识库导航</h2>
+        </div>
+
+        <div class="menu">
+            <div class="menu-category">
+                <a class="menu-item u-top3" href="./iroha_ibuki.html">
+                    <i class="fas fa-user"></i>
+                    <span>人物详情</span>
+                </a>
+                <div class="submenu">
+                    <a href="./iroha_ibuki.html#data"><div class="submenu-item">面板数据</div></a>
+                    <a href="./iroha_ibuki.html#ability"><div class="submenu-item">角色被动</div></a>
+                    <a href="./iroha_ibuki.html#info"><div class="submenu-item">信息</div></a>
+                    <a href="./iroha_ibuki.html#item"><div class="submenu-item">物品总览</div></a>
+                    <a href="./iroha_ibuki.html#config"><div class="submenu-item">模组设置</div></a>
+                </div>
+            </div>
+
+            <a href="./iroha_ibuki_item.html">
+                <div class="menu-category active-category">
+                    <div class="menu-item">
+                        <i class="fas fa-briefcase"></i>
+                        <span>物品详情</span>
+                    </div>
+                    <div class="submenu"></div>
+                </div>
+            </a>
+
+            <a href="./iroha_ibuki_developer.html">
+                <div class="menu-category">
+                    <div class="menu-item">
+                        <i class="fas fa-coffee"></i>
+                        <span>关于作者</span>
+                    </div>
+                    <div class="submenu"></div>
+                </div>
+            </a>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <div class="content-container">
+            <div class="content-header">
+                <h1>物品详情</h1>
+                <a class="guide-owner" href="./iroha_ibuki.html"><span class="guide-owner-pair"><img src="../image/ba/portraits/iroha.webp" alt=""><img src="../image/ba/portraits/ibuki.webp" alt=""></span>虎丸车组</a>
+                <a href="../index.html" id="icon-btn" aria-label="返回首页"><i class="fas fa-home"></i></a>
+            </div>
+
+            <div class="wiki-content">
+                <div class="charitem">
+                    <div class="item_text">
+                        <div class="item_content">
+                            <div class="u-glass">
+                                <p>目前<b>无法直接制作</b>，需要通过 <a href="./iroha_ibuki_item_pistol.html"><u><b>万魔殿制式手枪</b></u></a> 发射 <a href="./iroha_ibuki_item_flare.html"><u><b>出征信号弹</b></u></a> 召唤</p>
+                                <p><b>所有角色均可右键上车</b>，最多同时乘坐<b>2名玩家</b>（主驾驶与副驾驶）</p>
+                                <p>乘车期间按 <b><abbr title="默认：G ；可以在mod设置当中配置"><u>指定按键</u></abbr></b> 下车，主驾驶下车后<b>副驾驶会自动接手驾驶</b></p>
+                                <p>在车内时，乘员<b>免疫所有伤害、受击、落水与凝胶粘附</b></p>
+                                <p>主驾驶用方向键 / WASD 驾驶（基础前进速度<b>7</b>、倒车速度<b>3.5</b>、转向速度<b>90°/秒</b>），鼠标控制炮塔瞄准，左键开炮，按<b>R键</b>手动装填</p>
+                            </div>
+
+                            <div class="u-glass-top">
+                                <h3>主炮</h3>
+                                <p>主炮最大射程为<b>20单位距离</b>，射击冷却<b>0.8秒</b></p>
+                                <p>弹匣容量为<b>8发</b>，打空后自动装填（耗时<b>3秒</b>），<b>不消耗外部弹药</b></p>
+                                <p>炮弹落地造成<b>150点群体物理伤害+40点群体位面伤害</b></p>
+                                <p>单人驾驶时爆炸半径为<b>4单位距离</b>，有副驾驶同乘时扩大至<b>6单位距离</b></p>
+                                <p>主炮<b>不会伤到玩家、玩家随从与常规建筑</b>（可以打训练假人），也可以打到暗影生物（按车内乘员的理智状态判定）</p>
+                            </div>
+
+                            <div class="u-glass-top">
+                                <h3>碾压与障碍物</h3>
+                                <p>行驶中撞到生物时，首次撞击造成<b>120点物理伤害</b>并附带击飞效果（大型/BOSS/暗影/幽灵生物免疫击飞），持续碾压每<b>0.1秒</b>造成<b>15点伤害</b></p>
+                                <p>可以直接碾碎树木、树桩、岩石、矿石、浆果丛等自然障碍物（碾倒的树还会顺带铲掉树桩）</p>
+                                <p>默认<b>保护玩家可建造的建筑</b>（可以在 <b>MOD 设置</b> 中开启「虎丸碾压可建造建筑」）</p>
+                                <p>撞到不可摧毁或过高的坚固建筑时，车体会短暂减速至<b>40%</b>，并受到首次<b>100点</b>、持续<b>25点/0.1秒</b>的撞击自伤</p>
+                            </div>
+
+                            <div class="u-glass-top">
+                                <h3>乘员加成与暴击</h3>
+                                <table class="wiki-table">
+                                    <thead>
+                                        <tr>
+                                            <th>乘员</th>
+                                            <th>主驾驶加成</th>
+                                            <th>副驾驶加成</th>
+                                            <th>说明</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td><b>枣伊吕波</b></td>
+                                            <td><b>移速 +50%</b></td>
+                                            <td><b>移速 +25%</b></td>
+                                            <td>双座同角色加成叠加；不影响转向速度</td>
+                                        </tr>
+                                        <tr>
+                                            <td><b>丹花伊吹</b></td>
+                                            <td><b>伤害 +30%</b></td>
+                                            <td><b>伤害 +15%</b></td>
+                                            <td>炮击与碾压均生效；双座同角色加成叠加</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                <p>主炮与首次撞击会按车内乘员的暴击属性独立判定暴击（支持<b>伊吕波</b>、<b>伊吹</b>与<b>日奈</b>，不影响位面伤害）</p>
+                                <p>单人暴击按对应乘员的爆伤倍率结算；<b>双人同时暴击会触发协同大暴击</b>，倍率为 <b><abbr title="例如伊吕波与伊吹（各20%暴击率/250%爆伤）双暴时：2.5 + 0.75 × (2.5 - 1) = 362.5%"><u>高倍率 + 0.75 × (低倍率 - 1)</u></abbr></b></p>
+                                <p>在 <b>MOD 设置</b> 中开启「虎丸单人双暴击」后，单人驾驶也会按自身属性独立判定两次</p>
+                            </div>
+
+                            <div class="u-glass-top">
+                                <h3>战损与报废</h3>
+                                <p>虎丸免疫火焰伤害，<b class="u-c-red">但无法通过常规治疗道具或技能回血</b></p>
+                                <p>生命值 <b>≤75%</b> 时车尾冒白汽，<b>≤50%</b> 时冒深灰烟与漏电火星，<b>≤25%</b> 时车尾起火冒黑烟</p>
+                                <p><b class="u-c-red">生命值归零，或车体四角有3个及以上驶入海洋/虚空时，虎丸会立即报废</b>（落海或坠崖时乘员按原版规则落水/坠崖）</p>
+                                <h3>杂项</h3>
+                                <li><i>虎丸只保存在当前世界里，不会跟着玩家跨世界带走</i></li>
+                                <li><i>伊吹当主驾驶停车发呆时，有概率触发捂嘴笑彩蛋动画</i></li>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="item_info">
+                        <div class="top-box">
+                            <div class="item_content u-drop">
+                                <h3>虎丸</h3>
+                            </div>
+                        </div>
+                        <div class="top-box">
+                            <div class="item_content u-tint">
+                                <img src="../image/iroha_ibuki/toramaru.png" alt="虎丸" style="max-width: 180px; height: auto;">
+                            </div>
+                        </div>
+                        <div class="bottom-box">
+                            <div class="item_content u-drop">
+                                <p class="u-mb10"><b>获取方式</b></p>
+                                <p><a href="./iroha_ibuki_item_flare.html"><u><b>出征信号弹</b></u></a>召唤</p>
+                            </div>
+                        </div>
+                        <div class="bottom-box u-mb50">
+                            <div class="item_content u-blur">
+                                <p><b>生命值：2000<img src="../image/40px-Health_Meter.png" class="u-img20m"></b></p>
+                                <p><b>乘员容量：2人</b></p>
+                                <p><b>主炮伤害：150物理+40位面</b></p>
+                                <p><b>主炮射程：20单位距离</b></p>
+                                <p><b>爆炸半径：4 / 6单位距离</b></p>
+                                <p><b>弹药容量：8发（装填3秒）</b></p>
+                                <p><b>撞击伤害：120（持续15/0.1秒）</b></p>
+                                <p><b>基础移速：前进7 / 倒车3.5</b></p>
+                                <p class="u-mb1"><b>实体id：toramaru</b></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <h2>物品总览</h2>
+                <div id="item">
+                    <div class="catalog" data-source="./iroha_ibuki_data/item.json">
+                        <div class="search-box">
+                            <input type="search" id="searchInput" aria-label="搜索物品" placeholder="搜索物品...">
+                            <button type="button" aria-label="搜索物品"><i class="fas fa-search"></i></button>
+                        </div>
+
+                        <div class="categories">
+                            <button class="category-btn active" data-category="all">全部</button>
+                            <button class="category-btn" data-category="creatable">可制作</button>
+                            <button class="category-btn" data-category="uncreatable">不可制作</button>
+                            <button class="category-btn" data-category="weapon">武器</button>
+                            <button class="category-btn" data-category="vehicle">载具</button>
+                            <button class="category-btn" data-category="other">杂项</button>
+                        </div>
+
+                        <div class="grid" id="iconGrid" aria-live="polite"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="./nav.js"></script>
+    <script src="./catalog.js"></script>
+</body>
+</html>

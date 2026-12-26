@@ -184,7 +184,16 @@
     background: var(--ba-yellow);
     transform: skewX(-22deg);
 }
-.wiki-article .content-header:has(.guide-owner) { gap: 20px; flex-direction: row; align-items: center; }
+.wiki-article .content-header:has(.guide-owner),
+.wiki-article .content-header:has(.role-switch) { gap: 20px; flex-direction: row; align-items: center; }
+.wiki-article .role-switch {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.wiki-article .role-switch .category-btn { cursor: pointer; }
+.wiki-article [data-char][hidden] { display: none !important; }
 .guide-owner {
     margin-left: auto;
     display: flex;
@@ -194,13 +203,31 @@
     color: var(--ba-navy);
     text-decoration: none;
 }
-.guide-owner img {
+.guide-owner > img {
     width: 44px;
     height: 44px;
     border-radius: 50%;
     background: var(--ba-pale);
     object-fit: cover;
 }
+.guide-owner-pair {
+    position: relative;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+    background: linear-gradient(145deg, #b1e2fd, #effaff);
+}
+.guide-owner-pair img {
+    position: absolute;
+    width: auto;
+    max-width: none;
+    transform: translateX(-50%);
+    pointer-events: none;
+}
+.guide-owner-pair img[src$="/iroha.webp"] { height: 295%; left: 26%; top: -22%; }
+.guide-owner-pair img[src$="/ibuki.webp"] { height: 245%; left: 74%; top: -20%; }
 .guide-owner:hover { text-decoration: underline; }
 
 .wiki-article .wiki-content {
@@ -656,8 +683,10 @@
     }
     .wiki-article .content-header { min-height: 60px; padding: 10px 20px; }
     .guide-owner { font-size: 14px; gap: 6px; }
-    .guide-owner img { width: 32px; height: 32px; }
-    .wiki-article .content-header:has(.guide-owner) { padding-inline: 16px; gap: 6px; }
+    .guide-owner > img, .guide-owner-pair { width: 32px; height: 32px; }
+    .wiki-article .content-header:has(.guide-owner),
+    .wiki-article .content-header:has(.role-switch) { padding-inline: 16px; gap: 8px; flex-wrap: wrap; }
+    .wiki-article .role-switch { gap: 8px; }
     .wiki-article #icon-btn { top: 12px; right: 8px; width: 44px; height: 44px; }
     .wiki-article .wiki-content [id], .wiki-article .content-container > [id] { scroll-margin-top: 140px; }
     .wiki-article .item_text { flex: none; border: none; }

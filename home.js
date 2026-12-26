@@ -2,7 +2,7 @@
 const students = [
     {
         id: 'hina', name: '空崎日奈', label: '日奈', academy: 'gehenna', club: '风纪委员会',
-        mod: 'hina/hina_none.png', page: 'hina', items: 'hina_item',
+        mod: 'hina/hina_none.png', page: 'hina', items: 'hina_item', status: 'beta',
         quote: '风纪委员长日奈。你应该听过我的名字...请多关照。', stats: [200, 100, 250]
     },
     {
@@ -12,8 +12,12 @@ const students = [
     },
     {
         id: 'iroha', pair: 'ibuki', name: '虎丸车组', label: '虎丸车组', academy: 'gehenna', club: '万魔殿',
-        mod: 'iroha_ibuki/iroha_ibuki.png',
-        quote: '啊！伊吕波前辈，在那边！\n我们走吧，伊吹。'
+        mod: 'iroha_ibuki/iroha_ibuki.png', page: 'iroha_ibuki', items: 'iroha_ibuki_item', status: 'dev',
+        quote: '啊！伊吕波前辈，在那边！\n我们走吧，伊吹。',
+        pairStats: [
+            { name: '枣伊吕波', stats: [150, 150, 200] },
+            { name: '丹花伊吹', stats: [75, 150, 180] }
+        ]
     },
     {
         id: 'swimsuit', name: '小鸟游星野', edition: '葉', label: '星野·葉', academy: 'abydos',
@@ -60,6 +64,11 @@ const schools = {
     arius: '阿里乌斯分校'
 };
 
+const modStatuses = {
+    beta: { label: '内测', title: '内测中（未正式发布）' },
+    dev: { label: '开发中', title: '开发中（未正式发布）' }
+};
+
 const defaultStatMeta = [
     { label: '生命', icon: './image/40px-Health_Meter.png' },
     { label: '饱食', icon: './image/40px-Hunger_Meter.png' },
@@ -94,7 +103,8 @@ const selectors = students.map((student, index) => {
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'student';
-    button.title = fullName(student) + (student.page ? '' : ' · 暂未开放');
+    const status = student.page && student.status ? modStatuses[student.status] : null;
+    button.title = fullName(student) + (student.page ? (status ? ' · ' + status.title : '') : ' · 暂未开放');
     button.setAttribute('aria-label', button.title);
     button.innerHTML = `
         <span class="face">
@@ -102,7 +112,7 @@ const selectors = students.map((student, index) => {
             ${student.pair ? '<img src="image/ba/portraits/' + student.pair + '.webp" alt="" draggable="false">' : ''}
             <span>${student.label}</span>
         </span>
-        ${student.page ? '' : '<svg class="locked" aria-hidden="true"><use href="#lock"/></svg>'}`;
+        ${student.page ? (status ? `<span class="status-badge is-${student.status}" aria-hidden="true">${status.label}</span>` : '') : '<svg class="locked" aria-hidden="true"><use href="#lock"/></svg>'}`;
     button.addEventListener('click', () => select(index));
     roster.append(button);
     return button;
@@ -228,7 +238,10 @@ function select(index, { focus = false, snap = false } = {}) {
     }
     document.querySelector('.quote').textContent = student.quote || '';
     document.querySelector('.pending').hidden = Boolean(student.page);
-    document.querySelector('.stats').hidden = !student.stats;
+    const statsEl = document.querySelector('.stats');
+    const pairStatsEl = document.querySelector('.stats-pair');
+    statsEl.hidden = !student.stats;
+    pairStatsEl.hidden = !student.pairStats;
     const statMeta = student.statMeta || defaultStatMeta;
     document.querySelectorAll('.stats > div').forEach((el, i) => {
         const dt = el.querySelector('dt');
@@ -236,6 +249,34 @@ function select(index, { focus = false, snap = false } = {}) {
         dt.lastChild.textContent = statMeta[i].label;
         el.querySelector('dd').textContent = student.stats?.[i] ?? '';
     });
+    if (student.pairStats) {
+        pairStatsEl.replaceChildren(...student.pairStats.map(member => {
+            const col = document.createElement('div');
+            col.className = 'stats-pair-col';
+            const heading = document.createElement('div');
+            heading.className = 'stats-pair-name';
+            heading.textContent = member.name;
+            const list = document.createElement('dl');
+            list.className = 'stats-pair-list';
+            member.stats.forEach((val, i) => {
+                const row = document.createElement('div');
+                const dt = document.createElement('dt');
+                const img = document.createElement('img');
+                img.src = statMeta[i].icon;
+                img.alt = statMeta[i].label;
+                img.title = statMeta[i].label;
+                dt.append(img);
+                const dd = document.createElement('dd');
+                dd.textContent = val;
+                row.append(dt, dd);
+                list.append(row);
+            });
+            col.append(heading, list);
+            return col;
+        }));
+    } else {
+        pairStatsEl.replaceChildren();
+    }
     if (snap) snapTo(index, previousHeight);
     else drawArt(current, true);
 }

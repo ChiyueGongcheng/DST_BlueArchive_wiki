@@ -1,0 +1,39 @@
+{
+    "icons": [
+        {
+            "name": "万魔殿制式手枪",
+            "imageUrl": "../image/iroha_ibuki/ii_iroha_pistol.png",
+            "category": "weapon",
+            "link": "./iroha_ibuki_item_pistol.html",
+            "tags": ["手枪", "专武", "伊吕波", "信号弹", "creatable"]
+        },
+        {
+            "name": "砰砰——！酱",
+            "imageUrl": "../image/iroha_ibuki/ii_ibuki_rifle.png",
+            "category": "weapon",
+            "link": "./iroha_ibuki_item_rifle.html",
+            "tags": ["步枪", "专武", "伊吹", "连射", "creatable"]
+        },
+        {
+            "name": "万魔殿特供子弹匣",
+            "imageUrl": "../image/iroha_ibuki/ii_pandemonium_magazine.png",
+            "category": "other",
+            "link": "./iroha_ibuki_item_magazine.html",
+            "tags": ["弹匣", "弹药", "换弹", "耐久", "creatable"]
+        },
+        {
+            "name": "出征信号弹",
+            "imageUrl": "../image/iroha_ibuki/ii_iroha_flare_sortie.png",
+            "category": "other",
+            "link": "./iroha_ibuki_item_flare.html",
+            "tags": ["信号弹", "召唤", "虎丸", "伊吕波", "creatable"]
+        },
+        {
+            "name": "虎丸",
+            "imageUrl": "../image/iroha_ibuki/toramaru.png",
+            "category": "vehicle",
+            "link": "./iroha_ibuki_item_toramaru.html",
+            "tags": ["坦克", "载具", "主炮", "碾压", "双人", "uncreatable"]
+        }
+    ]
+}
